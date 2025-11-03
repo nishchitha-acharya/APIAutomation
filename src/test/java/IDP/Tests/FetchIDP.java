@@ -1,0 +1,62 @@
+package IDP.Tests;
+
+import static io.restassured.RestAssured.given;
+import static io.restassured.matcher.RestAssuredMatchers.*;
+
+import static org.hamcrest.Matchers.*;
+
+import java.util.HashMap;
+import java.util.Map;
+
+import org.json.JSONObject;
+import org.testng.Assert;
+import org.testng.annotations.Test;
+
+import TestComponent.BaseTests;
+import TestComponent.ExtentListeners;
+import io.restassured.RestAssured;
+import io.restassured.http.ContentType;
+import io.restassured.response.Response;
+
+public class FetchIDP extends BaseTests{
+	
+	@Test(priority=5)// Fetch all IDP's
+	public void fetchAllIdp() {
+		
+		// RestAssured.given()
+        // .header("cookie", "advaya="+cookieValue) // Correct cookie format
+		Response response=   requestSpec
+         .queryParam("owner_key", "4d1e01a6-306f-4577-b523-91a68e6830db")
+         .queryParam("scope", "employee")
+         .queryParam("stats", "true")
+         .queryParam("page", 1)
+         .when()
+         .get("https://durjaya.engagedly.com/growth/v1/development-plans")
+         .then()
+         
+         .statusCode(200).log().all().extract().response();
+         ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+         ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+
+}
+	@Test(priority=6)// Fetch single IDP
+	public void fetchSingleIdp() {
+		
+		// RestAssured.given()
+        // .header("cookie", "advaya="+cookieValue) // Correct cookie format 
+         System.out.println(idpId);
+         given()
+         .spec(requestSpec)
+         .queryParam("owner_key", "4d1e01a6-306f-4577-b523-91a68e6830db")
+         .queryParam("scope", "employee")
+         .queryParam("stats", "true")
+         .when()
+         .get("https://durjaya.engagedly.com/growth/v1/development-plans/"+idpId)
+         .then()
+         .statusCode(200)
+         .body("id", equalTo(Integer.parseInt(idpId)))
+         .body("title", equalTo(idpTitle));
+       
+
+	}
+}
