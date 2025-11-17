@@ -21,7 +21,7 @@ public class BaseTests {
 	protected RequestSpecification requestSpec;
 	public static String idpId;
 	public static String idpId1;
-	public static String idpTitle; 
+	public static String idpTitle;  
 	public static Properties prop;
 	//public static String baseUrl ;
 	
