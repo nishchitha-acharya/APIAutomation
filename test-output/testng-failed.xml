@@ -12,6 +12,12 @@
           <include name="TestBase"/>
         </methods>
       </class> <!-- IDP.Tests.DeleteIDP -->
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
     </classes>
   </test> <!-- Test4(failed) -->
 </suite> <!-- Failed suite [Suite] -->
