@@ -1,68 +1,21 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="3" passed="2" failed="1" skipped="0">
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-10-28T10:30:59 IST" name="Default suite" finished-at="2025-10-28T10:31:09 IST" duration-ms="9664">
+  <suite started-at="2025-11-18T10:36:37 IST" name="Default suite" finished-at="2025-11-18T10:36:42 IST" duration-ms="5082">
     <groups>
     </groups>
-    <test started-at="2025-10-28T10:30:59 IST" name="Default test" finished-at="2025-10-28T10:31:09 IST" duration-ms="9664">
-      <class name="IDP.Tests.CreateIDP">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:IDP.Tests.CreateIDP@58d75e99]" started-at="2025-10-28T10:30:59 IST" name="TestBase" finished-at="2025-10-28T10:31:03 IST" duration-ms="4205" status="PASS">
+    <test started-at="2025-11-18T10:36:37 IST" name="Default test" finished-at="2025-11-18T10:36:42 IST" duration-ms="5082">
+      <class name="Feedback.Tests.RequestFeedback">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Feedback.Tests.RequestFeedback@bae7dc0]" started-at="2025-11-18T10:36:37 IST" name="TestBase" finished-at="2025-11-18T10:36:40 IST" duration-ms="3504" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="createIdp()[pri:1, instance:IDP.Tests.CreateIDP@58d75e99]" started-at="2025-10-28T10:31:03 IST" name="createIdp" finished-at="2025-10-28T10:31:05 IST" duration-ms="2094" status="PASS">
+        <test-method signature="testing()[pri:0, instance:Feedback.Tests.RequestFeedback@bae7dc0]" started-at="2025-11-18T10:36:40 IST" name="testing" finished-at="2025-11-18T10:36:42 IST" duration-ms="1551" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createIdp -->
-        <test-method signature="mandatoryValidation()[pri:2, instance:IDP.Tests.CreateIDP@58d75e99]" started-at="2025-10-28T10:31:05 IST" name="mandatoryValidation" finished-at="2025-10-28T10:31:07 IST" duration-ms="1562" status="FAIL">
-          <exception class="java.lang.NullPointerException">
-            <message>
-              <![CDATA[Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "java.lang.ThreadLocal.get()" is null]]>
-            </message>
-            <full-stacktrace>
-              <![CDATA[java.lang.NullPointerException: Cannot invoke "com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)" because the return value of "java.lang.ThreadLocal.get()" is null
-at TestComponent.ExtentListeners.logToReport(ExtentListeners.java:63)
-at IDP.Tests.CreateIDP.mandatoryValidation(CreateIDP.java:75)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
-at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
-at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
-at java.base/java.lang.reflect.Method.invoke(Method.java:564)
-at org.testng.internal.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:133)
-at org.testng.internal.TestInvoker.invokeMethod(TestInvoker.java:598)
-at org.testng.internal.TestInvoker.invokeTestMethod(TestInvoker.java:173)
-at org.testng.internal.MethodRunner.runInSequence(MethodRunner.java:46)
-at org.testng.internal.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:824)
-at org.testng.internal.TestInvoker.invokeTestMethods(TestInvoker.java:146)
-at org.testng.internal.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:146)
-at org.testng.internal.TestMethodWorker.run(TestMethodWorker.java:128)
-at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-at org.testng.TestRunner.privateRun(TestRunner.java:794)
-at org.testng.TestRunner.run(TestRunner.java:596)
-at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
-at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
-at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
-at org.testng.SuiteRunner.run(SuiteRunner.java:276)
-at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
-at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
-at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
-at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
-at org.testng.TestNG.runSuites(TestNG.java:1063)
-at org.testng.TestNG.run(TestNG.java:1031)
-at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
-at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
-at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
-]]>
-            </full-stacktrace>
-          </exception> <!-- java.lang.NullPointerException -->
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- mandatoryValidation -->
-        <test-method signature="withSpecialCharacters()[pri:3, instance:IDP.Tests.CreateIDP@58d75e99]" started-at="2025-10-28T10:31:07 IST" name="withSpecialCharacters" finished-at="2025-10-28T10:31:09 IST" duration-ms="1763" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- withSpecialCharacters -->
-      </class> <!-- IDP.Tests.CreateIDP -->
+        </test-method> <!-- testing -->
+      </class> <!-- Feedback.Tests.RequestFeedback -->
     </test> <!-- Default test -->
   </suite> <!-- Default suite -->
 </testng-results>
