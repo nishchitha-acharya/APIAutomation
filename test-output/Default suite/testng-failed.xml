@@ -3,12 +3,21 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
+<<<<<<< HEAD
       <class name="Feedback.Tests.RequestFeedback">
         <methods>
           <include name="testing"/>
           <include name="TestBase"/>
         </methods>
       </class> <!-- Feedback.Tests.RequestFeedback -->
+=======
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+>>>>>>> 202a63a5a64268f5f742497539535e478ed4b0c3
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
