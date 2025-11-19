@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
 <suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="moduleName" value="IDPModule"/>
   <listeners>
     <listener class-name="TestComponent.ExtentListeners"/>
   </listeners>
@@ -12,12 +13,6 @@
           <include name="TestBase"/>
         </methods>
       </class> <!-- IDP.Tests.DeleteIDP -->
-      <class name="Learning.Tests.CreateCourse">
-        <methods>
-          <include name="createCourse"/>
-          <include name="TestBase"/>
-        </methods>
-      </class> <!-- Learning.Tests.CreateCourse -->
     </classes>
   </test> <!-- Test4(failed) -->
 </suite> <!-- Failed suite [Suite] -->

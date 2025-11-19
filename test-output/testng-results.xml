@@ -1,54 +1,78 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
+<testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-11-17T14:49:31 IST" name="Default suite" finished-at="2025-11-17T14:49:41 IST" duration-ms="9330">
+  <suite started-at="2025-11-17T15:58:03 IST" name="Suite" finished-at="2025-11-17T15:58:22 IST" duration-ms="18840">
     <groups>
     </groups>
-    <test started-at="2025-11-17T14:49:31 IST" name="Default test" finished-at="2025-11-17T14:49:41 IST" duration-ms="9330">
-      <class name="Learning.Tests.CreateCourse">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Learning.Tests.CreateCourse@693fe6c9]" started-at="2025-11-17T14:49:31 IST" name="TestBase" finished-at="2025-11-17T14:49:36 IST" duration-ms="4309" status="PASS">
+    <test started-at="2025-11-17T15:58:03 IST" name="Test1" finished-at="2025-11-17T15:58:10 IST" duration-ms="6926">
+      <class name="IDP.Tests.CreateIDP">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:IDP.Tests.CreateIDP@52af26ee]" started-at="2025-11-17T15:58:04 IST" name="TestBase" finished-at="2025-11-17T15:58:07 IST" duration-ms="2887" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="createCourse()[pri:1, instance:Learning.Tests.CreateCourse@693fe6c9]" started-at="2025-11-17T14:49:36 IST" name="createCourse" finished-at="2025-11-17T14:49:37 IST" duration-ms="1411" status="PASS">
+        <test-method signature="createIdp()[pri:1, instance:IDP.Tests.CreateIDP@52af26ee]" started-at="2025-11-17T15:58:07 IST" name="createIdp" finished-at="2025-11-17T15:58:08 IST" duration-ms="1564" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createCourse -->
-        <test-method signature="createCourseWithoutTitle()[pri:2, instance:Learning.Tests.CreateCourse@693fe6c9]" started-at="2025-11-17T14:49:37 IST" name="createCourseWithoutTitle" finished-at="2025-11-17T14:49:38 IST" duration-ms="1181" status="PASS">
+        </test-method> <!-- createIdp -->
+        <test-method signature="mandatoryValidation()[pri:2, instance:IDP.Tests.CreateIDP@52af26ee]" started-at="2025-11-17T15:58:08 IST" name="mandatoryValidation" finished-at="2025-11-17T15:58:09 IST" duration-ms="1146" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createCourseWithoutTitle -->
-        <test-method signature="createCourseWithDescription()[pri:3, instance:Learning.Tests.CreateCourse@693fe6c9]" started-at="2025-11-17T14:49:38 IST" name="createCourseWithDescription" finished-at="2025-11-17T14:49:39 IST" duration-ms="1199" status="PASS">
+        </test-method> <!-- mandatoryValidation -->
+        <test-method signature="withSpecialCharacters()[pri:3, instance:IDP.Tests.CreateIDP@52af26ee]" started-at="2025-11-17T15:58:09 IST" name="withSpecialCharacters" finished-at="2025-11-17T15:58:10 IST" duration-ms="1154" status="PASS">
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createCourseWithDescription -->
-        <test-method signature="createCourseWithAllFields()[pri:4, instance:Learning.Tests.CreateCourse@693fe6c9]" started-at="2025-11-17T14:49:39 IST" name="createCourseWithAllFields" finished-at="2025-11-17T14:49:41 IST" duration-ms="1180" status="PASS">
-          <reporter-output>
-          </reporter-output>
-        </test-method> <!-- createCourseWithAllFields -->
-<testng-results ignored="0" total="1" passed="0" failed="1" skipped="0">
-  <reporter-output>
-  </reporter-output>
-  <suite started-at="2025-11-06T16:04:28 IST" name="Default suite" finished-at="2025-11-06T16:04:35 IST" duration-ms="7353">
-    <groups>
-    </groups>
-    <test started-at="2025-11-06T16:04:28 IST" name="Default test" finished-at="2025-11-06T16:04:35 IST" duration-ms="7353">
-      <class name="Learning.Tests.CreateCourse">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Learning.Tests.CreateCourse@21e360a]" started-at="2025-11-06T16:04:28 IST" name="TestBase" finished-at="2025-11-06T16:04:34 IST" duration-ms="5623" status="PASS">
+        </test-method> <!-- withSpecialCharacters -->
+      </class> <!-- IDP.Tests.CreateIDP -->
+    </test> <!-- Test1 -->
+    <test started-at="2025-11-17T15:58:11 IST" name="Test2" finished-at="2025-11-17T15:58:15 IST" duration-ms="4366">
+      <class name="IDP.Tests.FetchIDP">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:IDP.Tests.FetchIDP@55634720]" started-at="2025-11-17T15:58:11 IST" name="TestBase" finished-at="2025-11-17T15:58:12 IST" duration-ms="1796" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="createCourse()[pri:0, instance:Learning.Tests.CreateCourse@21e360a]" started-at="2025-11-06T16:04:34 IST" name="createCourse" finished-at="2025-11-06T16:04:35 IST" duration-ms="1693" status="FAIL">
+        <test-method signature="fetchAllIdp()[pri:5, instance:IDP.Tests.FetchIDP@55634720]" started-at="2025-11-17T15:58:12 IST" name="fetchAllIdp" finished-at="2025-11-17T15:58:14 IST" duration-ms="1448" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchAllIdp -->
+        <test-method signature="fetchSingleIdp()[pri:6, instance:IDP.Tests.FetchIDP@55634720]" started-at="2025-11-17T15:58:14 IST" name="fetchSingleIdp" finished-at="2025-11-17T15:58:15 IST" duration-ms="1119" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- fetchSingleIdp -->
+      </class> <!-- IDP.Tests.FetchIDP -->
+    </test> <!-- Test2 -->
+    <test started-at="2025-11-17T15:58:15 IST" name="Test3" finished-at="2025-11-17T15:58:18 IST" duration-ms="2910">
+      <class name="IDP.Tests.CreateMilestone">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:IDP.Tests.CreateMilestone@4efac082]" started-at="2025-11-17T15:58:15 IST" name="TestBase" finished-at="2025-11-17T15:58:17 IST" duration-ms="1754" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="createMilestone()[pri:4, instance:IDP.Tests.CreateMilestone@4efac082]" started-at="2025-11-17T15:58:17 IST" name="createMilestone" finished-at="2025-11-17T15:58:18 IST" duration-ms="1153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- createMilestone -->
+      </class> <!-- IDP.Tests.CreateMilestone -->
+    </test> <!-- Test3 -->
+    <test started-at="2025-11-17T15:58:18 IST" name="Test4" finished-at="2025-11-17T15:58:22 IST" duration-ms="4390">
+      <class name="IDP.Tests.DeleteIDP">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:IDP.Tests.DeleteIDP@7db12bb6]" started-at="2025-11-17T15:58:18 IST" name="TestBase" finished-at="2025-11-17T15:58:20 IST" duration-ms="1741" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="deleteIdp()[pri:7, instance:IDP.Tests.DeleteIDP@7db12bb6]" started-at="2025-11-17T15:58:20 IST" name="deleteIdp" finished-at="2025-11-17T15:58:21 IST" duration-ms="1122" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- deleteIdp -->
+        <test-method signature="deleteIdp1()[pri:8, instance:IDP.Tests.DeleteIDP@7db12bb6]" started-at="2025-11-17T15:58:21 IST" name="deleteIdp1" finished-at="2025-11-17T15:58:22 IST" duration-ms="1520" status="FAIL">
           <exception class="java.lang.AssertionError">
             <message>
               <![CDATA[1 expectation failed.
-Expected status code <200> but was <201>.
+Expected status code <422> but was <204>.
 ]]>
             </message>
             <full-stacktrace>
               <![CDATA[java.lang.AssertionError: 1 expectation failed.
-Expected status code <200> but was <201>.
+Expected status code <422> but was <204>.
 
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance0(Native Method)
 at java.base/jdk.internal.reflect.NativeConstructorAccessorImpl.newInstance(NativeConstructorAccessorImpl.java:64)
@@ -63,9 +87,6 @@ at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(Abstrac
 at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
 at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
 at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:125)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:139)
 at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
 at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
@@ -75,17 +96,12 @@ at java.base/java.lang.reflect.Method.invoke(Method.java:564)
 at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
 at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
 at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
 at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
 at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallCurrent(CallSiteArray.java:49)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:171)
-at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+at io.restassured.specification.ResponseSpecification$statusCode$1.callCurrent(Unknown Source)
 at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
 at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-at Learning.Tests.CreateCourse.createCourse(CreateCourse.java:28)
+at IDP.Tests.DeleteIDP.deleteIdp1(DeleteIDP.java:41)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
 at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
 at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
@@ -119,8 +135,8 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
-        </test-method> <!-- createCourse -->
-      </class> <!-- Learning.Tests.CreateCourse -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        </test-method> <!-- deleteIdp1 -->
+      </class> <!-- IDP.Tests.DeleteIDP -->
+    </test> <!-- Test4 -->
+  </suite> <!-- Suite -->
 </testng-results>
