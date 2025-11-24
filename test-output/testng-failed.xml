@@ -7,12 +7,47 @@
   </listeners>
   <test thread-count="5" name="Test4(failed)">
     <classes>
+<<<<<<< HEAD
+=======
+      <class name="Feedback.Tests.RequestFeedback">
+        <methods>
+          <include name="testing"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Feedback.Tests.RequestFeedback -->
       <class name="IDP.Tests.DeleteIDP">
         <methods>
           <include name="deleteIdp1"/>
           <include name="TestBase"/>
         </methods>
       </class> <!-- IDP.Tests.DeleteIDP -->
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+=======
+      <class name="Rewards.Tests.AwardPoints">
+        <methods>
+          <include name="awardPoints"/>
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
+      <class name="IDP.Tests.DeleteIDP">
+        <methods>
+          <include name="deleteIdp1"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- IDP.Tests.DeleteIDP -->
+<<<<<<< HEAD
+=======
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
     </classes>
   </test> <!-- Test4(failed) -->
 </suite> <!-- Failed suite [Suite] -->

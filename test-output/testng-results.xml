@@ -1,5 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
+<<<<<<< HEAD
 <testng-results ignored="0" total="8" passed="7" failed="1" skipped="0">
+=======
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-18T10:36:37 IST" name="Default suite" finished-at="2025-11-18T10:36:42 IST" duration-ms="5082">
+    <groups>
+    </groups>
+    <test started-at="2025-11-18T10:36:37 IST" name="Default test" finished-at="2025-11-18T10:36:42 IST" duration-ms="5082">
+      <class name="Feedback.Tests.RequestFeedback">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Feedback.Tests.RequestFeedback@bae7dc0]" started-at="2025-11-18T10:36:37 IST" name="TestBase" finished-at="2025-11-18T10:36:40 IST" duration-ms="3504" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="testing()[pri:0, instance:Feedback.Tests.RequestFeedback@bae7dc0]" started-at="2025-11-18T10:36:40 IST" name="testing" finished-at="2025-11-18T10:36:42 IST" duration-ms="1551" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- testing -->
+      </class> <!-- Feedback.Tests.RequestFeedback -->
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
   <reporter-output>
   </reporter-output>
   <suite started-at="2025-11-19T16:00:36 IST" name="Suite" finished-at="2025-11-19T16:01:01 IST" duration-ms="25061">
@@ -135,8 +156,16 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
           </exception> <!-- java.lang.AssertionError -->
           <reporter-output>
           </reporter-output>
+<<<<<<< HEAD
         </test-method> <!-- deleteIdp1 -->
       </class> <!-- IDP.Tests.DeleteIDP -->
     </test> <!-- Test4 -->
   </suite> <!-- Suite -->
+=======
+        </test-method> <!-- createCourse -->
+      </class> <!-- Learning.Tests.CreateCourse -->
+
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
 </testng-results>

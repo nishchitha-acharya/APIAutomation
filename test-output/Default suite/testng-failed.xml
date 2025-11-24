@@ -4,8 +4,14 @@
   <test thread-count="5" name="Default test(failed)">
     <classes>
 <<<<<<< HEAD
+<<<<<<< HEAD
       <class name="IDP.Tests.CreateIDP">
 =======
+=======
+      <class name="Feedback.Tests.RequestFeedback">
+        <methods>
+          <include name="testing"/>
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
       <class name="Rewards.Tests.AwardPoints">
         <methods>
           <include name="awardPoints"/>
@@ -18,11 +24,24 @@
           <include name="awardPoints1"/>
         </methods>
 <<<<<<< HEAD
+<<<<<<< HEAD
       </class> <!-- IDP.Tests.CreateIDP -->
 =======
       </class> <!-- Rewards.Tests.AwardPoints -->
       </class> <!-- Learning.Tests.CreateCourse -->
 >>>>>>> 0329bf711112317dd658a481583380a2f6b174fb
+=======
+      </class> <!-- Feedback.Tests.RequestFeedback -->
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+      </class> <!-- Rewards.Tests.AwardPoints -->
+      </class> <!-- Learning.Tests.CreateCourse -->
+
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

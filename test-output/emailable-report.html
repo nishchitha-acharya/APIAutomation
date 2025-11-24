@@ -8,12 +8,22 @@
 <body>
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
+<<<<<<< HEAD
 <tr><th colspan="8">Suite</th></tr>
 <tr><td><a href="#t0">Test1</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">10,178</td><td></td><td></td></tr>
 <tr class="stripe"><td><a href="#t1">Test2</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">5,751</td><td></td><td></td></tr>
 <tr><td><a href="#t2">Test3</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">3,236</td><td></td><td></td></tr>
 <tr class="stripe"><td><a href="#t3">Test4</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num attn">1</td><td class="num">5,360</td><td></td><td></td></tr>
 <tr><th>Total</th><th class="num">7</th><th class="num">0</th><th class="num">0</th><th class="num attn">1</th><th class="num">24,525</th><th colspan="2"></th></tr>
+=======
+<tr><th colspan="8">Default suite</th></tr>
+<tr><td><a href="#t0">Default test</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">5,082</td><td></td><td></td></tr>
+</table>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Default suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Default test &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">Feedback.Tests.RequestFeedback</td><td><a href="#m0">testing</a></td><td rowspan="1">1763442400826</td><td rowspan="1">1551</td></tr></tbody>
+</table>
+<h2>Default test</h2><h3 id="m0">Feedback.Tests.RequestFeedback#testing</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<tr><td><a href="#t0">Default test</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">8,351</td><td></td><td></td></tr>
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
 </table>
 <table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test1 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">IDP.Tests.CreateIDP</td><td><a href="#m0">createIdp</a></td><td rowspan="1">1763548240523</td><td rowspan="1">2475</td></tr><tr class="passedeven"><td><a href="#m1">mandatoryValidation</a></td><td rowspan="1">1763548243007</td><td rowspan="1">1580</td></tr><tr class="passedeven"><td><a href="#m2">withSpecialCharacters</a></td><td rowspan="1">1763548244589</td><td rowspan="1">1662</td></tr></tbody>
 <tbody id="t1"><tr><th colspan="4">Test2 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">IDP.Tests.FetchIDP</td><td><a href="#m3">fetchAllIdp</a></td><td rowspan="1">1763548248896</td><td rowspan="1">1982</td></tr><tr class="passedeven"><td><a href="#m4">fetchSingleIdp</a></td><td rowspan="1">1763548250881</td><td rowspan="1">1488</td></tr></tbody>
@@ -47,7 +57,27 @@ Expected status code &lt;422&gt; but was &lt;204&gt;.
 	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
 	at IDP.Tests.DeleteIDP.deleteIdp1(DeleteIDP.java:41)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+<<<<<<< HEAD
 ... Removed 38 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m7">IDP.Tests.DeleteIDP#deleteIdp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+=======
+	at org.testng.TestRunner.privateRun(TestRunner.java:794)
+	at org.testng.TestRunner.run(TestRunner.java:596)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:377)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:371)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:332)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:276)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:53)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:96)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1212)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1134)
+	at org.testng.TestNG.runSuites(TestNG.java:1063)
+	at org.testng.TestNG.run(TestNG.java:1031)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:251)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
+</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
 </body>
 </html>
