@@ -6,6 +6,25 @@
   </listeners>
   <test thread-count="5" name="Test4(failed)">
     <classes>
+      <class name="Feedback.Tests.RequestFeedback">
+        <methods>
+          <include name="testing"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Feedback.Tests.RequestFeedback -->
+      <class name="IDP.Tests.DeleteIDP">
+        <methods>
+          <include name="deleteIdp1"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- IDP.Tests.DeleteIDP -->
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+=======
       <class name="Rewards.Tests.AwardPoints">
         <methods>
           <include name="awardPoints"/>
@@ -23,6 +42,7 @@
           <include name="TestBase"/>
         </methods>
       </class> <!-- Learning.Tests.CreateCourse -->
+
     </classes>
   </test> <!-- Test4(failed) -->
 </suite> <!-- Failed suite [Suite] -->

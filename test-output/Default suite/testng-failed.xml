@@ -3,6 +3,9 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
+      <class name="Feedback.Tests.RequestFeedback">
+        <methods>
+          <include name="testing"/>
       <class name="Rewards.Tests.AwardPoints">
         <methods>
           <include name="awardPoints"/>
@@ -12,8 +15,16 @@
           <include name="TestBase"/>
           <include name="awardPoints1"/>
         </methods>
+      </class> <!-- Feedback.Tests.RequestFeedback -->
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
       </class> <!-- Rewards.Tests.AwardPoints -->
       </class> <!-- Learning.Tests.CreateCourse -->
+
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

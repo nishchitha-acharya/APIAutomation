@@ -83,4 +83,5 @@ at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:77)
 ]]>
     </failure>
   </testcase> <!-- createCourse -->
+
 </testsuite> <!-- Default test -->
