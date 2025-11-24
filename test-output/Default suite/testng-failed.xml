@@ -3,13 +3,26 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
+<<<<<<< HEAD
       <class name="IDP.Tests.CreateIDP">
+=======
+      <class name="Rewards.Tests.AwardPoints">
+        <methods>
+          <include name="awardPoints"/>
+      <class name="Learning.Tests.CreateCourse">
+>>>>>>> 0329bf711112317dd658a481583380a2f6b174fb
         <methods>
           <include name="createIdp"/>
           <include name="mandatoryValidation"/>
           <include name="TestBase"/>
+          <include name="awardPoints1"/>
         </methods>
+<<<<<<< HEAD
       </class> <!-- IDP.Tests.CreateIDP -->
+=======
+      </class> <!-- Rewards.Tests.AwardPoints -->
+      </class> <!-- Learning.Tests.CreateCourse -->
+>>>>>>> 0329bf711112317dd658a481583380a2f6b174fb
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
