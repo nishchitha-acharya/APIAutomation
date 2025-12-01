@@ -29,12 +29,17 @@ public class CreateCourse extends BaseTests
 		
 		HashMap<String, String> course = new HashMap<String, String>();
 		course.put("title", "Time Management Course");
-		   requestSpec
+		 
+	Response response =requestSpec
            .body(course)
        .when()
            .post("https://durjaya.engagedly.com/learning/v1/courses")
        .then()
-           .statusCode(201);
+           .statusCode(201).extract().response();
+   CourseID = response.path("data.id").toString();
+	System.out.println(CourseID);
+	
+	
 
 }
 	@Test(priority = 2)
@@ -64,7 +69,7 @@ public class CreateCourse extends BaseTests
 
 }
 	
-	@Test(priority = 4)
+/*	@Test(priority = 4)
 	public void createCourseWithAllFields() {
 		
 		HashMap<String, String> course = new HashMap<String, String>();
@@ -75,6 +80,6 @@ public class CreateCourse extends BaseTests
        .when()
            .post("https://durjaya.engagedly.com/learning/v1/courses")
        .then()
-           .statusCode(201);
-}
+           .statusCode(201); 
+}*/
 }

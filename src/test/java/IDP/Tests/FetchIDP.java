@@ -20,7 +20,7 @@ import io.restassured.response.Response;
 
 public class FetchIDP extends BaseTests{
 	
-	@Test(priority=5)// Fetch all IDP's
+	@Test(priority=8)// Fetch all IDP's
 	public void fetchAllIdp() {
 		
 		// RestAssured.given()
@@ -39,7 +39,7 @@ public class FetchIDP extends BaseTests{
          ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
 
 }
-	@Test(priority=6)// Fetch single IDP
+	@Test(priority=9)// Fetch single IDP
 	public void fetchSingleIdp() {
 		
 		// RestAssured.given()
