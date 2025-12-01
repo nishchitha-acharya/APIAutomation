@@ -1,9 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<<<<<<< HEAD
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
       <class name="Learning.Tests.DeleteCourse">
+=======
+<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
+  <parameter name="moduleName" value="IDPModule"/>
+  <listeners>
+    <listener class-name="TestComponent.ExtentListeners"/>
+  </listeners>
+  <test thread-count="5" name="Test4(failed)">
+    <classes>
+<<<<<<< HEAD
+=======
+      <class name="Feedback.Tests.RequestFeedback">
+        <methods>
+          <include name="testing"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Feedback.Tests.RequestFeedback -->
+      <class name="IDP.Tests.DeleteIDP">
+>>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
         <methods>
           <include name="deleteCourse"/>
           <include name="TestBase"/>
@@ -18,7 +37,31 @@
           <include name="TestBase"/>
         </methods>
       </class> <!-- Learning.Tests.CreateCourse -->
+<<<<<<< HEAD
 >>>>>>> 6ec3d8638fb8f9ccdf93c0b27ba1de2c00eb8d0c
+=======
+=======
+      <class name="Rewards.Tests.AwardPoints">
+        <methods>
+          <include name="awardPoints"/>
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
+      <class name="IDP.Tests.DeleteIDP">
+        <methods>
+          <include name="deleteIdp1"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- IDP.Tests.DeleteIDP -->
+<<<<<<< HEAD
+=======
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+
+>>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
+>>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
