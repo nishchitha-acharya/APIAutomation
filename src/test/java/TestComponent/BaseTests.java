@@ -2,15 +2,11 @@ package TestComponent;
 
 import java.io.FileInputStream;
 
-import java.io.FileNotFoundException;
 import java.io.IOException;
 import java.util.HashMap;
 import java.util.Properties;
 
 import org.testng.annotations.BeforeClass;
-import org.testng.annotations.Listeners;
-
-
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
@@ -19,11 +15,9 @@ import io.restassured.specification.RequestSpecification;
 public class BaseTests {
 	protected String cookieValue;
 	protected RequestSpecification requestSpec;
-<<<<<<< HEAD
-=======
-	
->>>>>>> 69b88c8cffebecf4f42ca89582a6500e31c9cbdd
+
 	public static String CourseID;
+
 	public static String idpId;
 	public static String idpId1;
 	public static String idpTitle;  

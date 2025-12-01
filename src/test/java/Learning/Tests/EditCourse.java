@@ -10,13 +10,13 @@ import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
-@Listeners(ExtentListeners.class)
+
 public class EditCourse extends BaseTests {
 
-    @Test(priority = 6)
+    @Test(priority = 5)
     public void editCourse() {
 
-        System.out.println(CourseID);
+      
 
         HashMap<String, String> map = new HashMap<String, String>();
         map.put("title", "edited ");

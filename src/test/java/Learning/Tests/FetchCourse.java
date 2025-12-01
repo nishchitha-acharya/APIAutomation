@@ -8,7 +8,6 @@ import static org.hamcrest.Matchers.*;
 import java.util.HashMap;
 import java.util.Map;
 
-import org.json.JSONObject;
 import org.testng.Assert;
 import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
@@ -21,11 +20,10 @@ import io.restassured.response.Response;
 
 public class FetchCourse extends BaseTests {
 
-    @Test(priority = 5)
+    @Test(priority = 4)
     public void fetchCourse() {
 
-        System.out.println(CourseID);
-      
+        
 
         Response response = requestSpec
                 

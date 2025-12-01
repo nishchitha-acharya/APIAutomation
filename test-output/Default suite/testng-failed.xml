@@ -3,56 +3,14 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-<<<<<<< HEAD
-<<<<<<< HEAD
-
-      <class name="Learning.Tests.DeleteCourse">
-        <methods>
-          <include name="deleteCourse"/>
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
-=======
->>>>>>> 69b88c8cffebecf4f42ca89582a6500e31c9cbdd
       <class name="IDP.Tests.CreateIDP">
         <methods>
           <include name="createIdp"/>
           <include name="withSpecialCharacters"/>
           <include name="mandatoryValidation"/>
->>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
           <include name="TestBase"/>
         </methods>
-<<<<<<< HEAD
-<<<<<<< HEAD
-      </class> <!-- Learning.Tests.DeleteCourse -->
-=======
-<<<<<<< HEAD
-<<<<<<< HEAD
       </class> <!-- IDP.Tests.CreateIDP -->
-=======
-      </class> <!-- Rewards.Tests.AwardPoints -->
-      </class> <!-- Learning.Tests.CreateCourse -->
->>>>>>> 0329bf711112317dd658a481583380a2f6b174fb
-=======
-      </class> <!-- Feedback.Tests.RequestFeedback -->
->>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
-      <class name="Learning.Tests.CreateCourse">
-        <methods>
-          <include name="createCourse"/>
-          <include name="TestBase"/>
-        </methods>
-      </class> <!-- Learning.Tests.CreateCourse -->
-<<<<<<< HEAD
-
-=======
-      </class> <!-- Rewards.Tests.AwardPoints -->
-      </class> <!-- Learning.Tests.CreateCourse -->
-
->>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
->>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
-=======
-      </class> <!-- IDP.Tests.CreateIDP -->
->>>>>>> 69b88c8cffebecf4f42ca89582a6500e31c9cbdd
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

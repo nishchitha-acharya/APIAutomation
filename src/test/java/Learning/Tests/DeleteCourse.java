@@ -17,7 +17,7 @@ import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
 public class DeleteCourse extends BaseTests {
-	@Test(priority = 7) 
+	@Test(priority = 6) 
 	public void deleteCourse() {
 
 		 given()
@@ -25,22 +25,9 @@ public class DeleteCourse extends BaseTests {
          .when()
          .delete("https://durjaya.engagedly.com/learning/v1/courses/"+CourseID)
          .then()
-         .statusCode(204);
+         .statusCode(204).log().all();
 
     
 	} 
-	/*@Test(priority = 8)
-	public void deleteCourse1() {
-
-		 given()
-        .spec(requestSpec)
-        .when()
-        .delete("https://durjaya.engagedly.com/learning/v1/courses"+CourseID)
-        .then()
-        .statusCode(422);
-
-   
-	} */
-	
 
 }
