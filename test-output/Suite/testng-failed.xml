@@ -5,6 +5,16 @@
   <listeners>
     <listener class-name="TestComponent.ExtentListeners"/>
   </listeners>
+  <test thread-count="5" name="Test3(failed)">
+    <classes>
+      <class name="IDP.Tests.CreateMilestone">
+        <methods>
+          <include name="TestBase"/>
+          <include name="tc_createMilestone_InvalidDateFormat"/>
+        </methods>
+      </class> <!-- IDP.Tests.CreateMilestone -->
+    </classes>
+  </test> <!-- Test3(failed) -->
   <test thread-count="5" name="Test4(failed)">
     <classes>
       <class name="IDP.Tests.DeleteIDP">

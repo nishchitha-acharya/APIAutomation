@@ -11,16 +11,18 @@
   <listeners>
     <listener class-name="TestComponent.ExtentListeners"/>
   </listeners>
+  <test thread-count="5" name="Test3(failed)">
+    <classes>
+      <class name="IDP.Tests.CreateMilestone">
+        <methods>
+          <include name="TestBase"/>
+          <include name="tc_createMilestone_InvalidDateFormat"/>
+        </methods>
+      </class> <!-- IDP.Tests.CreateMilestone -->
+    </classes>
+  </test> <!-- Test3(failed) -->
   <test thread-count="5" name="Test4(failed)">
     <classes>
-<<<<<<< HEAD
-=======
-      <class name="Feedback.Tests.RequestFeedback">
-        <methods>
-          <include name="testing"/>
-          <include name="TestBase"/>
-        </methods>
-      </class> <!-- Feedback.Tests.RequestFeedback -->
       <class name="IDP.Tests.DeleteIDP">
 >>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
         <methods>
@@ -31,6 +33,7 @@
       </class> <!-- Learning.Tests.DeleteCourse -->
 =======
       </class> <!-- IDP.Tests.DeleteIDP -->
+<<<<<<< HEAD
       <class name="Learning.Tests.CreateCourse">
         <methods>
           <include name="createCourse"/>
@@ -62,6 +65,8 @@
 
 >>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
 >>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
+=======
+>>>>>>> 69b88c8cffebecf4f42ca89582a6500e31c9cbdd
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

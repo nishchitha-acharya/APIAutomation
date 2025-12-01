@@ -4,6 +4,7 @@
   <test thread-count="5" name="Default test(failed)">
     <classes>
 <<<<<<< HEAD
+<<<<<<< HEAD
 
       <class name="Learning.Tests.DeleteCourse">
         <methods>
@@ -11,25 +12,17 @@
 =======
 <<<<<<< HEAD
 <<<<<<< HEAD
+=======
+>>>>>>> 69b88c8cffebecf4f42ca89582a6500e31c9cbdd
       <class name="IDP.Tests.CreateIDP">
-=======
-=======
-      <class name="Feedback.Tests.RequestFeedback">
-        <methods>
-          <include name="testing"/>
->>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
-      <class name="Rewards.Tests.AwardPoints">
-        <methods>
-          <include name="awardPoints"/>
-      <class name="Learning.Tests.CreateCourse">
->>>>>>> 0329bf711112317dd658a481583380a2f6b174fb
         <methods>
           <include name="createIdp"/>
+          <include name="withSpecialCharacters"/>
           <include name="mandatoryValidation"/>
 >>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
           <include name="TestBase"/>
-          <include name="awardPoints1"/>
         </methods>
+<<<<<<< HEAD
 <<<<<<< HEAD
       </class> <!-- Learning.Tests.DeleteCourse -->
 =======
@@ -57,6 +50,9 @@
 
 >>>>>>> 0aa36ae0035b48f06683602689deb3c3a3cbd983
 >>>>>>> 9b55a541e583bbe03a57115a0e5998486675f721
+=======
+      </class> <!-- IDP.Tests.CreateIDP -->
+>>>>>>> 69b88c8cffebecf4f42ca89582a6500e31c9cbdd
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

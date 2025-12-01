@@ -19,6 +19,10 @@ import io.restassured.specification.RequestSpecification;
 public class BaseTests {
 	protected String cookieValue;
 	protected RequestSpecification requestSpec;
+<<<<<<< HEAD
+=======
+	
+>>>>>>> 69b88c8cffebecf4f42ca89582a6500e31c9cbdd
 	public static String CourseID;
 	public static String idpId;
 	public static String idpId1;
