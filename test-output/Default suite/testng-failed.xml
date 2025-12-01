@@ -3,12 +3,20 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
+
       <class name="Learning.Tests.DeleteCourse">
         <methods>
           <include name="deleteCourse"/>
           <include name="TestBase"/>
         </methods>
       </class> <!-- Learning.Tests.DeleteCourse -->
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

@@ -8,7 +8,17 @@
           <include name="deleteCourse"/>
           <include name="TestBase"/>
         </methods>
+<<<<<<< HEAD
       </class> <!-- Learning.Tests.DeleteCourse -->
+=======
+      </class> <!-- IDP.Tests.DeleteIDP -->
+      <class name="Learning.Tests.CreateCourse">
+        <methods>
+          <include name="createCourse"/>
+          <include name="TestBase"/>
+        </methods>
+      </class> <!-- Learning.Tests.CreateCourse -->
+>>>>>>> 6ec3d8638fb8f9ccdf93c0b27ba1de2c00eb8d0c
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->
