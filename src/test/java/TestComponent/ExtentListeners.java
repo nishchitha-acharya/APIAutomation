@@ -18,8 +18,38 @@ public class ExtentListeners extends BaseTests implements ITestListener {
 
     private static final String REPORT_PATH =
             System.getProperty("user.dir") + "/test-output/ExtentReport.html";
+    @Override
+    public synchronized void onStart(ITestContext context) {
 
-	@Override
+        String moduleName = context.getSuite().getParameter("moduleName");
+
+        if (moduleName == null || moduleName.isEmpty()) {
+            moduleName = "Report";
+        }
+
+        String reportPath = System.getProperty("user.dir")
+                + "/test-output/" 
+                + moduleName + "_" 
+                + System.currentTimeMillis() 
+                + ".html";
+
+        ExtentSparkReporter spark = new ExtentSparkReporter(reportPath);
+        spark.config().setDocumentTitle("Automation Report");
+        spark.config().setReportName("Test Execution Results - " + moduleName);
+        spark.config().setTheme(Theme.STANDARD);
+
+        extent = new ExtentReports();
+        extent.attachReporter(spark);
+
+        extent.setSystemInfo("Project", moduleName);
+      
+        extent.setSystemInfo("Environment", "Production");
+
+        System.out.println("===== Extent Report Started for " + moduleName + " =====");
+    }
+
+
+	/*@Override
 	public synchronized void onStart(ITestContext context) {
 		 if (extent == null) { // create only once
 	            ExtentSparkReporter spark = new ExtentSparkReporter(REPORT_PATH);
@@ -36,7 +66,8 @@ public class ExtentListeners extends BaseTests implements ITestListener {
 
 	            System.out.println("===== Extent Report Started =====");
 	        }
-	}
+	} */
+	
 
 	@Override
 	public synchronized void onTestStart(ITestResult result) {

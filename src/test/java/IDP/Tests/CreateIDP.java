@@ -1,100 +1,116 @@
 package IDP.Tests;
-import static io.restassured.RestAssured.given;
-import static io.restassured.matcher.RestAssuredMatchers.*;
 
+import static io.restassured.RestAssured.given;
 import static org.hamcrest.Matchers.*;
 
+import java.time.LocalDate;
+import java.time.format.DateTimeFormatter;
 import java.util.HashMap;
+import java.util.Locale;
 import java.util.Map;
 
-import org.json.JSONObject;
-import org.testng.Assert;
-import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
 import TestComponent.ExtentListeners;
-import io.restassured.RestAssured;
-import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
+public class CreateIDP extends BaseTests {
 
-public class CreateIDP extends BaseTests{
-	
-	
-	@Test(priority = 1) // Creating IDP with all the mandatory fields
-	public void createIdp() {
-		
-		
-		idpTitle = "Learn automation"  + System.currentTimeMillis();
-	
-		HashMap<String, String> data1 = new HashMap<String, String>();
-		data1.put("title", idpTitle);
-		data1.put("start_date", "Jul 30, 2025");
-		data1.put("end_date", "Jul 30, 2025");
-		
-	 	Response response = 
-	    given().spec(requestSpec)
-	 			
-		.body(data1)
-		
-		.when()
-		.post("https://durjaya.engagedly.com/growth/v1/development-plans")
-		
-	
-		
-		.then()
+    // Returns today's date in "Dec 01, 2025" format
+    public String currentFormattedDate() {
+        DateTimeFormatter formatter = DateTimeFormatter.ofPattern("MMM dd, yyyy", Locale.ENGLISH);
+        return LocalDate.now().format(formatter);
+    }
 
-		.body("title", equalTo(idpTitle))
-		.statusCode(201).extract().response();
+    // ------------------- 1️⃣ CREATE IDP (POSITIVE) -------------------
+    @Test(priority = 1)
+    public void createIdp() {
 
-	 	idpId = response.path("id").toString();
-	 	System.out.println(idpId);
-	 	
-	 	ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
-	    ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
-	} 
-	
-	@Test(priority = 2) // mandatory field validation
-	public void mandatoryValidation() {
+        idpTitle = "Learn automation " + System.currentTimeMillis();
 
-		HashMap<String, String> data1 = new HashMap<String, String>();
-		data1.put("title", "");
-		data1.put("start_date", "");
-		data1.put("end_date", "");
-	    Response response = requestSpec
-        .body(data1)
-        .when()
-        .post("https://durjaya.engagedly.com/growth/v1/development-plans")
-        .then()
-        .statusCode(422)
-        .body("error_code", equalTo("ValidationError"))
-        .body("errors[0].messages.errors[0].message", equalTo("can't be blank"))
-        .log().all().extract().response();
-	
-	ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
-    ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
-		
-	
-	}
-	@Test(priority = 3) // with special character 
-	public void withSpecialCharacters() {
-		
+        String uiDate = currentFormattedDate(); // "Dec 01, 2025"
 
-		HashMap<String, String> data1 = new HashMap<String, String>();
-		data1.put("title", "!@#$%^&*P_PLKkkf!@#$%*(OW:?<M??nw>;");
-		data1.put("start_date", "Jul 30, 2025");
-		data1.put("end_date", "Jul 30, 2025");
+        Map<String, Object> body = new HashMap<>();
+        body.put("title", idpTitle);
+        body.put("start_date", uiDate);
+        body.put("end_date", uiDate);
+        body.put("description", "IDP created via automation");
 
-	 	Response response1= requestSpec.body(data1)
+        Response response =
+                given().spec(requestSpec)
+                        .body(body)
+                .when()
+                        .post("https://durjaya.engagedly.com/growth/v1/development-plans")
+                .then()
+                        .statusCode(201)
+                        .body("title", equalTo(idpTitle))
+                        .body("start_date", equalTo(uiDate))
+                        .body("end_date", equalTo(uiDate))
+                        .extract().response();
 
-				.when().post("https://durjaya.engagedly.com/growth/v1/development-plans").then()
-				.body("title", equalTo("!@#$%^&*P_PLKkkf!@#$%*(OW:?<M??nw>;"))
-				.statusCode(201).extract().response();
-	 	idpId1 = response1.path("id").toString();
-				        
-	} 
-	
+        idpId = response.path("id").toString();
+        System.out.println("Created IDP ID: " + idpId);
 
-	
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+       ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    } 
+
+    // ------------------- 2️⃣ MANDATORY FIELD NEGATIVE TEST -------------------
+    @Test(priority = 2)
+    public void mandatoryValidation() {
+
+        Map<String, Object> body = new HashMap<>();
+        body.put("title", "");
+        body.put("start_date", "");
+        body.put("end_date", "");
+
+        Response response =
+                given().spec(requestSpec)
+                        .body(body)
+                .when()
+                        .post("https://durjaya.engagedly.com/growth/v1/development-plans")
+                .then()
+                        .statusCode(422)
+                        .body("error_code", equalTo("ValidationError"))
+                        .body("errors[0].messages.errors[0].message", equalTo("can't be blank"))
+                        .extract().response();
+
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    }
+
+    // ------------------- 3️⃣ SPECIAL CHARACTER TITLE -------------------
+    @Test(priority = 3)
+    public void withSpecialCharacters() {
+
+        String title = "!@#$%^&*P_PLKkkf!@#$%*(OW:?<M??nw>;";
+        String uiDate = "Jul 30, 2025"; // send in "MMM dd, yyyy" format
+
+        Map<String, Object> body = new HashMap<>();
+        body.put("title", title);
+        body.put("start_date", uiDate);
+        body.put("end_date", uiDate);
+
+        Response response =
+                given().spec(requestSpec)
+                        .body(body)
+                .when()
+                        .post("https://durjaya.engagedly.com/growth/v1/development-plans")
+                .then()
+                        .statusCode(201)
+                        .body("title", equalTo(title))
+                        .body("start_date", equalTo(uiDate))
+                        .body("end_date", equalTo(uiDate))
+                        .extract().response();
+
+        idpId1 = response.path("id").toString();
+
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+       ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    } 
 }
+
+	
+
+	

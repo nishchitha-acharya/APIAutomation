@@ -18,7 +18,7 @@ import io.restassured.response.Response;
 
 public class DeleteIDP extends BaseTests{
 	
-	@Test(priority = 7) // Creating IDP with all the mandatory fields
+	@Test(priority = 10) // Creating IDP with all the mandatory fields
 	public void deleteIdp() {
 
 		 given()
@@ -30,7 +30,7 @@ public class DeleteIDP extends BaseTests{
 
     
 	} 
-	@Test(priority = 8)
+	@Test(priority =11)
 	public void deleteIdp1() {
 
 		 given()
@@ -38,7 +38,7 @@ public class DeleteIDP extends BaseTests{
         .when()
         .delete("https://durjaya.engagedly.com/growth/v1/development-plans/"+idpId1)
         .then()
-        .statusCode(422);
+        .statusCode(204);
 
    
 	} 
