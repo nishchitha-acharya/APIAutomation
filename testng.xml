@@ -3,6 +3,7 @@
 
 
 <suite name="Suite">
+<parameter name="moduleName" value="IDPModule" />
 
 <listeners>
         <listener class-name="TestComponent.ExtentListeners"/>
