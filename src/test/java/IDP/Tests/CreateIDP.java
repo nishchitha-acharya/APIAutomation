@@ -5,7 +5,9 @@ import static org.hamcrest.Matchers.*;
 
 import java.time.LocalDate;
 import java.time.format.DateTimeFormatter;
+import java.util.ArrayList;
 import java.util.HashMap;
+import java.util.List;
 import java.util.Locale;
 import java.util.Map;
 
@@ -81,6 +83,9 @@ public class CreateIDP extends BaseTests {
     }
 
     // ------------------- 3️⃣ SPECIAL CHARACTER TITLE -------------------
+      
+     
+    
     @Test(priority = 3)
     public void withSpecialCharacters() {
 
@@ -107,8 +112,82 @@ public class CreateIDP extends BaseTests {
         idpId1 = response.path("id").toString();
 
         ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
-       ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
-    } 
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    }   
+    
+    @Test(priority = 4)
+    public void createIDPWithSkillAndCompetency() {
+
+        String title = "hello";
+        String uiDate = "Jul 30, 2025";
+
+        // ------- MAIN FIELDS -------
+        Map<String, Object> body = new HashMap<>();
+        body.put("title", title);
+        body.put("start_date", uiDate);
+        body.put("end_date", uiDate);
+
+        // ------- TAG 0 -------
+        Map<String, Object> tag0 = new HashMap<>();
+        tag0.put("tag_key", "ENGAGEDLY-65e9840c7e5512050f4fc44f");
+        tag0.put("tag_value", "Ansible Automation");
+        tag0.put("tag_type", "skill");
+
+        // ------- TAG 1 -------
+        Map<String, Object> tag1 = new HashMap<>();
+        tag1.put("tag_key", "c6bfe642-7522-4ca0-95a9-0e3279e274e1");
+        tag1.put("tag_value", "Action Oriented");
+        tag1.put("tag_type", "competency");
+
+        List<Map<String, Object>> tagList = new ArrayList<>();
+        tagList.add(tag0);
+        tagList.add(tag1);
+
+        // ------- BUILD MULTIPART REQUEST -------
+        io.restassured.specification.RequestSpecification req = 
+                given().spec(requestSpec)
+                       .contentType("multipart/form-data");
+
+        // Add simple fields
+        for (Map.Entry<String, Object> entry : body.entrySet()) {
+            req.multiPart(entry.getKey(), entry.getValue().toString());
+        }
+
+        // Add tag arrays using bracket notation
+        for (int i = 0; i < tagList.size(); i++) {
+            Map<String, Object> tag = tagList.get(i);
+            for (Map.Entry<String, Object> entry : tag.entrySet()) {
+
+                String fullKey = String.format(
+                        "growth_development_tags_attributes[%d][%s]",
+                        i, entry.getKey()
+                );
+
+                req.multiPart(fullKey, entry.getValue().toString());
+            }
+        }
+
+        // ------- SEND REQUEST -------
+     Response response =   req.when()
+           .post("https://durjaya.engagedly.com/growth/v1/development-plans")
+        .then()
+           .log().all()
+           .statusCode(201)
+           .body("title", equalTo(title))
+           .body("start_date", equalTo(uiDate))
+           .body("end_date", equalTo(uiDate)).extract().response();
+     
+         String id=  response.path("id").toString();
+         System.out.println(id);
+         
+         req.delete("https://durjaya.engagedly.com/growth/v1/development-plans/"+id).then().statusCode(204);
+        
+        
+        
+        
+    }
+
+    
 }
 
 	

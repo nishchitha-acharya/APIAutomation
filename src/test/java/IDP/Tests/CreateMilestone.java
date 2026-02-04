@@ -99,7 +99,7 @@ public class CreateMilestone extends BaseTests {
         given().spec(requestSpec)
         .body(body)
         .when()
-                .post("/growth/v1/development-plans/9145/milestones")
+                .post("https://durjaya.engagedly.com/growth/v1/development-plans/9145/milestones")
         .then()
                 .statusCode(422);
     }

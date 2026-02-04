@@ -5,9 +5,7 @@
     <classes>
       <class name="IDP.Tests.CreateIDP">
         <methods>
-          <include name="createIdp"/>
-          <include name="withSpecialCharacters"/>
-          <include name="mandatoryValidation"/>
+          <include name="createIDPWithSkillAndCompetency"/>
           <include name="TestBase"/>
         </methods>
       </class> <!-- IDP.Tests.CreateIDP -->

@@ -93,7 +93,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">11 methods, 2 failed,   9 passed</span>
+                    <span class="method-stats">13 methods, 2 failed,   11 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title failed">Failed methods</span>
@@ -104,7 +104,7 @@
                     <div class="method-list-content failed suite-Suite">
                       <span>
                         <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.DeleteIDP" class="method navigator-link" hash-for-method="deleteIdp1">deleteIdp1</a> <!-- method navigator-link -->
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateMilestone" class="method navigator-link" hash-for-method="createMilestoneWithDueDate">createMilestoneWithDueDate</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -123,6 +123,11 @@
                     <div class="method-list-content passed suite-Suite">
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="createIDPWithSkillAndCompetency">createIDPWithSkillAndCompetency</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="createIdp">createIdp</a> <!-- method navigator-link -->
                       </span>
                       <br/>
@@ -133,17 +138,17 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateMilestone" class="method navigator-link" hash-for-method="createMilestoneWithDueDate">createMilestoneWithDueDate</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateMilestone" class="method navigator-link" hash-for-method="createMilestoneWithSpecialCharacter">createMilestoneWithSpecialCharacter</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="IDP.Tests.DeleteIDP" class="method navigator-link" hash-for-method="deleteIdp">deleteIdp</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.DeleteIDP" class="method navigator-link" hash-for-method="deleteIdp1">deleteIdp1</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -159,6 +164,11 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="mandatoryValidation">mandatoryValidation</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.FetchIDP" class="method navigator-link" hash-for-method="searchAndSortDevelopmentPlans">searchAndSortDevelopmentPlans</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -181,16 +191,16 @@
           <div class="suite-Suite-class-failed">
             <div class="main-panel-header rounded-window-top">
               <img src="failed.png"/>
-              <span class="class-name">IDP.Tests.DeleteIDP</span>
+              <span class="class-name">IDP.Tests.CreateMilestone</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="deleteIdp1">
-                  </a> <!-- deleteIdp1 -->
-                  <span class="method-name">deleteIdp1</span>
+                  <a name="createMilestoneWithDueDate">
+                  </a> <!-- createMilestoneWithDueDate -->
+                  <span class="method-name">createMilestoneWithDueDate</span>
                   <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;422&gt; but was &lt;204&gt;.
+Expected status code &lt;201&gt; but was &lt;500&gt;.
 
 	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)
 	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
@@ -208,7 +218,35 @@ Expected status code &lt;422&gt; but was &lt;204&gt;.
 	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
 	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
 	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-	at IDP.Tests.DeleteIDP.deleteIdp1(DeleteIDP.java:41)
+	at IDP.Tests.CreateMilestone.createMilestoneWithDueDate(CreateMilestone.java:91)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+... Removed 37 stack frames
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_createMilestone_InvalidDateFormat">
+                  </a> <!-- tc_createMilestone_InvalidDateFormat -->
+                  <span class="method-name">tc_createMilestone_InvalidDateFormat</span>
+                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
+Expected status code &lt;422&gt; but was &lt;500&gt;.
+
+	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
+	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
+	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
+	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
+	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
+	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
+	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
+	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
+	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
+	at IDP.Tests.CreateMilestone.tc_createMilestone_InvalidDateFormat(CreateMilestone.java:104)
 	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
 ... Removed 37 stack frames
 </div> <!-- stack-trace -->
@@ -216,108 +254,6 @@ Expected status code &lt;422&gt; but was &lt;204&gt;.
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suite-class-failed -->
-          <div class="suite-Suite-class-failed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
-              <span class="class-name">IDP.Tests.CreateMilestone</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="tc_createMilestone_InvalidDateFormat">
-                  </a> <!-- tc_createMilestone_InvalidDateFormat -->
-                  <span class="method-name">tc_createMilestone_InvalidDateFormat</span>
-                  <div class="stack-trace">java.net.ConnectException: Connection refused: connect
-	at java.base/sun.nio.ch.Net.connect0(Native Method)
-	at java.base/sun.nio.ch.Net.connect(Net.java:574)
-	at java.base/sun.nio.ch.Net.connect(Net.java:563)
-	at java.base/sun.nio.ch.NioSocketImpl.connect(NioSocketImpl.java:588)
-	at java.base/java.net.SocksSocketImpl.connect(SocksSocketImpl.java:333)
-	at java.base/java.net.Socket.connect(Socket.java:648)
-	at org.apache.http.conn.scheme.PlainSocketFactory.connectSocket(PlainSocketFactory.java:121)
-	at org.apache.http.impl.conn.DefaultClientConnectionOperator.openConnection(DefaultClientConnectionOperator.java:180)
-	at org.apache.http.impl.conn.ManagedClientConnectionImpl.open(ManagedClientConnectionImpl.java:326)
-	at org.apache.http.impl.client.DefaultRequestDirector.tryConnect(DefaultRequestDirector.java:605)
-	at org.apache.http.impl.client.DefaultRequestDirector.execute(DefaultRequestDirector.java:440)
-	at org.apache.http.impl.client.AbstractHttpClient.doExecute(AbstractHttpClient.java:835)
-	at org.apache.http.impl.client.CloseableHttpClient.execute(CloseableHttpClient.java:83)
-	at io.restassured.internal.RestAssuredHttpBuilder.doRequest(RestAssuredHttpBuilder.java:141)
-	at io.restassured.internal.http.HTTPBuilder.post(HTTPBuilder.java:349)
-	at io.restassured.internal.http.HTTPBuilder$post$2.call(Unknown Source)
-	at io.restassured.internal.RequestSpecificationImpl.sendRequest(RequestSpecificationImpl.groovy:1209)
-	at io.restassured.internal.RequestSpecificationImpl.this$2$sendRequest(RequestSpecificationImpl.groovy)
-	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
-	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1334)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1089)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1008)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:791)
-	at io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)
-	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.call(AbstractCallSite.java:166)
-	at io.restassured.internal.filter.SendRequestFilter.filter(SendRequestFilter.groovy:30)
-	at io.restassured.filter.Filter$filter.call(Unknown Source)
-	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
-	at io.restassured.filter.Filter$filter$0.call(Unknown Source)
-	at io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)
-	at io.restassured.filter.time.TimingFilter.filter(TimingFilter.java:56)
-	at io.restassured.filter.Filter$filter$0.call(Unknown Source)
-	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
-	at io.restassured.filter.Filter$filter.call(Unknown Source)
-	at io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)
-	at io.restassured.filter.FilterContext$next.call(Unknown Source)
-	at io.restassured.internal.filter.CsrfFilter.filter(CsrfFilter.groovy:70)
-	at io.restassured.filter.Filter$filter.call(Unknown Source)
-	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCall(CallSiteArray.java:45)
-	at io.restassured.filter.Filter$filter.call(Unknown Source)
-	at io.restassured.internal.filter.FilterContextImpl.next(FilterContextImpl.groovy:72)
-	at io.restassured.filter.FilterContext$next.call(Unknown Source)
-	at io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1704)
-	at io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy)
-	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
-	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1334)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1089)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1008)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:791)
-	at io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)
-	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)
-	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203)
-	at io.restassured.internal.RequestSpecificationImpl.applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy:1710)
-	at io.restassured.internal.RequestSpecificationImpl.this$2$applyPathParamsAndSendRequest(RequestSpecificationImpl.groovy)
-	at groovy.lang.MetaMethod.doMethodInvoke(MetaMethod.java:328)
-	at groovy.lang.MetaClassImpl.doInvokeMethod(MetaClassImpl.java:1334)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1089)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:1008)
-	at groovy.lang.MetaClassImpl.invokeMethod(MetaClassImpl.java:791)
-	at io.restassured.internal.RequestSpecificationImpl.invokeMethod(RequestSpecificationImpl.groovy)
-	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.call(PogoInterceptableSite.java:46)
-	at org.codehaus.groovy.runtime.callsite.PogoInterceptableSite.callCurrent(PogoInterceptableSite.java:57)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:203)
-	at io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy:176)
-	at io.restassured.internal.RequestSpecificationImpl.post(RequestSpecificationImpl.groovy)
-	at IDP.Tests.CreateMilestone.tc_createMilestone_InvalidDateFormat(CreateMilestone.java:102)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 42 stack frames
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-failed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">IDP.Tests.DeleteIDP</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="deleteIdp">
-                  </a> <!-- deleteIdp -->
-                  <span class="method-name">deleteIdp</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -338,6 +274,13 @@ Expected status code &lt;422&gt; but was &lt;204&gt;.
                   <span class="method-name">fetchSingleIdp</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="searchAndSortDevelopmentPlans">
+                  </a> <!-- searchAndSortDevelopmentPlans -->
+                  <span class="method-name">searchAndSortDevelopmentPlans</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
           </div> <!-- suite-Suite-class-passed -->
           <div class="suite-Suite-class-passed">
@@ -351,13 +294,6 @@ Expected status code &lt;422&gt; but was &lt;204&gt;.
                   <a name="createMilestone">
                   </a> <!-- createMilestone -->
                   <span class="method-name">createMilestone</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="createMilestoneWithDueDate">
-                  </a> <!-- createMilestoneWithDueDate -->
-                  <span class="method-name">createMilestoneWithDueDate</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
               <div class="method">
@@ -377,6 +313,13 @@ Expected status code &lt;422&gt; but was &lt;204&gt;.
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
+                  <a name="createIDPWithSkillAndCompetency">
+                  </a> <!-- createIDPWithSkillAndCompetency -->
+                  <span class="method-name">createIDPWithSkillAndCompetency</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
                   <a name="createIdp">
                   </a> <!-- createIdp -->
                   <span class="method-name">createIdp</span>
@@ -394,6 +337,28 @@ Expected status code &lt;422&gt; but was &lt;204&gt;.
                   <a name="withSpecialCharacters">
                   </a> <!-- withSpecialCharacters -->
                   <span class="method-name">withSpecialCharacters</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">IDP.Tests.DeleteIDP</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteIdp">
+                  </a> <!-- deleteIdp -->
+                  <span class="method-name">deleteIdp</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteIdp1">
+                  </a> <!-- deleteIdp1 -->
+                  <span class="method-name">deleteIdp1</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -478,56 +443,64 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(11);
+data.addRows(13);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'tc_createMilestone_InvalidDateFormat')
-data.setCell(0, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(0, 3, 4118);
+data.setCell(0, 1, 'createIDPWithSkillAndCompetency')
+data.setCell(0, 2, 'IDP.Tests.CreateIDP')
+data.setCell(0, 3, 3121);
 data.setCell(1, 0, 1)
 data.setCell(1, 1, 'createIdp')
 data.setCell(1, 2, 'IDP.Tests.CreateIDP')
-data.setCell(1, 3, 1690);
+data.setCell(1, 3, 2350);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'fetchAllIdp')
 data.setCell(2, 2, 'IDP.Tests.FetchIDP')
-data.setCell(2, 3, 1455);
+data.setCell(2, 3, 1753);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'deleteIdp')
-data.setCell(3, 2, 'IDP.Tests.DeleteIDP')
-data.setCell(3, 3, 1314);
+data.setCell(3, 1, 'createMilestoneWithDueDate')
+data.setCell(3, 2, 'IDP.Tests.CreateMilestone')
+data.setCell(3, 3, 1737);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'withSpecialCharacters')
-data.setCell(4, 2, 'IDP.Tests.CreateIDP')
-data.setCell(4, 3, 1214);
+data.setCell(4, 1, 'createMilestone')
+data.setCell(4, 2, 'IDP.Tests.CreateMilestone')
+data.setCell(4, 3, 1607);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'createMilestoneWithDueDate')
-data.setCell(5, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(5, 3, 1203);
+data.setCell(5, 1, 'withSpecialCharacters')
+data.setCell(5, 2, 'IDP.Tests.CreateIDP')
+data.setCell(5, 3, 1543);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'mandatoryValidation')
-data.setCell(6, 2, 'IDP.Tests.CreateIDP')
-data.setCell(6, 3, 1198);
+data.setCell(6, 1, 'fetchSingleIdp')
+data.setCell(6, 2, 'IDP.Tests.FetchIDP')
+data.setCell(6, 3, 1533);
 data.setCell(7, 0, 7)
-data.setCell(7, 1, 'createMilestoneWithSpecialCharacter')
-data.setCell(7, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(7, 3, 1192);
+data.setCell(7, 1, 'deleteIdp')
+data.setCell(7, 2, 'IDP.Tests.DeleteIDP')
+data.setCell(7, 3, 1532);
 data.setCell(8, 0, 8)
-data.setCell(8, 1, 'createMilestone')
-data.setCell(8, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(8, 3, 1191);
+data.setCell(8, 1, 'mandatoryValidation')
+data.setCell(8, 2, 'IDP.Tests.CreateIDP')
+data.setCell(8, 3, 1453);
 data.setCell(9, 0, 9)
 data.setCell(9, 1, 'deleteIdp1')
 data.setCell(9, 2, 'IDP.Tests.DeleteIDP')
-data.setCell(9, 3, 1189);
+data.setCell(9, 3, 1438);
 data.setCell(10, 0, 10)
-data.setCell(10, 1, 'fetchSingleIdp')
+data.setCell(10, 1, 'searchAndSortDevelopmentPlans')
 data.setCell(10, 2, 'IDP.Tests.FetchIDP')
-data.setCell(10, 3, 1168);
+data.setCell(10, 3, 1409);
+data.setCell(11, 0, 11)
+data.setCell(11, 1, 'createMilestoneWithSpecialCharacter')
+data.setCell(11, 2, 'IDP.Tests.CreateMilestone')
+data.setCell(11, 3, 1398);
+data.setCell(12, 0, 12)
+data.setCell(12, 1, 'tc_createMilestone_InvalidDateFormat')
+data.setCell(12, 2, 'IDP.Tests.CreateMilestone')
+data.setCell(12, 3, 1383);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 16 seconds</span>
+              <span class="suite-total-time">Total running time: 22 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -560,72 +533,80 @@ return data;
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">createIdp</span>
-                <span class="method-start">2889 ms</span>
+                <span class="method-start">4341 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">mandatoryValidation</span>
-                <span class="method-start">4582 ms</span>
+                <span class="method-start">6694 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">withSpecialCharacters</span>
-                <span class="method-start">5781 ms</span>
+                <span class="method-start">8148 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">createIDPWithSkillAndCompetency</span>
+                <span class="method-start">9692 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">IDP.Tests.FetchIDP</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">7201 ms</span>
+                <span class="method-start">13048 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">fetchAllIdp</span>
-                <span class="method-start">9028 ms</span>
+                <span class="method-start">15271 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">fetchSingleIdp</span>
-                <span class="method-start">10484 ms</span>
+                <span class="method-start">17025 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">searchAndSortDevelopmentPlans</span>
+                <span class="method-start">18559 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">IDP.Tests.CreateMilestone</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">11694 ms</span>
+                <span class="method-start">20026 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">createMilestone</span>
-                <span class="method-start">13555 ms</span>
+                <span class="method-start">22205 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">createMilestoneWithSpecialCharacter</span>
-                <span class="method-start">14748 ms</span>
+                <span class="method-start">23812 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
+                <img src="failed.png">
+                </img>
                 <span class="method-name">createMilestoneWithDueDate</span>
-                <span class="method-start">15940 ms</span>
+                <span class="method-start">25211 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <img src="failed.png">
                 </img>
                 <span class="method-name">tc_createMilestone_InvalidDateFormat</span>
-                <span class="method-start">17144 ms</span>
+                <span class="method-start">26962 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">IDP.Tests.DeleteIDP</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">21317 ms</span>
+                <span class="method-start">28400 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">deleteIdp</span>
-                <span class="method-start">23222 ms</span>
+                <span class="method-start">30529 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
                 <span class="method-name">deleteIdp1</span>
-                <span class="method-start">24537 ms</span>
+                <span class="method-start">32062 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
