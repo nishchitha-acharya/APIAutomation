@@ -54,7 +54,7 @@ public class CreateIDP extends BaseTests {
         idpId = response.path("id").toString();
         System.out.println("Created IDP ID: " + idpId);
 
-        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+       ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
     } 
 
@@ -111,9 +111,10 @@ public class CreateIDP extends BaseTests {
 
         idpId1 = response.path("id").toString();
 
-        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
-        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
-    }   
+       ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+       ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    }  
+    // ------------------- 1️⃣ CREATE IDP WITH ALL FIELDS (POSITIVE) -------------------
     
     @Test(priority = 4)
     public void createIDPWithSkillAndCompetency() {
@@ -182,7 +183,8 @@ public class CreateIDP extends BaseTests {
          
          req.delete("https://durjaya.engagedly.com/growth/v1/development-plans/"+id).then().statusCode(204);
         
-        
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
         
         
     }

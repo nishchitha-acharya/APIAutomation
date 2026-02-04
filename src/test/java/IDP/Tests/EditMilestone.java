@@ -16,6 +16,7 @@ import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.ExtentListeners;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
@@ -43,64 +44,62 @@ public class EditMilestone extends BaseTests {
     //       TEST CASES
     // ---------------------------
 
-   @Test(priority = 4)
-    public void createMilestone() {
+ @Test(priority = 9)
+    public void tc_edit_Milestone() {
 
-        Map<String, Object> body = milestoneBody("milestone!", null);
+        Map<String, Object> body = milestoneBody("milestone! edited", null);
 
-        given().spec(requestSpec)
+       Response response = given().spec(requestSpec)
                 .body(body)
         .when()
-                .put("https://durjaya.engagedly.com/growth/v1/development-plans/" + idpId + "/milestones")
-        .then()
-                .statusCode(201)
-                .body("description", equalTo("milestone!"));
-    }
+               .patch("https://durjaya.engagedly.com/growth/v1/development-plans/"+idpId +"/milestones/"+milestoneID)
+                        .then()
+                .statusCode(200)
+               .body("description", equalTo("milestone! edited")).extract().response();
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    } 
 
 
-    @Test(priority = 5)
-    public void createMilestoneWithSpecialCharacter() {
+    @Test(priority = 10)
+    public void tc_edit_MilestoneWith_SpecialCharacter() {
 
         String specialText = "@#$%^&*()_+_";
 
         Map<String, Object> body = milestoneBody(specialText, null);
 
-        given().spec(requestSpec)
+       Response response= given().spec(requestSpec)
                 .body(body)
         .when()
-                .post("https://durjaya.engagedly.com/growth/v1/development-plans/" + idpId + "/milestones")
+         
+        .patch("https://durjaya.engagedly.com/growth/v1/development-plans/"+idpId +"/milestones/"+milestoneID)
+
         .then()
-                .statusCode(201)
-                .body("description", equalTo(specialText));  
+                .statusCode(200)
+                .body("description", equalTo(specialText)).extract().response();  
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
     }
  
 
-    @Test(priority = 6)
-    public void createMilestoneWithDueDate() {
+    @Test(priority = 11)
+    public void tc_edit_MilestoneWith_DueDate() {
 
         String date = currentFormattedDate();
         
 
-        Map<String, Object> body = milestoneBody("new milestone with date", date);
+       Map<String, Object> body = milestoneBody("milestone with date", date);
 
-        given().spec(requestSpec)
+       Response response =given().spec(requestSpec)
                 .body(body)
         .when()
-                .post("https://durjaya.engagedly.com/growth/v1/development-plans/9145/milestones")
+        .patch("https://durjaya.engagedly.com/growth/v1/development-plans/"+idpId +"/milestones/"+milestoneID)
         .then()
-                .statusCode(201)
-                .body("description", equalTo("new milestone with date"));
+                .statusCode(200)
+                .body("description", equalTo("milestone with date")).extract().response();
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
              
-    }
-    @Test(priority = 7)
-    public void tc_createMilestone_InvalidDateFormat() {
-        Map<String, Object> body = milestoneBody("Invalid date", "2025/10/05");
-
-        given().spec(requestSpec)
-        .body(body)
-        .when()
-                .post("https://durjaya.engagedly.com/growth/v1/development-plans/9145/milestones")
-        .then()
-                .statusCode(422);
-    }
+    }  
+  
 }

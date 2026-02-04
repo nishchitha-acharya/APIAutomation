@@ -22,7 +22,7 @@ import io.restassured.response.Response;
 
 public class FetchIDP extends BaseTests {
 
-	@Test(priority = 8) // Fetch all IDP's
+	@Test(priority = 13) // Fetch all IDP's
 	public void fetchAllIdp() {
 
 		// RestAssured.given()
@@ -37,16 +37,18 @@ public class FetchIDP extends BaseTests {
 
 	}
 
-	@Test(priority = 9) // Fetch single IDP
+	@Test(priority = 14) // Fetch single IDP
 	public void fetchSingleIdp() {
 
 		// RestAssured.given()
 		// .header("cookie", "advaya="+cookieValue) // Correct cookie format
 		System.out.println(idpId);
-		given().spec(requestSpec).queryParam("owner_key", "4d1e01a6-306f-4577-b523-91a68e6830db")
+		Response response=given().spec(requestSpec).queryParam("owner_key", "4d1e01a6-306f-4577-b523-91a68e6830db")
 				.queryParam("scope", "employee").queryParam("stats", "true").when()
 				.get("https://durjaya.engagedly.com/growth/v1/development-plans/" + idpId).then().statusCode(200)
-				.body("id", equalTo(Integer.parseInt(idpId))).body("title", equalTo(idpTitle));
+				.body("id", equalTo(Integer.parseInt(idpId))).body("title", equalTo(idpTitle)).extract().response();
+		ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+		ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
 
 	}
 
@@ -64,6 +66,8 @@ public class FetchIDP extends BaseTests {
 		System.out.println("============================");
 		List<String> expected = Arrays.asList(idpTitle);
 		response.then().body("data.development_plans.title", equalTo(expected));
+		ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+		ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
 
 		
 	}

@@ -16,10 +16,11 @@ public class ExtentListeners extends BaseTests implements ITestListener {
     // Thread-safe test instance
     private static ThreadLocal<ExtentTest> test = new ThreadLocal<>();
 
-    private static final String REPORT_PATH =
-            System.getProperty("user.dir") + "/test-output/ExtentReport.html";
+   // private static final String REPORT_PATH =
+  //          System.getProperty("user.dir") + "/test-output/ExtentReport.html";
     @Override
     public synchronized void onStart(ITestContext context) {
+    	 if (extent == null) {
 
         String moduleName = context.getSuite().getParameter("moduleName");
 
@@ -29,9 +30,7 @@ public class ExtentListeners extends BaseTests implements ITestListener {
 
         String reportPath = System.getProperty("user.dir")
                 + "/test-output/" 
-                + moduleName + "_" 
-                + System.currentTimeMillis() 
-                + ".html";
+                + moduleName + ".html";
 
         ExtentSparkReporter spark = new ExtentSparkReporter(reportPath);
         spark.config().setDocumentTitle("Automation Report");
@@ -47,7 +46,7 @@ public class ExtentListeners extends BaseTests implements ITestListener {
 
         System.out.println("===== Extent Report Started for " + moduleName + " =====");
     }
-
+    }
 
 	/*@Override
 	public synchronized void onStart(ITestContext context) {
@@ -97,7 +96,9 @@ public class ExtentListeners extends BaseTests implements ITestListener {
 	@Override
 	public synchronized void onFinish(ITestContext context) {
 		// TODO Auto-generated method stub
+		 if (extent != null) {
 		extent.flush();
+		 }
 
 	}
 

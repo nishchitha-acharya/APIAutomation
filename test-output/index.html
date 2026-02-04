@@ -26,7 +26,7 @@
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite, 2 failed tests</span>
+      <span class="top-banner-font-1">1 suite</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -40,7 +40,7 @@
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
             <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-failed">Suite</span>
+              <span class="suite-name border-passed">Suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -56,7 +56,7 @@
                 </li>
                 <li>
                   <a href="#" panel-name="testlist-Suite" class="navigator-link ">
-                    <span class="test-stats">4 tests</span>
+                    <span class="test-stats">6 tests</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -93,26 +93,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">13 methods, 2 failed,   11 passed</span>
-                  </li>
-                  <li>
-                    <span class="method-list-title failed">Failed methods</span>
-                    <span class="show-or-hide-methods failed">
-                      <a href="#" panel-name="suite-Suite" class="hide-methods failed suite-Suite"> (hide)</a> <!-- hide-methods failed suite-Suite -->
-                      <a href="#" panel-name="suite-Suite" class="show-methods failed suite-Suite"> (show)</a> <!-- show-methods failed suite-Suite -->
-                    </span>
-                    <div class="method-list-content failed suite-Suite">
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateMilestone" class="method navigator-link" hash-for-method="createMilestoneWithDueDate">createMilestoneWithDueDate</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="failed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateMilestone" class="method navigator-link" hash-for-method="tc_createMilestone_InvalidDateFormat">tc_createMilestone_InvalidDateFormat</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                    </div> <!-- method-list-content failed suite-Suite -->
+                    <span class="method-stats">17 methods,   17 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -173,6 +154,36 @@
                       <br/>
                       <span>
                         <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateMilestone" class="method navigator-link" hash-for-method="tc_createMilestone_InvalidDateFormat">tc_createMilestone_InvalidDateFormat</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateMilestone" class="method navigator-link" hash-for-method="tc_createMilestone_WithDueDate">tc_createMilestone_WithDueDate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.DeleteMilestone" class="method navigator-link" hash-for-method="tc_delete_milestone">tc_delete_milestone</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.EditMilestone" class="method navigator-link" hash-for-method="tc_edit_Milestone">tc_edit_Milestone</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.EditMilestone" class="method navigator-link" hash-for-method="tc_edit_MilestoneWith_DueDate">tc_edit_MilestoneWith_DueDate</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="IDP.Tests.EditMilestone" class="method navigator-link" hash-for-method="tc_edit_MilestoneWith_SpecialCharacter">tc_edit_MilestoneWith_SpecialCharacter</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="withSpecialCharacters">withSpecialCharacters</a> <!-- method navigator-link -->
                       </span>
                       <br/>
@@ -188,72 +199,6 @@
     <div class="wrapper">
       <div class="main-panel-root">
         <div panel-name="suite-Suite" class="panel Suite">
-          <div class="suite-Suite-class-failed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="failed.png"/>
-              <span class="class-name">IDP.Tests.CreateMilestone</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="createMilestoneWithDueDate">
-                  </a> <!-- createMilestoneWithDueDate -->
-                  <span class="method-name">createMilestoneWithDueDate</span>
-                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;201&gt; but was &lt;500&gt;.
-
-	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)
-	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
-	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
-	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
-	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-	at IDP.Tests.CreateMilestone.createMilestoneWithDueDate(CreateMilestone.java:91)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 37 stack frames
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="tc_createMilestone_InvalidDateFormat">
-                  </a> <!-- tc_createMilestone_InvalidDateFormat -->
-                  <span class="method-name">tc_createMilestone_InvalidDateFormat</span>
-                  <div class="stack-trace">java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;422&gt; but was &lt;500&gt;.
-
-	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
-	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
-	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
-	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-	at IDP.Tests.CreateMilestone.tc_createMilestone_InvalidDateFormat(CreateMilestone.java:104)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 37 stack frames
-</div> <!-- stack-trace -->
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-failed -->
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
@@ -286,6 +231,57 @@ Expected status code &lt;422&gt; but was &lt;500&gt;.
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
+              <span class="class-name">IDP.Tests.EditMilestone</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_edit_Milestone">
+                  </a> <!-- tc_edit_Milestone -->
+                  <span class="method-name">tc_edit_Milestone</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_edit_MilestoneWith_DueDate">
+                  </a> <!-- tc_edit_MilestoneWith_DueDate -->
+                  <span class="method-name">tc_edit_MilestoneWith_DueDate</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_edit_MilestoneWith_SpecialCharacter">
+                  </a> <!-- tc_edit_MilestoneWith_SpecialCharacter -->
+                  <span class="method-name">tc_edit_MilestoneWith_SpecialCharacter</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
+              <span class="class-name">IDP.Tests.DeleteIDP</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteIdp">
+                  </a> <!-- deleteIdp -->
+                  <span class="method-name">deleteIdp</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="deleteIdp1">
+                  </a> <!-- deleteIdp1 -->
+                  <span class="method-name">deleteIdp1</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
               <span class="class-name">IDP.Tests.CreateMilestone</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -301,6 +297,20 @@ Expected status code &lt;422&gt; but was &lt;500&gt;.
                   <a name="createMilestoneWithSpecialCharacter">
                   </a> <!-- createMilestoneWithSpecialCharacter -->
                   <span class="method-name">createMilestoneWithSpecialCharacter</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_createMilestone_InvalidDateFormat">
+                  </a> <!-- tc_createMilestone_InvalidDateFormat -->
+                  <span class="method-name">tc_createMilestone_InvalidDateFormat</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="tc_createMilestone_WithDueDate">
+                  </a> <!-- tc_createMilestone_WithDueDate -->
+                  <span class="method-name">tc_createMilestone_WithDueDate</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -344,21 +354,14 @@ Expected status code &lt;422&gt; but was &lt;500&gt;.
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
-              <span class="class-name">IDP.Tests.DeleteIDP</span>
+              <span class="class-name">IDP.Tests.DeleteMilestone</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="deleteIdp">
-                  </a> <!-- deleteIdp -->
-                  <span class="method-name">deleteIdp</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="deleteIdp1">
-                  </a> <!-- deleteIdp1 -->
-                  <span class="method-name">deleteIdp1</span>
+                  <a name="tc_delete_milestone">
+                  </a> <!-- tc_delete_milestone -->
+                  <span class="method-name">tc_delete_milestone</span>
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
@@ -377,26 +380,36 @@ Expected status code &lt;422&gt; but was &lt;500&gt;.
   &lt;listeners&gt;
     &lt;listener class-name=&quot;TestComponent.ExtentListeners&quot;/&gt;
   &lt;/listeners&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test1&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test:CreateIDP&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;IDP.Tests.CreateIDP&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test1 --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test2&quot;&gt;
+  &lt;/test&gt; &lt;!-- Test:CreateIDP --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test:FetchIDP&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;IDP.Tests.FetchIDP&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test2 --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test3&quot;&gt;
+  &lt;/test&gt; &lt;!-- Test:FetchIDP --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test:CreateMilestone&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;IDP.Tests.CreateMilestone&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test3 --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test4&quot;&gt;
+  &lt;/test&gt; &lt;!-- Test:CreateMilestone --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test:EditMilestone&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;IDP.Tests.EditMilestone&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test:EditMilestone --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test:DeleteMilestone&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;IDP.Tests.DeleteMilestone&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test:DeleteMilestone --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test:DeleteIDP&quot;&gt;
     &lt;classes&gt;
       &lt;class name=&quot;IDP.Tests.DeleteIDP&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test4 --&gt;
+  &lt;/test&gt; &lt;!-- Test:DeleteIDP --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -408,16 +421,22 @@ Expected status code &lt;422&gt; but was &lt;500&gt;.
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Test1 (1 class)</span>
+                <span class="test-name">Test:CreateIDP (1 class)</span>
               </li>
               <li>
-                <span class="test-name">Test2 (1 class)</span>
+                <span class="test-name">Test:FetchIDP (1 class)</span>
               </li>
               <li>
-                <span class="test-name">Test3 (1 class)</span>
+                <span class="test-name">Test:CreateMilestone (1 class)</span>
               </li>
               <li>
-                <span class="test-name">Test4 (1 class)</span>
+                <span class="test-name">Test:EditMilestone (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Test:DeleteMilestone (1 class)</span>
+              </li>
+              <li>
+                <span class="test-name">Test:DeleteIDP (1 class)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -443,64 +462,80 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(13);
+data.addRows(17);
 data.setCell(0, 0, 0)
 data.setCell(0, 1, 'createIDPWithSkillAndCompetency')
 data.setCell(0, 2, 'IDP.Tests.CreateIDP')
-data.setCell(0, 3, 3121);
+data.setCell(0, 3, 3377);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'createIdp')
-data.setCell(1, 2, 'IDP.Tests.CreateIDP')
-data.setCell(1, 3, 2350);
+data.setCell(1, 1, 'tc_edit_Milestone')
+data.setCell(1, 2, 'IDP.Tests.EditMilestone')
+data.setCell(1, 3, 2351);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'fetchAllIdp')
-data.setCell(2, 2, 'IDP.Tests.FetchIDP')
-data.setCell(2, 3, 1753);
+data.setCell(2, 1, 'createIdp')
+data.setCell(2, 2, 'IDP.Tests.CreateIDP')
+data.setCell(2, 3, 2167);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'createMilestoneWithDueDate')
+data.setCell(3, 1, 'tc_createMilestone_InvalidDateFormat')
 data.setCell(3, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(3, 3, 1737);
+data.setCell(3, 3, 1664);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'createMilestone')
+data.setCell(4, 1, 'createMilestoneWithSpecialCharacter')
 data.setCell(4, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(4, 3, 1607);
+data.setCell(4, 3, 1570);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'withSpecialCharacters')
-data.setCell(5, 2, 'IDP.Tests.CreateIDP')
-data.setCell(5, 3, 1543);
+data.setCell(5, 1, 'fetchAllIdp')
+data.setCell(5, 2, 'IDP.Tests.FetchIDP')
+data.setCell(5, 3, 1545);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'fetchSingleIdp')
-data.setCell(6, 2, 'IDP.Tests.FetchIDP')
-data.setCell(6, 3, 1533);
+data.setCell(6, 1, 'createMilestone')
+data.setCell(6, 2, 'IDP.Tests.CreateMilestone')
+data.setCell(6, 3, 1544);
 data.setCell(7, 0, 7)
-data.setCell(7, 1, 'deleteIdp')
-data.setCell(7, 2, 'IDP.Tests.DeleteIDP')
-data.setCell(7, 3, 1532);
+data.setCell(7, 1, 'withSpecialCharacters')
+data.setCell(7, 2, 'IDP.Tests.CreateIDP')
+data.setCell(7, 3, 1471);
 data.setCell(8, 0, 8)
-data.setCell(8, 1, 'mandatoryValidation')
-data.setCell(8, 2, 'IDP.Tests.CreateIDP')
-data.setCell(8, 3, 1453);
+data.setCell(8, 1, 'tc_edit_MilestoneWith_SpecialCharacter')
+data.setCell(8, 2, 'IDP.Tests.EditMilestone')
+data.setCell(8, 3, 1447);
 data.setCell(9, 0, 9)
-data.setCell(9, 1, 'deleteIdp1')
-data.setCell(9, 2, 'IDP.Tests.DeleteIDP')
+data.setCell(9, 1, 'tc_delete_milestone')
+data.setCell(9, 2, 'IDP.Tests.DeleteMilestone')
 data.setCell(9, 3, 1438);
 data.setCell(10, 0, 10)
-data.setCell(10, 1, 'searchAndSortDevelopmentPlans')
+data.setCell(10, 1, 'fetchSingleIdp')
 data.setCell(10, 2, 'IDP.Tests.FetchIDP')
-data.setCell(10, 3, 1409);
+data.setCell(10, 3, 1437);
 data.setCell(11, 0, 11)
-data.setCell(11, 1, 'createMilestoneWithSpecialCharacter')
-data.setCell(11, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(11, 3, 1398);
+data.setCell(11, 1, 'mandatoryValidation')
+data.setCell(11, 2, 'IDP.Tests.CreateIDP')
+data.setCell(11, 3, 1403);
 data.setCell(12, 0, 12)
-data.setCell(12, 1, 'tc_createMilestone_InvalidDateFormat')
+data.setCell(12, 1, 'tc_createMilestone_WithDueDate')
 data.setCell(12, 2, 'IDP.Tests.CreateMilestone')
-data.setCell(12, 3, 1383);
+data.setCell(12, 3, 1390);
+data.setCell(13, 0, 13)
+data.setCell(13, 1, 'deleteIdp')
+data.setCell(13, 2, 'IDP.Tests.DeleteIDP')
+data.setCell(13, 3, 1332);
+data.setCell(14, 0, 14)
+data.setCell(14, 1, 'tc_edit_MilestoneWith_DueDate')
+data.setCell(14, 2, 'IDP.Tests.EditMilestone')
+data.setCell(14, 3, 1331);
+data.setCell(15, 0, 15)
+data.setCell(15, 1, 'deleteIdp1')
+data.setCell(15, 2, 'IDP.Tests.DeleteIDP')
+data.setCell(15, 3, 1307);
+data.setCell(16, 0, 16)
+data.setCell(16, 1, 'searchAndSortDevelopmentPlans')
+data.setCell(16, 2, 'IDP.Tests.FetchIDP')
+data.setCell(16, 3, 1298);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 22 seconds</span>
+              <span class="suite-total-time">Total running time: 28 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -533,80 +568,106 @@ return data;
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">createIdp</span>
-                <span class="method-start">4341 ms</span>
+                <span class="method-start">3752 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">mandatoryValidation</span>
-                <span class="method-start">6694 ms</span>
+                <span class="method-start">5922 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">withSpecialCharacters</span>
-                <span class="method-start">8148 ms</span>
+                <span class="method-start">7327 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">createIDPWithSkillAndCompetency</span>
-                <span class="method-start">9692 ms</span>
+                <span class="method-start">8799 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">IDP.Tests.FetchIDP</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">13048 ms</span>
+                <span class="method-start">12415 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
+                <span class="method-name">searchAndSortDevelopmentPlans</span>
+                <span class="method-start">14398 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
                 <span class="method-name">fetchAllIdp</span>
-                <span class="method-start">15271 ms</span>
+                <span class="method-start">15697 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">fetchSingleIdp</span>
-                <span class="method-start">17025 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">searchAndSortDevelopmentPlans</span>
-                <span class="method-start">18559 ms</span>
+                <span class="method-start">17243 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">IDP.Tests.CreateMilestone</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">20026 ms</span>
+                <span class="method-start">18725 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">createMilestone</span>
-                <span class="method-start">22205 ms</span>
+                <span class="method-start">21214 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">createMilestoneWithSpecialCharacter</span>
-                <span class="method-start">23812 ms</span>
+                <span class="method-start">22762 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
-                <span class="method-name">createMilestoneWithDueDate</span>
-                <span class="method-start">25211 ms</span>
+                <span class="method-name">tc_createMilestone_WithDueDate</span>
+                <span class="method-start">24342 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <img src="failed.png">
-                </img>
                 <span class="method-name">tc_createMilestone_InvalidDateFormat</span>
-                <span class="method-start">26962 ms</span>
+                <span class="method-start">25732 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">IDP.Tests.EditMilestone</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">TestBase</span>
+                <span class="method-start">27496 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">tc_edit_Milestone</span>
+                <span class="method-start">29925 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc_edit_MilestoneWith_SpecialCharacter</span>
+                <span class="method-start">32283 ms</span>
+              </div> <!-- test-method -->
+              <div class="test-method">
+                <span class="method-name">tc_edit_MilestoneWith_DueDate</span>
+                <span class="method-start">33730 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">IDP.Tests.DeleteMilestone</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">TestBase</span>
+                <span class="method-start">35127 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">tc_delete_milestone</span>
+                <span class="method-start">37394 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">IDP.Tests.DeleteIDP</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">28400 ms</span>
+                <span class="method-start">38883 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">deleteIdp</span>
-                <span class="method-start">30529 ms</span>
+                <span class="method-start">41082 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">deleteIdp1</span>
-                <span class="method-start">32062 ms</span>
+                <span class="method-start">42418 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

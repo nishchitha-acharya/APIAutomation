@@ -9,69 +9,37 @@
 <table>
 <tr><th>Test</th><th># Passed</th><th># Skipped</th><th># Retried</th><th># Failed</th><th>Time (ms)</th><th>Included Groups</th><th>Excluded Groups</th></tr>
 <tr><th colspan="8">Suite</th></tr>
-<tr><td><a href="#t0">Test1</a></td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">13,129</td><td></td><td></td></tr>
-<tr class="stripe"><td><a href="#t1">Test2</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">6,923</td><td></td><td></td></tr>
-<tr><td><a href="#t2">Test3</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num attn">2</td><td class="num">8,322</td><td></td><td></td></tr>
-<tr class="stripe"><td><a href="#t3">Test4</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">5,102</td><td></td><td></td></tr>
-<tr><th>Total</th><th class="num">11</th><th class="num">0</th><th class="num">0</th><th class="num attn">2</th><th class="num">33,476</th><th colspan="2"></th></tr>
+<tr><td><a href="#t0">Test:CreateIDP</a></td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">12,397</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t1">Test:FetchIDP</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">6,268</td><td></td><td></td></tr>
+<tr><td><a href="#t2">Test:CreateMilestone</a></td><td class="num">4</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">8,675</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t3">Test:EditMilestone</a></td><td class="num">3</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">7,581</td><td></td><td></td></tr>
+<tr><td><a href="#t4">Test:DeleteMilestone</a></td><td class="num">1</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">3,705</td><td></td><td></td></tr>
+<tr class="stripe"><td><a href="#t5">Test:DeleteIDP</a></td><td class="num">2</td><td class="num">0</td><td class="num">0</td><td class="num">0</td><td class="num">4,846</td><td></td><td></td></tr>
+<tr><th>Total</th><th class="num">17</th><th class="num">0</th><th class="num">0</th><th class="num">0</th><th class="num">43,472</th><th colspan="2"></th></tr>
 </table>
-<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test1 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">IDP.Tests.CreateIDP</td><td><a href="#m0">createIDPWithSkillAndCompetency</a></td><td rowspan="1">1769493684479</td><td rowspan="1">3121</td></tr><tr class="passedeven"><td><a href="#m1">createIdp</a></td><td rowspan="1">1769493679128</td><td rowspan="1">2350</td></tr><tr class="passedeven"><td><a href="#m2">mandatoryValidation</a></td><td rowspan="1">1769493681481</td><td rowspan="1">1453</td></tr><tr class="passedeven"><td><a href="#m3">withSpecialCharacters</a></td><td rowspan="1">1769493682935</td><td rowspan="1">1543</td></tr></tbody>
-<tbody id="t1"><tr><th colspan="4">Test2 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">IDP.Tests.FetchIDP</td><td><a href="#m4">fetchAllIdp</a></td><td rowspan="1">1769493690058</td><td rowspan="1">1753</td></tr><tr class="passedeven"><td><a href="#m5">fetchSingleIdp</a></td><td rowspan="1">1769493691812</td><td rowspan="1">1533</td></tr><tr class="passedeven"><td><a href="#m6">searchAndSortDevelopmentPlans</a></td><td rowspan="1">1769493693346</td><td rowspan="1">1409</td></tr></tbody>
-<tbody id="t2"><tr><th colspan="4">Test3 &#8212; failed</th></tr><tr class="failedeven"><td rowspan="2">IDP.Tests.CreateMilestone</td><td><a href="#m7">createMilestoneWithDueDate</a></td><td rowspan="1">1769493699998</td><td rowspan="1">1737</td></tr><tr class="failedeven"><td><a href="#m8">tc_createMilestone_InvalidDateFormat</a></td><td rowspan="1">1769493701749</td><td rowspan="1">1383</td></tr><tr><th colspan="4">Test3 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">IDP.Tests.CreateMilestone</td><td><a href="#m9">createMilestone</a></td><td rowspan="1">1769493696992</td><td rowspan="1">1607</td></tr><tr class="passedeven"><td><a href="#m10">createMilestoneWithSpecialCharacter</a></td><td rowspan="1">1769493698599</td><td rowspan="1">1398</td></tr></tbody>
-<tbody id="t3"><tr><th colspan="4">Test4 &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">IDP.Tests.DeleteIDP</td><td><a href="#m11">deleteIdp</a></td><td rowspan="1">1769493705316</td><td rowspan="1">1532</td></tr><tr class="passedeven"><td><a href="#m12">deleteIdp1</a></td><td rowspan="1">1769493706849</td><td rowspan="1">1438</td></tr></tbody>
+<table id='summary'><thead><tr><th>Class</th><th>Method</th><th>Start</th><th>Time (ms)</th></tr></thead><tbody><tr><th colspan="4">Suite</th></tr></tbody><tbody id="t0"><tr><th colspan="4">Test:CreateIDP &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">IDP.Tests.CreateIDP</td><td><a href="#m0">createIDPWithSkillAndCompetency</a></td><td rowspan="1">1770197805408</td><td rowspan="1">3377</td></tr><tr class="passedeven"><td><a href="#m1">createIdp</a></td><td rowspan="1">1770197800361</td><td rowspan="1">2167</td></tr><tr class="passedeven"><td><a href="#m2">mandatoryValidation</a></td><td rowspan="1">1770197802531</td><td rowspan="1">1403</td></tr><tr class="passedeven"><td><a href="#m3">withSpecialCharacters</a></td><td rowspan="1">1770197803936</td><td rowspan="1">1471</td></tr></tbody>
+<tbody id="t1"><tr><th colspan="4">Test:FetchIDP &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">IDP.Tests.FetchIDP</td><td><a href="#m4">fetchAllIdp</a></td><td rowspan="1">1770197812306</td><td rowspan="1">1545</td></tr><tr class="passedeven"><td><a href="#m5">fetchSingleIdp</a></td><td rowspan="1">1770197813852</td><td rowspan="1">1437</td></tr><tr class="passedeven"><td><a href="#m6">searchAndSortDevelopmentPlans</a></td><td rowspan="1">1770197811007</td><td rowspan="1">1298</td></tr></tbody>
+<tbody id="t2"><tr><th colspan="4">Test:CreateMilestone &#8212; passed</th></tr><tr class="passedeven"><td rowspan="4">IDP.Tests.CreateMilestone</td><td><a href="#m7">createMilestone</a></td><td rowspan="1">1770197817823</td><td rowspan="1">1544</td></tr><tr class="passedeven"><td><a href="#m8">createMilestoneWithSpecialCharacter</a></td><td rowspan="1">1770197819371</td><td rowspan="1">1570</td></tr><tr class="passedeven"><td><a href="#m9">tc_createMilestone_InvalidDateFormat</a></td><td rowspan="1">1770197822341</td><td rowspan="1">1664</td></tr><tr class="passedeven"><td><a href="#m10">tc_createMilestone_WithDueDate</a></td><td rowspan="1">1770197820951</td><td rowspan="1">1390</td></tr></tbody>
+<tbody id="t3"><tr><th colspan="4">Test:EditMilestone &#8212; passed</th></tr><tr class="passedeven"><td rowspan="3">IDP.Tests.EditMilestone</td><td><a href="#m11">tc_edit_Milestone</a></td><td rowspan="1">1770197826534</td><td rowspan="1">2351</td></tr><tr class="passedeven"><td><a href="#m12">tc_edit_MilestoneWith_DueDate</a></td><td rowspan="1">1770197830339</td><td rowspan="1">1331</td></tr><tr class="passedeven"><td><a href="#m13">tc_edit_MilestoneWith_SpecialCharacter</a></td><td rowspan="1">1770197828892</td><td rowspan="1">1447</td></tr></tbody>
+<tbody id="t4"><tr><th colspan="4">Test:DeleteMilestone &#8212; passed</th></tr><tr class="passedeven"><td rowspan="1">IDP.Tests.DeleteMilestone</td><td><a href="#m14">tc_delete_milestone</a></td><td rowspan="1">1770197834003</td><td rowspan="1">1438</td></tr></tbody>
+<tbody id="t5"><tr><th colspan="4">Test:DeleteIDP &#8212; passed</th></tr><tr class="passedeven"><td rowspan="2">IDP.Tests.DeleteIDP</td><td><a href="#m15">deleteIdp</a></td><td rowspan="1">1770197837691</td><td rowspan="1">1332</td></tr><tr class="passedeven"><td><a href="#m16">deleteIdp1</a></td><td rowspan="1">1770197839027</td><td rowspan="1">1307</td></tr></tbody>
 </table>
-<h2>Test1</h2><h3 id="m0">IDP.Tests.CreateIDP#createIDPWithSkillAndCompetency</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test:CreateIDP</h2><h3 id="m0">IDP.Tests.CreateIDP#createIDPWithSkillAndCompetency</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m1">IDP.Tests.CreateIDP#createIdp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m2">IDP.Tests.CreateIDP#mandatoryValidation</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m3">IDP.Tests.CreateIDP#withSpecialCharacters</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>Test2</h2><h3 id="m4">IDP.Tests.FetchIDP#fetchAllIdp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test:FetchIDP</h2><h3 id="m4">IDP.Tests.FetchIDP#fetchAllIdp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m5">IDP.Tests.FetchIDP#fetchSingleIdp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 <h3 id="m6">IDP.Tests.FetchIDP#searchAndSortDevelopmentPlans</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>Test3</h2><h3 id="m7">IDP.Tests.CreateMilestone#createMilestoneWithDueDate</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;201&gt; but was &lt;500&gt;.
-
-	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)
-	at org.codehaus.groovy.runtime.callsite.CallSiteArray.defaultCallConstructor(CallSiteArray.java:57)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:263)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
-	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
-	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
-	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-	at IDP.Tests.CreateMilestone.createMilestoneWithDueDate(CreateMilestone.java:91)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 37 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m8">IDP.Tests.CreateMilestone#tc_createMilestone_InvalidDateFormat</h3><table class="result"><tr><th>Exception</th></tr><tr><td><div class="stacktrace">java.lang.AssertionError: 1 expectation failed.
-Expected status code &lt;422&gt; but was &lt;500&gt;.
-
-	at org.codehaus.groovy.runtime.callsite.ConstructorSite$ConstructorSiteNoUnwrap.callConstructor(ConstructorSite.java:86)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callConstructor(AbstractCallSite.java:277)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure.validate(ResponseSpecificationImpl.groovy:512)
-	at io.restassured.internal.ResponseSpecificationImpl$HamcrestAssertionClosure$validate$1.call(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.validateResponseIfRequired(ResponseSpecificationImpl.groovy:696)
-	at io.restassured.internal.ResponseSpecificationImpl.this$2$validateResponseIfRequired(ResponseSpecificationImpl.groovy)
-	at org.codehaus.groovy.runtime.callsite.PlainObjectMetaMethodSite.doInvoke(PlainObjectMetaMethodSite.java:43)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite$PogoCachedMethodSiteNoUnwrapNoCoerce.invoke(PogoMetaMethodSite.java:198)
-	at org.codehaus.groovy.runtime.callsite.PogoMetaMethodSite.callCurrent(PogoMetaMethodSite.java:62)
-	at org.codehaus.groovy.runtime.callsite.AbstractCallSite.callCurrent(AbstractCallSite.java:185)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:135)
-	at io.restassured.specification.ResponseSpecification$statusCode$0.callCurrent(Unknown Source)
-	at io.restassured.internal.ResponseSpecificationImpl.statusCode(ResponseSpecificationImpl.groovy:143)
-	at io.restassured.internal.ValidatableResponseOptionsImpl.statusCode(ValidatableResponseOptionsImpl.java:89)
-	at IDP.Tests.CreateMilestone.tc_createMilestone_InvalidDateFormat(CreateMilestone.java:104)
-	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
-... Removed 37 stack frames</div></td></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m9">IDP.Tests.CreateMilestone#createMilestone</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m10">IDP.Tests.CreateMilestone#createMilestoneWithSpecialCharacter</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h2>Test4</h2><h3 id="m11">IDP.Tests.DeleteIDP#deleteIdp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
-<h3 id="m12">IDP.Tests.DeleteIDP#deleteIdp1</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test:CreateMilestone</h2><h3 id="m7">IDP.Tests.CreateMilestone#createMilestone</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m8">IDP.Tests.CreateMilestone#createMilestoneWithSpecialCharacter</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m9">IDP.Tests.CreateMilestone#tc_createMilestone_InvalidDateFormat</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m10">IDP.Tests.CreateMilestone#tc_createMilestone_WithDueDate</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test:EditMilestone</h2><h3 id="m11">IDP.Tests.EditMilestone#tc_edit_Milestone</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m12">IDP.Tests.EditMilestone#tc_edit_MilestoneWith_DueDate</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m13">IDP.Tests.EditMilestone#tc_edit_MilestoneWith_SpecialCharacter</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test:DeleteMilestone</h2><h3 id="m14">IDP.Tests.DeleteMilestone#tc_delete_milestone</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h2>Test:DeleteIDP</h2><h3 id="m15">IDP.Tests.DeleteIDP#deleteIdp</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
+<h3 id="m16">IDP.Tests.DeleteIDP#deleteIdp1</h3><table class="result"><tr><th class="invisible"/></tr></table><p class="totop"><a href="#summary">back to summary</a></p>
 </body>
 </html>

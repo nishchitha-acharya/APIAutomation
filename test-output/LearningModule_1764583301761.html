@@ -32,10 +32,10 @@
 </ul>
 <ul class="nav-right">
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Test Execution Results - IDPModule</span></a>
+<a href="#"><span class="badge badge-primary">Test Execution Results - LearningModule</span></a>
 </li>
 <li class="m-r-10">
-<a href="#"><span class="badge badge-primary">Jan 27, 2026 11:31:43 AM</span></a>
+<a href="#"><span class="badge badge-primary">Dec 1, 2025 03:31:41 pm</span></a>
 </li>
 </ul>
 </div>
@@ -74,14 +74,14 @@
 </ul>
 </div>    <div class="test-list-wrapper scrollable">
       <ul class="test-list-item">
-        <li class="test-item"  status="pass" test-id="12"
+        <li class="test-item"  status="pass" test-id="5"
           author=""
           tag=""
           device="">
           <div class="test-detail">
-            <p class="name">deleteIdp</p>
+            <p class="name">editCourse</p>
             <p class="text-sm">
-              <span>11:31:45 AM</span> / <span>00:00:01:531</span>
+              <span>3:31:43 pm</span> / <span>00:00:01:283</span>
               <span class="badge pass-bg log float-right">Pass</span>
             </p>
           </div>
@@ -89,11 +89,11 @@
 <div class="detail-head">
 <div class="p-v-10">
 <div class="info">
-<h5 class="test-status text-pass">deleteIdp</h5>
-<span class='badge badge-success'>01.27.2026 11:31:45 AM</span>
-<span class='badge badge-danger'>01.27.2026 11:31:46 AM</span>
-<span class='badge badge-default'>00:00:01:531</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=12</span>
+<h5 class="test-status text-pass">editCourse</h5>
+<span class='badge badge-success'>12.01.2025 3:31:43 pm</span>
+<span class='badge badge-danger'>12.01.2025 3:31:44 pm</span>
+<span class='badge badge-default'>00:00:01:283</span>
+&middot; <span class='uri-anchor badge badge-default'>#test-id=5</span>
 <span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
 <span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
 <span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
@@ -106,63 +106,97 @@
   <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:31:45 AM</td>
+        <td>3:31:43 pm</td>
         <td>
-          Test Started: deleteIdp
+          Test Started: editCourse
         </td>
       </tr>
-      <tr class="event-row">
-        <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:31:46 AM</td>
-        <td>
-          Test Passed
-        </td>
-      </tr>
-  </tbody>
-</table>
-</div>
-          </div>
-        </li>
-        <li class="test-item"  status="pass" test-id="13"
-          author=""
-          tag=""
-          device="">
-          <div class="test-detail">
-            <p class="name">deleteIdp1</p>
-            <p class="text-sm">
-              <span>11:31:46 AM</span> / <span>00:00:01:439</span>
-              <span class="badge pass-bg log float-right">Pass</span>
-            </p>
-          </div>
-          <div class="test-contents d-none">
-<div class="detail-head">
-<div class="p-v-10">
-<div class="info">
-<h5 class="test-status text-pass">deleteIdp1</h5>
-<span class='badge badge-success'>01.27.2026 11:31:46 AM</span>
-<span class='badge badge-danger'>01.27.2026 11:31:48 AM</span>
-<span class='badge badge-default'>00:00:01:439</span>
-&middot; <span class='uri-anchor badge badge-default'>#test-id=13</span>
-<span title='Skip to the next failed step' class='badge badge-danger pointer float-right ne ml-1'><i class="fa fa-fast-forward"></i></span>
-<span title='Collapse all nodes' class='badge badge-default pointer float-right ct ml-1'><i class="fa fa-compress"></i></span>
-<span title='Expand all nodes' class='badge badge-default pointer float-right et'><i class="fa fa-expand"></i></span>
-</div>
-<div class="m-t-10 m-l-5"></div>
-</div>
-</div><div class="detail-body mt-4">
-<table class="table table-sm">
-  <thead><tr><th class="status-col">Status</th><th class="timestamp-col">Timestamp</th><th class="details-col">Details</th></tr></thead>
-  <tbody>
       <tr class="event-row">
         <td><span class="badge log info-bg">Info</span></td>
-        <td>11:31:46 AM</td>
+        <td>3:31:44 pm</td>
         <td>
-          Test Started: deleteIdp1
+          Status Code: 200
+        </td>
+      </tr>
+      <tr class="event-row">
+        <td><span class="badge log info-bg">Info</span></td>
+        <td>3:31:44 pm</td>
+        <td>
+          Response Body: {
+    "success": true,
+    "data": {
+        "id": 199319,
+        "title": "edited ",
+        "description": "edited desc",
+        "points_allocated": 0,
+        "average_course_rating": null,
+        "duration": "00:00:00",
+        "language": null,
+        "categories": [
+            
+        ],
+        "tags": [
+            
+        ],
+        "competencies": [
+            
+        ],
+        "status": "Draft",
+        "author": {
+            "id": "4d1e01a6-306f-4577-b523-91a68e6830db",
+            "name": "Thomas s Shelby",
+            "email": "adminperformance@teamyogi.com",
+            "status": "Not Blocked",
+            "manager": {
+                "id": "0ec0fa63-252d-4f46-ae09-f5398fb638c6",
+                "name": "nishchitha ac"
+            },
+            "designation": {
+                "id": "163497",
+                "name": "CTO"
+            },
+            "display_picture": {
+                "large": "https://social.engagedly.com/uploads/9db14c31-5c6d-47c5-850f-54d994df8d93/4d1e01a6-306f-4577-b523-91a68e6830db/social/picture/file/9460077/reduced_Screenshot__508_.png",
+                "original": "https://social.engagedly.com/uploads/9db14c31-5c6d-47c5-850f-54d994df8d93/4d1e01a6-306f-4577-b523-91a68e6830db/social/picture/file/9460077/reduced_Screenshot__508_.png",
+                "reduced": "https://social.engagedly.com/uploads/9db14c31-5c6d-47c5-850f-54d994df8d93/4d1e01a6-306f-4577-b523-91a68e6830db/social/picture/file/9460077/reduced_Screenshot__508_.png"
+            }
+        },
+        "co_authors": [
+            
+        ],
+        "award_certificate_on_completion": false,
+        "cover_image": null,
+        "created_at": "Dec 01, 2025",
+        "published_at": null,
+        "updated_at": "2025-12-01T10:01:45.320Z",
+        "course_code": "PERFO-199319-01122025",
+        "reviewable": true,
+        "rateable": true,
+        "certificate_count": 0,
+        "ongoing_edit": false,
+        "units_navigation": "Random",
+        "completion_process": "all_units",
+        "academy": false,
+        "units_count": 0,
+        "provider": "engagedly",
+        "archive": false,
+        "course_attributes": null,
+        "trainings_count": 0,
+        "skills": [
+            
+        ],
+        "level": null,
+        "details": null,
+        "compliance": false,
+        "recurrence": false,
+        "learning_resource_id": 187275
+    }
+}
         </td>
       </tr>
       <tr class="event-row">
         <td><span class="badge log pass-bg">Pass</span></td>
-        <td>11:31:48 AM</td>
+        <td>3:31:44 pm</td>
         <td>
           Test Passed
         </td>
@@ -186,19 +220,19 @@
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Started</p>
-<h3>Jan 27, 2026 11:31:43 AM</h3>
+<h3>Dec 1, 2025 03:31:41 pm</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0">Ended</p>
-<h3>Jan 27, 2026 11:31:48 AM</h3>
+<h3>Dec 1, 2025 03:31:44 pm</h3>
 </div></div>
 </div>
 <div class="col-md-3">
 <div class="card"><div class="card-body">
 <p class="m-b-0 text-pass">Tests Passed</p>
-<h3>2</h3>
+<h3>1</h3>
 </div></div>
 </div>
 <div class="col-md-3">
@@ -221,7 +255,7 @@
 </div>
 <div class="card-footer">
 <div><small data-tooltip='100%'>
-<b>2</b> tests passed
+<b>1</b> tests passed
 </small>
 </div>
 <div>
@@ -243,10 +277,10 @@
 </div>
 </div>
 <div class="card-footer">
-<div><small data-tooltip='50%'><b>2</b> events passed</small></div>
+<div><small data-tooltip='25%'><b>1</b> events passed</small></div>
 <div>
 <small data-tooltip='0%'><b>0</b> events failed,
-<b data-tooltip='%'>2</b> others
+<b data-tooltip='%'>3</b> others
 </small>
 </div>
 </div>
@@ -262,7 +296,7 @@
 </div></div>
 <script>
 var timeline = {
-"deleteIdp":1.531,"deleteIdp1":1.439
+"editCourse":1.283
 };
 </script>
 <div class="row">
@@ -274,7 +308,7 @@ var timeline = {
 <tbody>
 <tr>
 <td>Project</td>
-<td>IDPModule</td>
+<td>LearningModule</td>
 </tr>
 <tr>
 <td>Environment</td>
@@ -289,7 +323,7 @@ var timeline = {
 <script>
 var statusGroup = {
 parentCount: 5,
-passParent: 2,
+passParent: 1,
 failParent: 0,
 warningParent: 0,
 skipParent: 0,
@@ -306,11 +340,11 @@ warningGrandChild: 0,
 skipGrandChild: 0,
 infoGrandChild: 0,
 eventsCount: 5,
-passEvents: 2,
+passEvents: 1,
 failEvents: 0,
 warningEvents: 0,
 skipEvents: 0,
-infoEvents: 2
+infoEvents: 3
 };
 </script>        </div>
       </div>

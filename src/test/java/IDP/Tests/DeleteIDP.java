@@ -12,33 +12,38 @@ import org.testng.Assert;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.ExtentListeners;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
 public class DeleteIDP extends BaseTests{
 	
-	@Test(priority = 10) // Creating IDP with all the mandatory fields
+	@Test(priority = 15) // Creating IDP with all the mandatory fields
 	public void deleteIdp() {
 
-		 given()
+		Response response= given()
          .spec(requestSpec)
          .when()
          .delete("https://durjaya.engagedly.com/growth/v1/development-plans/"+idpId)
          .then()
-         .statusCode(204);
+         .statusCode(204).extract().response();
+		  ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+		    ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
 
     
 	} 
-	@Test(priority =11)
+	@Test(priority =16)
 	public void deleteIdp1() {
 
-		 given()
+		Response response =	 given()
         .spec(requestSpec)
         .when()
         .delete("https://durjaya.engagedly.com/growth/v1/development-plans/"+idpId1)
         .then()
-        .statusCode(204);
+        .statusCode(204).extract().response();
+		ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+	    ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
 
    
 	} 

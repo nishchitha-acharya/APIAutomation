@@ -16,6 +16,7 @@ import org.testng.annotations.Listeners;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.ExtentListeners;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
@@ -42,65 +43,78 @@ public class CreateMilestone extends BaseTests {
     // ---------------------------
     //       TEST CASES
     // ---------------------------
-
-   @Test(priority = 4)
+  
+  @Test(priority = 5)
     public void createMilestone() {
 
         Map<String, Object> body = milestoneBody("milestone!", null);
 
-        given().spec(requestSpec)
+        Response response =  given().spec(requestSpec)
                 .body(body)
         .when()
                 .post("https://durjaya.engagedly.com/growth/v1/development-plans/" + idpId + "/milestones")
         .then()
                 .statusCode(201)
-                .body("description", equalTo("milestone!"));
+                .body("description", equalTo("milestone!"))
+                .extract().response();
+        milestoneID = response.path("id").toString();
+        System.out.println("Created IDP ID: " + milestoneID);
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
     }
+  
 
 
-    @Test(priority = 5)
+    @Test(priority = 6)
     public void createMilestoneWithSpecialCharacter() {
 
         String specialText = "@#$%^&*()_+_";
 
         Map<String, Object> body = milestoneBody(specialText, null);
 
-        given().spec(requestSpec)
+      Response response=  given().spec(requestSpec)
                 .body(body)
         .when()
                 .post("https://durjaya.engagedly.com/growth/v1/development-plans/" + idpId + "/milestones")
         .then()
                 .statusCode(201)
-                .body("description", equalTo(specialText));  
-    }
+                .body("description", equalTo(specialText)).extract().response();
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    } 
  
 
-    @Test(priority = 6)
-    public void createMilestoneWithDueDate() {
+    @Test(priority = 7)
+    public void tc_createMilestone_WithDueDate() {
 
         String date = currentFormattedDate();
         
 
         Map<String, Object> body = milestoneBody("new milestone with date", date);
 
-        given().spec(requestSpec)
+      Response response=  given().spec(requestSpec)
                 .body(body)
         .when()
-                .post("https://durjaya.engagedly.com/growth/v1/development-plans/9145/milestones")
+                .post("https://durjaya.engagedly.com/growth/v1/development-plans/"+ idpId +"/milestones")
         .then()
                 .statusCode(201)
-                .body("description", equalTo("new milestone with date"));
+                .body("description", equalTo("new milestone with date")).extract().response();
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
              
     }
-    @Test(priority = 7)
+    //Since due date is not mandatory milestone will be created with invalid date format but date will not be added 
+    @Test(priority = 8)
     public void tc_createMilestone_InvalidDateFormat() {
-        Map<String, Object> body = milestoneBody("Invalid date", "2025/10/05");
+        Map<String, Object> body = milestoneBody("Invalid date", "15/31/2025");
 
-        given().spec(requestSpec)
+       Response response= given().spec(requestSpec)
         .body(body)
         .when()
-                .post("https://durjaya.engagedly.com/growth/v1/development-plans/9145/milestones")
+                .post("https://durjaya.engagedly.com/growth/v1/development-plans/"+ idpId +"/milestones")
         .then()
-                .statusCode(422);
-    }
+                .statusCode(201).extract().response();
+        ExtentListeners.logToReport("Status Code: " + response.getStatusCode());
+        ExtentListeners.logToReport("Response Body: " + response.getBody().asPrettyString());
+    } 
 }

@@ -5,15 +5,14 @@
   <listeners>
     <listener class-name="TestComponent.ExtentListeners"/>
   </listeners>
-  <test thread-count="5" name="Test3(failed)">
+  <test thread-count="5" name="Test:FetchIDP(failed)">
     <classes>
-      <class name="IDP.Tests.CreateMilestone">
+      <class name="IDP.Tests.FetchIDP">
         <methods>
-          <include name="createMilestoneWithDueDate"/>
+          <include name="searchAndSortDevelopmentPlans"/>
           <include name="TestBase"/>
-          <include name="tc_createMilestone_InvalidDateFormat"/>
         </methods>
-      </class> <!-- IDP.Tests.CreateMilestone -->
+      </class> <!-- IDP.Tests.FetchIDP -->
     </classes>
-  </test> <!-- Test3(failed) -->
+  </test> <!-- Test:FetchIDP(failed) -->
 </suite> <!-- Failed suite [Suite] -->

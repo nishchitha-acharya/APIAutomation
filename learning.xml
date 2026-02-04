@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name="Suite">
+<parameter name="moduleName" value="LearningModule" />
+
+<listeners>
+        <listener class-name="TestComponent.ExtentListeners"/>
+    </listeners>
+  <test thread-count="5" name="Test1">
+    <classes>
+      <class name="Learning.Tests.CreateCourse"/>
+    </classes>
+  </test>
+  
+   <test thread-count="5" name="Test2">
+    <classes>
+      <class name="Learning.Tests.FetchCourse"/>
+    </classes>
+  </test>
+  
+  <test thread-count="5" name="Test3">
+    <classes>
+      <class name="Learning.Tests.EditCourse"/>
+    </classes>
+  </test>
+  
+   <test thread-count="5" name="Test4">
+    <classes>
+      <class name="Learning.Tests.DeleteCourse"/>
+    </classes>
+  </test>
+  
+ 
+</suite> <!-- Suite -->
