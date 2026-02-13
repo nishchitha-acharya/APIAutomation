@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name="Suite">
+<parameter name="moduleName" value="FeedbackModule" />
+
+<listeners>
+        <listener class-name="TestComponent.ExtentListeners"/>
+</listeners>
+  
+  <test thread-count="5" name="Test1:RequestFeedback">
+    <classes>
+      <class name="Feedback.Tests.RequestFeedback"/>
+    </classes>
+  </test>
+  
+   <test thread-count="5" name="Test2:ShareFeedback">
+    <classes>
+      <class name="Feedback.Tests.ShareFeedback"/>
+    </classes>
+  </test>
+  
+  
+</suite> <!-- Suite -->

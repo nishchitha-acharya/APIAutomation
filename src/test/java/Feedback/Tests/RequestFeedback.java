@@ -22,7 +22,7 @@ package Feedback.Tests;
 		
 		@Test()
 		
-		public void testing() {
+		public void Request_Feedback_WithMandatoryFields() {
 			
 			HashMap<Object, Object> map = new HashMap<Object, Object>();
 			

@@ -18,11 +18,11 @@ import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
-public class ShareFeedbackWithMandatoryFields extends BaseTests{
+public class ShareFeedback extends BaseTests{
 	
 	@Test()
 	
-	public void testing() {
+	public void share_Feedback_With_MandatoryFields() {
 		
 		HashMap<Object, Object> map = new HashMap<Object, Object>();
 		
