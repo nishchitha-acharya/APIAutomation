@@ -23,7 +23,14 @@ public class BaseTests {
 	public static String idpTitle; 
 	public static String milestoneID;
 	public static String CourseID;
+	//-------------------------Meetings Variable----------------------//
+	
+	public static String meetingId;
+	public static String sectionId;
+	public static String  discussionPointID;
+	public static String  noteId;
 	public static Properties prop;
+	
 	//public static String baseUrl ;
 	
 	@BeforeClass

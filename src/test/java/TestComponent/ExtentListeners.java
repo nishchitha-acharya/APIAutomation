@@ -48,24 +48,6 @@ public class ExtentListeners extends BaseTests implements ITestListener {
     }
     }
 
-	/*@Override
-	public synchronized void onStart(ITestContext context) {
-		 if (extent == null) { // create only once
-	            ExtentSparkReporter spark = new ExtentSparkReporter(REPORT_PATH);
-	            spark.config().setDocumentTitle("Automation Report");
-	            spark.config().setReportName("Test Execution Results");
-	            spark.config().setTheme(Theme.STANDARD);
-
-	            extent = new ExtentReports();
-	            extent.attachReporter(spark);
-	            extent.setSystemInfo("Project", "IDP Api Automation");
-	            extent.setSystemInfo("Test Engineer", "Nishchitha DN");
-	            extent.setSystemInfo("Environment", "QA");
-	      
-
-	            System.out.println("===== Extent Report Started =====");
-	        }
-	} */
 	
 
 	@Override

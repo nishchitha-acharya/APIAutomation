@@ -40,7 +40,8 @@ public class CreateIDP extends BaseTests {
         body.put("description", "IDP created via automation");
 
         Response response =
-                given().spec(requestSpec)
+                
+        		given().spec(requestSpec)
                         .body(body)
                 .when()
                         .post("https://durjaya.engagedly.com/growth/v1/development-plans")

@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+
+<suite name="Suite">
+<parameter name="moduleName" value="MeetingsModule" />
+
+<listeners>
+        <listener class-name="TestComponent.ExtentListeners"/>
+    </listeners>
+  <test thread-count="5" name="Test1:CreateMeeting">
+    <classes>
+      <class name="Meetings.Tests.CreateMeeting"/>
+    </classes>
+  </test>
+  
+   <test thread-count="5" name="Test2:Createsections">
+    <classes>
+      <class name="Meetings.Tests.CreateSections"/>
+    </classes>
+  </test>
+  
+   <test thread-count="5" name="Test3:CreateDP">
+    <classes>
+      <class name="Meetings.Tests.CreateDiscussionPoint"/>
+    </classes>
+  </test>
+  
+
+  
+   <test thread-count="5" name="Test5:CreanOTE">
+    <classes>
+      <class name="Meetings.Tests.CreateNote"/>
+    </classes>
+  </test>
+   
+     <test thread-count="5" name="Test6:EDITOTE">
+    <classes>
+      <class name="Meetings.Tests.EditNotes"/>
+    </classes>
+  </test>
+    <test thread-count="5" name="Test7:deleteNote">
+    <classes>
+      <class name="Meetings.Tests.DeleteNote"/>
+    </classes>
+  </test>
+    <test thread-count="5" name="Test4:editDP">
+    <classes>
+      <class name="Meetings.Tests.EditDiscussionPoint"/>
+    </classes>
+  </test>
+  
+    <test thread-count="5" name="Test8:deleteDiscusionpoint">
+    <classes>
+      <class name="Meetings.Tests.DeleteDiscussionPoint"/>
+    </classes>
+  </test>
+     
+
+  
+ 
+</suite> <!-- Suite -->

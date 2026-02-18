@@ -6,6 +6,8 @@
         <suite-file path="testng.xml"/>
         <suite-file path="learning.xml"/>
         <suite-file path="Feedback1.xml"/>
+        <suite-file path="Meetings.xml"/>
+        
        
     </suite-files>
 </suite>
