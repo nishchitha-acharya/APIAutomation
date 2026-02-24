@@ -20,7 +20,7 @@
     </classes>
   </test>
   
-   <test thread-count="5" name="Test3:CreateDP">
+   <test thread-count="5" name="Test3:CreateDiscussionPoint">
     <classes>
       <class name="Meetings.Tests.CreateDiscussionPoint"/>
     </classes>
@@ -28,33 +28,63 @@
   
 
   
-   <test thread-count="5" name="Test5:CreanOTE">
+   <test thread-count="5" name="Test5:CreateNotes">
     <classes>
       <class name="Meetings.Tests.CreateNote"/>
     </classes>
   </test>
    
-     <test thread-count="5" name="Test6:EDITOTE">
+     <test thread-count="5" name="Test6:EditNote">
     <classes>
       <class name="Meetings.Tests.EditNotes"/>
     </classes>
   </test>
-    <test thread-count="5" name="Test7:deleteNote">
+    <test thread-count="5" name="Test7:DeleteNote">
     <classes>
       <class name="Meetings.Tests.DeleteNote"/>
     </classes>
   </test>
-    <test thread-count="5" name="Test4:editDP">
+    <test thread-count="5" name="Test4:EditDiscussionPoint">
     <classes>
       <class name="Meetings.Tests.EditDiscussionPoint"/>
     </classes>
   </test>
   
-    <test thread-count="5" name="Test8:deleteDiscusionpoint">
+    <test thread-count="5" name="Test8:DeleteDiscusionpoint">
     <classes>
       <class name="Meetings.Tests.DeleteDiscussionPoint"/>
     </classes>
   </test>
+     <test thread-count="5" name="Test9:EditSection">
+    <classes>
+      <class name="Meetings.Tests.EditSection"/>
+    </classes>
+  </test>
+  
+    <test thread-count="5" name="Test10:DeleteSection">
+    <classes>
+      <class name="Meetings.Tests.DeleteSection"/>
+    </classes>
+  </test>
+  
+     
+    <test thread-count="5" name="Test11:AddRating">
+    <classes>
+      <class name="Meetings.Tests.AddRating"/>
+    </classes>
+  </test>
+   <test thread-count="5" name="Test12:EditRating">
+    <classes>
+      <class name="Meetings.Tests.EditRating"/>
+    </classes>
+  </test>
+  
+     <test thread-count="5" name="Test13:DeleteRating">
+    <classes>
+      <class name="Meetings.Tests.DeleteRating"/>
+    </classes>
+  </test>
+  
      
 
   

@@ -29,6 +29,7 @@ public class BaseTests {
 	public static String sectionId;
 	public static String  discussionPointID;
 	public static String  noteId;
+	public static String ratingId;
 	public static Properties prop;
 	
 	//public static String baseUrl ;

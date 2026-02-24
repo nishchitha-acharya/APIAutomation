@@ -40,7 +40,7 @@ public class ExtentListeners extends BaseTests implements ITestListener {
         extent = new ExtentReports();
         extent.attachReporter(spark);
 
-        extent.setSystemInfo("Project", moduleName);
+        extent.setSystemInfo("Project","Engagedly API Automation report");
       
         extent.setSystemInfo("Environment", "Production");
 

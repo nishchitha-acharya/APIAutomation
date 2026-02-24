@@ -1,153 +1,213 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="20" passed="20" failed="0" skipped="0">
+<testng-results ignored="0" total="25" passed="25" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2026-02-18T15:52:16 IST" name="Suite" finished-at="2026-02-18T15:52:47 IST" duration-ms="31228">
+  <suite started-at="2026-02-24T14:50:01 IST" name="Suite" finished-at="2026-02-24T14:50:50 IST" duration-ms="48459">
     <groups>
     </groups>
-    <test started-at="2026-02-18T15:52:16 IST" name="Test1:CreateMeeting" finished-at="2026-02-18T15:52:23 IST" duration-ms="7704">
+    <test started-at="2026-02-24T14:50:01 IST" name="Test1:CreateMeeting" finished-at="2026-02-24T14:50:10 IST" duration-ms="8868">
       <class name="Meetings.Tests.CreateMeeting">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-18T15:52:16 IST" name="TestBase" finished-at="2026-02-18T15:52:19 IST" duration-ms="3018" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-24T14:50:02 IST" name="TestBase" finished-at="2026-02-24T14:50:05 IST" duration-ms="3574" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="create_Meeting_with_MandatoryFields()[pri:1, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-18T15:52:19 IST" name="create_Meeting_with_MandatoryFields" finished-at="2026-02-18T15:52:20 IST" duration-ms="1401" status="PASS">
+        <test-method signature="create_Meeting_with_MandatoryFields()[pri:1, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-24T14:50:05 IST" name="create_Meeting_with_MandatoryFields" finished-at="2026-02-24T14:50:07 IST" duration-ms="1564" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_Meeting_with_MandatoryFields -->
-        <test-method signature="mandatoryField_Validation()[pri:2, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-18T15:52:20 IST" name="mandatoryField_Validation" finished-at="2026-02-18T15:52:22 IST" duration-ms="1572" status="PASS">
+        <test-method signature="mandatoryField_Validation()[pri:2, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-24T14:50:07 IST" name="mandatoryField_Validation" finished-at="2026-02-24T14:50:09 IST" duration-ms="1834" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- mandatoryField_Validation -->
-        <test-method signature="create_Meeting_with_Different_Timezone()[pri:3, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-18T15:52:22 IST" name="create_Meeting_with_Different_Timezone" finished-at="2026-02-18T15:52:23 IST" duration-ms="1518" status="PASS">
+        <test-method signature="create_Meeting_with_Different_Timezone()[pri:3, instance:Meetings.Tests.CreateMeeting@5a56cdac]" started-at="2026-02-24T14:50:09 IST" name="create_Meeting_with_Different_Timezone" finished-at="2026-02-24T14:50:10 IST" duration-ms="1601" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_Meeting_with_Different_Timezone -->
       </class> <!-- Meetings.Tests.CreateMeeting -->
     </test> <!-- Test1:CreateMeeting -->
-    <test started-at="2026-02-18T15:52:24 IST" name="Test2:Createsections" finished-at="2026-02-18T15:52:26 IST" duration-ms="2374">
+    <test started-at="2026-02-24T14:50:11 IST" name="Test2:Createsections" finished-at="2026-02-24T14:50:13 IST" duration-ms="2451">
       <class name="Meetings.Tests.CreateSections">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateSections@52b1beb6]" started-at="2026-02-18T15:52:24 IST" name="TestBase" finished-at="2026-02-18T15:52:25 IST" duration-ms="1584" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateSections@52b1beb6]" started-at="2026-02-24T14:50:11 IST" name="TestBase" finished-at="2026-02-24T14:50:12 IST" duration-ms="1478" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="create_Section_with_MandatoryFields()[pri:4, instance:Meetings.Tests.CreateSections@52b1beb6]" started-at="2026-02-18T15:52:25 IST" name="create_Section_with_MandatoryFields" finished-at="2026-02-18T15:52:26 IST" duration-ms="788" status="PASS">
+        <test-method signature="create_Section_with_MandatoryFields()[pri:4, instance:Meetings.Tests.CreateSections@52b1beb6]" started-at="2026-02-24T14:50:12 IST" name="create_Section_with_MandatoryFields" finished-at="2026-02-24T14:50:13 IST" duration-ms="970" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_Section_with_MandatoryFields -->
       </class> <!-- Meetings.Tests.CreateSections -->
     </test> <!-- Test2:Createsections -->
-    <test started-at="2026-02-18T15:52:26 IST" name="Test3:CreateDP" finished-at="2026-02-18T15:52:30 IST" duration-ms="3810">
+    <test started-at="2026-02-24T14:50:13 IST" name="Test3:CreateDiscussionPoint" finished-at="2026-02-24T14:50:17 IST" duration-ms="4234">
       <class name="Meetings.Tests.CreateDiscussionPoint">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-18T15:52:26 IST" name="TestBase" finished-at="2026-02-18T15:52:27 IST" duration-ms="1530" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-24T14:50:13 IST" name="TestBase" finished-at="2026-02-24T14:50:15 IST" duration-ms="1522" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="create_DiscussionPoint_with_MandatoryFields()[pri:5, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-18T15:52:27 IST" name="create_DiscussionPoint_with_MandatoryFields" finished-at="2026-02-18T15:52:28 IST" duration-ms="740" status="PASS">
+        <test-method signature="create_DiscussionPoint_with_MandatoryFields()[pri:5, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-24T14:50:15 IST" name="create_DiscussionPoint_with_MandatoryFields" finished-at="2026-02-24T14:50:16 IST" duration-ms="869" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_DiscussionPoint_with_MandatoryFields -->
-        <test-method signature="mandatoryField_Validation()[pri:6, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-18T15:52:28 IST" name="mandatoryField_Validation" finished-at="2026-02-18T15:52:29 IST" duration-ms="763" status="PASS">
+        <test-method signature="mandatoryField_Validation()[pri:6, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-24T14:50:16 IST" name="mandatoryField_Validation" finished-at="2026-02-24T14:50:16 IST" duration-ms="900" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- mandatoryField_Validation -->
-        <test-method signature="create_DiscussionPoint_with_SpecialCharacter()[pri:7, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-18T15:52:29 IST" name="create_DiscussionPoint_with_SpecialCharacter" finished-at="2026-02-18T15:52:30 IST" duration-ms="774" status="PASS">
+        <test-method signature="create_DiscussionPoint_with_SpecialCharacter()[pri:7, instance:Meetings.Tests.CreateDiscussionPoint@3f6f6701]" started-at="2026-02-24T14:50:16 IST" name="create_DiscussionPoint_with_SpecialCharacter" finished-at="2026-02-24T14:50:17 IST" duration-ms="935" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_DiscussionPoint_with_SpecialCharacter -->
       </class> <!-- Meetings.Tests.CreateDiscussionPoint -->
-    </test> <!-- Test3:CreateDP -->
-    <test started-at="2026-02-18T15:52:30 IST" name="Test5:CreanOTE" finished-at="2026-02-18T15:52:34 IST" duration-ms="3730">
+    </test> <!-- Test3:CreateDiscussionPoint -->
+    <test started-at="2026-02-24T14:50:17 IST" name="Test5:CreateNotes" finished-at="2026-02-24T14:50:22 IST" duration-ms="4317">
       <class name="Meetings.Tests.CreateNote">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-18T15:52:30 IST" name="TestBase" finished-at="2026-02-18T15:52:31 IST" duration-ms="1506" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-24T14:50:17 IST" name="TestBase" finished-at="2026-02-24T14:50:19 IST" duration-ms="1577" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="create_Note_with_MandatoryFields()[pri:11, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-18T15:52:31 IST" name="create_Note_with_MandatoryFields" finished-at="2026-02-18T15:52:32 IST" duration-ms="755" status="PASS">
+        <test-method signature="create_Note_with_MandatoryFields()[pri:11, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-24T14:50:19 IST" name="create_Note_with_MandatoryFields" finished-at="2026-02-24T14:50:20 IST" duration-ms="939" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_Note_with_MandatoryFields -->
-        <test-method signature="mandatoryField_Validation()[pri:12, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-18T15:52:32 IST" name="mandatoryField_Validation" finished-at="2026-02-18T15:52:33 IST" duration-ms="731" status="PASS">
+        <test-method signature="mandatoryField_Validation()[pri:12, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-24T14:50:20 IST" name="mandatoryField_Validation" finished-at="2026-02-24T14:50:21 IST" duration-ms="908" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- mandatoryField_Validation -->
-        <test-method signature="create_Note_with_SpecialCharacter()[pri:13, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-18T15:52:33 IST" name="create_Note_with_SpecialCharacter" finished-at="2026-02-18T15:52:34 IST" duration-ms="735" status="PASS">
+        <test-method signature="create_Note_with_SpecialCharacter()[pri:13, instance:Meetings.Tests.CreateNote@2e3967ea]" started-at="2026-02-24T14:50:21 IST" name="create_Note_with_SpecialCharacter" finished-at="2026-02-24T14:50:22 IST" duration-ms="887" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_Note_with_SpecialCharacter -->
       </class> <!-- Meetings.Tests.CreateNote -->
-    </test> <!-- Test5:CreanOTE -->
-    <test started-at="2026-02-18T15:52:34 IST" name="Test6:EDITOTE" finished-at="2026-02-18T15:52:37 IST" duration-ms="3686">
+    </test> <!-- Test5:CreateNotes -->
+    <test started-at="2026-02-24T14:50:22 IST" name="Test6:EditNote" finished-at="2026-02-24T14:50:26 IST" duration-ms="4325">
       <class name="Meetings.Tests.EditNotes">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-18T15:52:34 IST" name="TestBase" finished-at="2026-02-18T15:52:35 IST" duration-ms="1491" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-24T14:50:22 IST" name="TestBase" finished-at="2026-02-24T14:50:24 IST" duration-ms="1849" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="create_Note_with_MandatoryFields()[pri:15, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-18T15:52:35 IST" name="create_Note_with_MandatoryFields" finished-at="2026-02-18T15:52:36 IST" duration-ms="731" status="PASS">
+        <test-method signature="create_Note_with_MandatoryFields()[pri:15, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-24T14:50:24 IST" name="create_Note_with_MandatoryFields" finished-at="2026-02-24T14:50:24 IST" duration-ms="813" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_Note_with_MandatoryFields -->
-        <test-method signature="mandatoryField_Validation()[pri:16, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-18T15:52:36 IST" name="mandatoryField_Validation" finished-at="2026-02-18T15:52:36 IST" duration-ms="700" status="PASS">
+        <test-method signature="mandatoryField_Validation()[pri:16, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-24T14:50:24 IST" name="mandatoryField_Validation" finished-at="2026-02-24T14:50:25 IST" duration-ms="836" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- mandatoryField_Validation -->
-        <test-method signature="create_Note_with_SpecialCharacter()[pri:17, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-18T15:52:36 IST" name="create_Note_with_SpecialCharacter" finished-at="2026-02-18T15:52:37 IST" duration-ms="761" status="PASS">
+        <test-method signature="create_Note_with_SpecialCharacter()[pri:17, instance:Meetings.Tests.EditNotes@2e6a8155]" started-at="2026-02-24T14:50:25 IST" name="create_Note_with_SpecialCharacter" finished-at="2026-02-24T14:50:26 IST" duration-ms="821" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- create_Note_with_SpecialCharacter -->
       </class> <!-- Meetings.Tests.EditNotes -->
-    </test> <!-- Test6:EDITOTE -->
-    <test started-at="2026-02-18T15:52:37 IST" name="Test7:deleteNote" finished-at="2026-02-18T15:52:40 IST" duration-ms="2931">
+    </test> <!-- Test6:EditNote -->
+    <test started-at="2026-02-24T14:50:26 IST" name="Test7:DeleteNote" finished-at="2026-02-24T14:50:30 IST" duration-ms="3431">
       <class name="Meetings.Tests.DeleteNote">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.DeleteNote@537f60bf]" started-at="2026-02-18T15:52:37 IST" name="TestBase" finished-at="2026-02-18T15:52:39 IST" duration-ms="1498" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.DeleteNote@537f60bf]" started-at="2026-02-24T14:50:26 IST" name="TestBase" finished-at="2026-02-24T14:50:28 IST" duration-ms="1481" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="delete_note()[pri:18, instance:Meetings.Tests.DeleteNote@537f60bf]" started-at="2026-02-18T15:52:39 IST" name="delete_note" finished-at="2026-02-18T15:52:39 IST" duration-ms="731" status="PASS">
+        <test-method signature="delete_note()[pri:18, instance:Meetings.Tests.DeleteNote@537f60bf]" started-at="2026-02-24T14:50:28 IST" name="delete_note" finished-at="2026-02-24T14:50:28 IST" duration-ms="901" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- delete_note -->
-        <test-method signature="deleting_note_doesnt_exist()[pri:18, instance:Meetings.Tests.DeleteNote@537f60bf]" started-at="2026-02-18T15:52:39 IST" name="deleting_note_doesnt_exist" finished-at="2026-02-18T15:52:40 IST" duration-ms="698" status="PASS">
+        <test-method signature="deleting_note_doesnt_exist()[pri:18, instance:Meetings.Tests.DeleteNote@537f60bf]" started-at="2026-02-24T14:50:28 IST" name="deleting_note_doesnt_exist" finished-at="2026-02-24T14:50:30 IST" duration-ms="1045" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleting_note_doesnt_exist -->
       </class> <!-- Meetings.Tests.DeleteNote -->
-    </test> <!-- Test7:deleteNote -->
-    <test started-at="2026-02-18T15:52:40 IST" name="Test4:editDP" finished-at="2026-02-18T15:52:44 IST" duration-ms="3733">
+    </test> <!-- Test7:DeleteNote -->
+    <test started-at="2026-02-24T14:50:30 IST" name="Test4:EditDiscussionPoint" finished-at="2026-02-24T14:50:34 IST" duration-ms="4268">
       <class name="Meetings.Tests.EditDiscussionPoint">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-18T15:52:40 IST" name="TestBase" finished-at="2026-02-18T15:52:42 IST" duration-ms="1462" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-24T14:50:30 IST" name="TestBase" finished-at="2026-02-24T14:50:31 IST" duration-ms="1507" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="edit_discussionPoint_with_MandatoryFields()[pri:8, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-18T15:52:42 IST" name="edit_discussionPoint_with_MandatoryFields" finished-at="2026-02-18T15:52:42 IST" duration-ms="740" status="PASS">
+        <test-method signature="edit_discussionPoint_with_MandatoryFields()[pri:8, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-24T14:50:31 IST" name="edit_discussionPoint_with_MandatoryFields" finished-at="2026-02-24T14:50:32 IST" duration-ms="912" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- edit_discussionPoint_with_MandatoryFields -->
-        <test-method signature="mandatoryField_Validation()[pri:9, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-18T15:52:42 IST" name="mandatoryField_Validation" finished-at="2026-02-18T15:52:43 IST" duration-ms="765" status="PASS">
+        <test-method signature="mandatoryField_Validation()[pri:9, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-24T14:50:32 IST" name="mandatoryField_Validation" finished-at="2026-02-24T14:50:33 IST" duration-ms="915" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- mandatoryField_Validation -->
-        <test-method signature="edit_DiscussionPoint_with_SpecialCharacter()[pri:10, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-18T15:52:43 IST" name="edit_DiscussionPoint_with_SpecialCharacter" finished-at="2026-02-18T15:52:44 IST" duration-ms="762" status="PASS">
+        <test-method signature="edit_DiscussionPoint_with_SpecialCharacter()[pri:10, instance:Meetings.Tests.EditDiscussionPoint@38cee291]" started-at="2026-02-24T14:50:33 IST" name="edit_DiscussionPoint_with_SpecialCharacter" finished-at="2026-02-24T14:50:34 IST" duration-ms="925" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- edit_DiscussionPoint_with_SpecialCharacter -->
       </class> <!-- Meetings.Tests.EditDiscussionPoint -->
-    </test> <!-- Test4:editDP -->
-    <test started-at="2026-02-18T15:52:44 IST" name="Test8:deleteDiscusionpoint" finished-at="2026-02-18T15:52:47 IST" duration-ms="2928">
+    </test> <!-- Test4:EditDiscussionPoint -->
+    <test started-at="2026-02-24T14:50:34 IST" name="Test8:DeleteDiscusionpoint" finished-at="2026-02-24T14:50:37 IST" duration-ms="3418">
       <class name="Meetings.Tests.DeleteDiscussionPoint">
-        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.DeleteDiscussionPoint@13e344d]" started-at="2026-02-18T15:52:44 IST" name="TestBase" finished-at="2026-02-18T15:52:45 IST" duration-ms="1495" status="PASS">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.DeleteDiscussionPoint@13e344d]" started-at="2026-02-24T14:50:34 IST" name="TestBase" finished-at="2026-02-24T14:50:36 IST" duration-ms="1707" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- TestBase -->
-        <test-method signature="delete_discussion_point()[pri:21, instance:Meetings.Tests.DeleteDiscussionPoint@13e344d]" started-at="2026-02-18T15:52:45 IST" name="delete_discussion_point" finished-at="2026-02-18T15:52:46 IST" duration-ms="730" status="PASS">
+        <test-method signature="delete_discussion_point()[pri:21, instance:Meetings.Tests.DeleteDiscussionPoint@13e344d]" started-at="2026-02-24T14:50:36 IST" name="delete_discussion_point" finished-at="2026-02-24T14:50:36 IST" duration-ms="923" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- delete_discussion_point -->
-        <test-method signature="deleting_discussion_point_doesnt_exist()[pri:22, instance:Meetings.Tests.DeleteDiscussionPoint@13e344d]" started-at="2026-02-18T15:52:46 IST" name="deleting_discussion_point_doesnt_exist" finished-at="2026-02-18T15:52:47 IST" duration-ms="702" status="PASS">
+        <test-method signature="deleting_discussion_point_doesnt_exist()[pri:22, instance:Meetings.Tests.DeleteDiscussionPoint@13e344d]" started-at="2026-02-24T14:50:36 IST" name="deleting_discussion_point_doesnt_exist" finished-at="2026-02-24T14:50:37 IST" duration-ms="785" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- deleting_discussion_point_doesnt_exist -->
       </class> <!-- Meetings.Tests.DeleteDiscussionPoint -->
-    </test> <!-- Test8:deleteDiscusionpoint -->
+    </test> <!-- Test8:DeleteDiscusionpoint -->
+    <test started-at="2026-02-24T14:50:37 IST" name="Test9:EditSection" finished-at="2026-02-24T14:50:40 IST" duration-ms="2473">
+      <class name="Meetings.Tests.EditSection">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.EditSection@368247b9]" started-at="2026-02-24T14:50:37 IST" name="TestBase" finished-at="2026-02-24T14:50:39 IST" duration-ms="1632" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="edit_Section_with_MandatoryFields()[pri:21, instance:Meetings.Tests.EditSection@368247b9]" started-at="2026-02-24T14:50:39 IST" name="edit_Section_with_MandatoryFields" finished-at="2026-02-24T14:50:40 IST" duration-ms="838" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- edit_Section_with_MandatoryFields -->
+      </class> <!-- Meetings.Tests.EditSection -->
+    </test> <!-- Test9:EditSection -->
+    <test started-at="2026-02-24T14:50:40 IST" name="Test10:DeleteSection" finished-at="2026-02-24T14:50:42 IST" duration-ms="2594">
+      <class name="Meetings.Tests.DeleteSection">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.DeleteSection@3c77d488]" started-at="2026-02-24T14:50:40 IST" name="TestBase" finished-at="2026-02-24T14:50:41 IST" duration-ms="1674" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="delete_note()[pri:22, instance:Meetings.Tests.DeleteSection@3c77d488]" started-at="2026-02-24T14:50:41 IST" name="delete_note" finished-at="2026-02-24T14:50:42 IST" duration-ms="919" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete_note -->
+      </class> <!-- Meetings.Tests.DeleteSection -->
+    </test> <!-- Test10:DeleteSection -->
+    <test started-at="2026-02-24T14:50:42 IST" name="Test11:AddRating" finished-at="2026-02-24T14:50:45 IST" duration-ms="2685">
+      <class name="Meetings.Tests.AddRating">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.AddRating@3e27aa33]" started-at="2026-02-24T14:50:42 IST" name="TestBase" finished-at="2026-02-24T14:50:44 IST" duration-ms="1619" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="add_rating()[pri:23, instance:Meetings.Tests.AddRating@3e27aa33]" started-at="2026-02-24T14:50:44 IST" name="add_rating" finished-at="2026-02-24T14:50:45 IST" duration-ms="1064" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- add_rating -->
+      </class> <!-- Meetings.Tests.AddRating -->
+    </test> <!-- Test11:AddRating -->
+    <test started-at="2026-02-24T14:50:45 IST" name="Test12:EditRating" finished-at="2026-02-24T14:50:48 IST" duration-ms="2366">
+      <class name="Meetings.Tests.EditRating">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.EditRating@26d9b808]" started-at="2026-02-24T14:50:45 IST" name="TestBase" finished-at="2026-02-24T14:50:47 IST" duration-ms="1467" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="edit_rating_rating()[pri:24, instance:Meetings.Tests.EditRating@26d9b808]" started-at="2026-02-24T14:50:47 IST" name="edit_rating_rating" finished-at="2026-02-24T14:50:48 IST" duration-ms="894" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- edit_rating_rating -->
+      </class> <!-- Meetings.Tests.EditRating -->
+    </test> <!-- Test12:EditRating -->
+    <test started-at="2026-02-24T14:50:48 IST" name="Test13:DeleteRating" finished-at="2026-02-24T14:50:50 IST" duration-ms="2358">
+      <class name="Meetings.Tests.DeleteRating">
+        <test-method is-config="true" signature="TestBase()[pri:0, instance:Meetings.Tests.DeleteRating@2a265ea9]" started-at="2026-02-24T14:50:48 IST" name="TestBase" finished-at="2026-02-24T14:50:49 IST" duration-ms="1623" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- TestBase -->
+        <test-method signature="delete_rating()[pri:25, instance:Meetings.Tests.DeleteRating@2a265ea9]" started-at="2026-02-24T14:50:49 IST" name="delete_rating" finished-at="2026-02-24T14:50:50 IST" duration-ms="733" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- delete_rating -->
+      </class> <!-- Meetings.Tests.DeleteRating -->
+    </test> <!-- Test13:DeleteRating -->
   </suite> <!-- Suite -->
 </testng-results>
