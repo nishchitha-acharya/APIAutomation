@@ -41,7 +41,7 @@ public class CreateDiscussionPoint extends BaseTests {
     // ================= TEST CASES =================
 
     @Test(priority = 5)
-    public void create_DiscussionPoint_with_MandatoryFields() {
+    public void create_discussion_point_with_MandatoryFields() {
 
       String title =
              "product update meeting " + System.currentTimeMillis();
@@ -56,7 +56,7 @@ public class CreateDiscussionPoint extends BaseTests {
     }
 
     @Test(priority = 6)
-    public void mandatoryField_Validation() {
+    public void discussion_point_mandatoryField_Validation() {
     	 String title = " ";
         Response response =
         		createDuscussionPoint(buildMeetingPayload(title));
@@ -66,7 +66,7 @@ public class CreateDiscussionPoint extends BaseTests {
     }
 
     @Test(priority = 7)
-    public void create_DiscussionPoint_with_SpecialCharacter() {
+    public void create_Discussion_point_with_SpecialCharacter() {
 
         String title = "!@#$%^&*(_++L;'.,/]&)_R123";
                 

@@ -60,7 +60,7 @@ public class CreateNote extends BaseTests {
     }
 
     @Test(priority = 12)
-    public void mandatoryField_Validation() {
+    public void note_mandatoryField_Validation() {
     	 String title = " ";
         Response response =
         		createNotes(buildMeetingPayload(title));

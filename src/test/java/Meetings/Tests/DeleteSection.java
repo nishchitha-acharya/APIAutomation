@@ -20,7 +20,7 @@ public class DeleteSection extends BaseTests {
     // ================= DATE METHOD =================
 
 	@Test(priority=22)
-	public void delete_note()
+	public void delete_section()
    
 	{
 	         given()

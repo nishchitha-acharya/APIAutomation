@@ -31,7 +31,7 @@ public class EditNotes extends BaseTests {
 
     // ================= COMMON API METHOD =================
 
-    public Response createNotes(Map<String, Object> body) {
+    public Response editNotes(Map<String, Object> body) {
         return given()
                 .spec(requestSpec)
                 .body(body)
@@ -44,13 +44,13 @@ public class EditNotes extends BaseTests {
     // ================= TEST CASES =================
 
     @Test(priority = 15)
-    public void create_Note_with_MandatoryFields() {
+    public void edit_Note_with_MandatoryFields() {
 
       String title =
              "product update meeting " + System.currentTimeMillis();
 
         Response response =
-        		createNotes(buildMeetingPayload(title));
+        		editNotes(buildMeetingPayload(title));
 
         response.then()
                 .statusCode(200);
@@ -58,23 +58,23 @@ public class EditNotes extends BaseTests {
     }
 
     @Test(priority = 16)
-    public void mandatoryField_Validation() {
+    public void edit_note_mandatoryField_Validation() {
     	 String title = " ";
         Response response =
-        		createNotes(buildMeetingPayload(title));
+        		editNotes(buildMeetingPayload(title));
 
         response.then()
                 .statusCode(200);
     }
 
     @Test(priority = 17)
-    public void create_Note_with_SpecialCharacter() {
+    public void edit_Note_with_SpecialCharacter() {
 
         String title = "!@#$%^&*(_++L;'.,/]&)_R123";
                 
 
         Response response =
-        		createNotes(buildMeetingPayload(title));
+        		editNotes(buildMeetingPayload(title));
 
         response.then()
                 .statusCode(200)

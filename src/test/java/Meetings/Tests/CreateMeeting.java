@@ -85,7 +85,7 @@ public class CreateMeeting extends BaseTests {
     }
 
     @Test(priority = 2)
-    public void mandatoryField_Validation() {
+    public void create_meeting_mandatoryField_Validation() {
 
         Response response =
                 createMeeting(buildMeetingPayload(" ",
