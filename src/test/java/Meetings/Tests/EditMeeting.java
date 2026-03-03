@@ -84,7 +84,7 @@ public class EditMeeting extends BaseTests {
                 .statusCode(200)
                 .body("data.title", equalTo(meetingTitle));
         String meetingId = response.path("data.id").toString();   
-
+        System.out.println("edited meeting id" +meetingId);
        
    
     }
@@ -94,20 +94,22 @@ public class EditMeeting extends BaseTests {
    
   @Test(priority = 31)
    public void edit_recurrence_meeting() {
+	  
 	  String meetingId = (String) TestContext.get("meetingId");
 	   
+	  String startDate = currentFormattedDate();
 	   
 	   HashMap<String, Object> body = new HashMap<>();
 	 
-	   body.put("event_name", "meeting1");  
+	   body.put("event_name", "meeting edited");  
 	   body.put("event_description", "");
-	   body.put("timezone", "America/Adak");
+	   body.put("timezone", "Asia/Kolkata");
 	   body.put("conference_type", "none");
 	   body.put("conference_link", "");
 	   body.put("source", "one_on_one");
 	   body.put("scope", "system");
-	   body.put("start_time", "Feb 26, 2026 12:00");
-	   body.put("end_time", "Feb 26, 2026 12:30");
+	   body.put("start_time", startDate + " 14:30");
+	   body.put("end_time", startDate + " 15:00");
 	   body.put("meeting_type", "meeting");
 
 	   body.put("organiser_notification_enabled", true);
@@ -120,7 +122,7 @@ public class EditMeeting extends BaseTests {
 	   body.put("recurrence[start_date]", "Feb 26, 2026");
 	   body.put("recurrence[end_count]", 3);
 
-	given()
+	Response response =given()
 	           .spec(requestSpec)
 	           .contentType("application/x-www-form-urlencoded")   // IMPORTANT
 	          
@@ -137,6 +139,9 @@ public class EditMeeting extends BaseTests {
 	           .body("data.is_recurring", equalTo(true))
 	           .extract()
 	           .response(); 
+	  String id1= response.path("data.id").toString();   
+      System.out.println("edited meeting id" +id1);
+     
   
          
        

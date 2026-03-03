@@ -3,15 +3,12 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="IDP.Tests.CreateIDP">
+      <class name="Meetings.Tests.EditMeeting">
         <methods>
-          <include name="createIdp"/>
-          <include name="createIDPWithSkillAndCompetency"/>
-          <include name="withSpecialCharacters"/>
-          <include name="mandatoryValidation"/>
+          <include name="edit_Meeting_with_MandatoryFields"/>
           <include name="TestBase"/>
         </methods>
-      </class> <!-- IDP.Tests.CreateIDP -->
+      </class> <!-- Meetings.Tests.EditMeeting -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

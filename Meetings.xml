@@ -87,7 +87,7 @@
     </classes>
   </test>
   
-      <test thread-count="5" name="Test13:EditMeeting">
+      <test thread-count="5" name="Test14:EditMeeting">
     <classes>
       <class name="Meetings.Tests.EditMeeting"/>
     </classes>

@@ -175,11 +175,13 @@ public class CreateMeeting extends BaseTests {
 	           .body("data.is_recurring", equalTo(true))
 	           .extract()
 	           .response();
-    String id= response.path("data.id").toString();
+    String id1= response.path("data.id").toString();
+    
+    
     given()
     .spec(requestSpec)
     .when()
-    .delete("https://durjaya.engagedly.com/calendar/v1/meetings/"+id)
+    .delete("https://durjaya.engagedly.com/calendar/v1/meetings/"+id1)
     .then()
     .statusCode(204);
 
