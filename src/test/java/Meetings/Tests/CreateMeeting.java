@@ -13,6 +13,8 @@ import java.util.Map;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.TestContext;
+import io.restassured.http.ContentType;
 import io.restassured.response.Response;
 
 public class CreateMeeting extends BaseTests {
@@ -47,6 +49,7 @@ public class CreateMeeting extends BaseTests {
         body.put("scope", "system");
         body.put("meeting_type", "meeting");
         body.put("bot_enabled", false);
+        
 
         return body;
     }
@@ -78,10 +81,11 @@ public class CreateMeeting extends BaseTests {
          response.then()
                 .statusCode(201)
                 .body("data.title", equalTo(meetingTitle));
-         meetingId = response.path("data.id").toString();   
+        String meetingId = response.path("data.id").toString();   
 
         System.out.println("Created Meeting: "
                 + response.path("data.id"));
+        TestContext.set("meetingId", meetingId);
     }
 
     @Test(priority = 2)
@@ -125,10 +129,61 @@ public class CreateMeeting extends BaseTests {
      .delete("https://durjaya.engagedly.com/calendar/v1/meetings/"+id)
      .then()
      .statusCode(204);
-     
-     
-        
-        
-        
-    } 
+         
+    }  
+   @Test(priority = 4)
+   public void create_recurrence_meeting() {
+	   
+	   
+	   HashMap<String, Object> body = new HashMap<>();
+	 
+	   body.put("event_name", "meeting1");  
+	   body.put("event_description", "");
+	   body.put("timezone", "Asia/Kolkata");
+	   body.put("conference_type", "none");
+	   body.put("conference_link", "");
+	   body.put("source", "one_on_one");
+	   body.put("scope", "system");
+	   body.put("start_time", "Feb 26, 2026 12:00");
+	   body.put("end_time", "Feb 26, 2026 12:30");
+	   body.put("meeting_type", "meeting");
+
+	   body.put("organiser_notification_enabled", true);
+	   body.put("participants_notification_enabled", false);
+	   body.put("bot_enabled", false);
+
+	   // Recurrence
+	   body.put("recurrence[interval]", 1);
+	   body.put("recurrence[frequency]", "daily");
+	   body.put("recurrence[start_date]", "Feb 26, 2026");
+	   body.put("recurrence[end_count]", 3);
+
+	Response response =  given()
+	           .spec(requestSpec)
+	           .contentType("application/x-www-form-urlencoded")   // IMPORTANT
+	          
+
+	           .formParams(body)
+	           // Add array values separately
+	          .formParam("attendees[]", "adminperformance@teamyogi.com")
+	         .formParam("attendees[]", "deeson@teamyogi.com")
+
+	   .when()
+	           .post("https://durjaya.engagedly.com/calendar/v1/meetings/")
+	   .then()
+	           .statusCode(201)
+	           .body("data.is_recurring", equalTo(true))
+	           .extract()
+	           .response();
+    String id= response.path("data.id").toString();
+    given()
+    .spec(requestSpec)
+    .when()
+    .delete("https://durjaya.engagedly.com/calendar/v1/meetings/"+id)
+    .then()
+    .statusCode(204);
+
+         
+       
+}
 }

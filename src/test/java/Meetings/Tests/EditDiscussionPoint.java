@@ -9,6 +9,7 @@ import java.util.Map;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class EditDiscussionPoint extends BaseTests {
@@ -27,6 +28,11 @@ public class EditDiscussionPoint extends BaseTests {
     // ================= COMMON API METHOD =================
 
     public Response editDiscussionPoint(Map<String, Object> body) {
+    	
+    	String discussionPointID = (String) TestContext.get("discussionPointID");
+    	String sectionId = (String) TestContext.get("sectionId");
+    	 String meetingId = (String) TestContext.get("meetingId");
+
         return given()
                 .spec(requestSpec)
                 .body(body)
@@ -53,7 +59,7 @@ public class EditDiscussionPoint extends BaseTests {
     }
 
     @Test(priority = 9)
-    public void mandatoryField_Validation() {
+    public void edit_discussionPoint_mandatoryField_Validation() {
     	 String title = " ";
         Response response =
         		editDiscussionPoint(buildMeetingPayload(title));

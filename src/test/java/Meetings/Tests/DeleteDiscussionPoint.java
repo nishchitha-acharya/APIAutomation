@@ -14,6 +14,7 @@ import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
 import TestComponent.ExtentListeners;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class DeleteDiscussionPoint extends BaseTests {
@@ -24,7 +25,10 @@ public class DeleteDiscussionPoint extends BaseTests {
 	public void delete_discussion_point()
    
 	{
-	Response response= given()
+		String sectionId = (String) TestContext.get("sectionId");
+		String discussionPointID = (String) TestContext.get("discussionPointID");
+		 String meetingId = (String) TestContext.get("meetingId");
+	    Response response= given()
 	         .spec(requestSpec)
 	         .when()
 	         .delete("https://durjaya.engagedly.com/calendar/v1/meetings/"+meetingId+"/sections/"+sectionId+"/discussion_points/"+discussionPointID)

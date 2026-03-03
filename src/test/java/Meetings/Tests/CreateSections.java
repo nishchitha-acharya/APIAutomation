@@ -13,6 +13,7 @@ import java.util.Map;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class CreateSections extends BaseTests {
@@ -34,6 +35,8 @@ public class CreateSections extends BaseTests {
     // ================= COMMON API METHOD =================
 
     public Response createSection(Map<String, Object> body) {
+    	
+    	 String meetingId = (String) TestContext.get("meetingId");
         return  given()
                 .spec(requestSpec)
                 .body(body)
@@ -57,8 +60,9 @@ public class CreateSections extends BaseTests {
          response.then()
                 .statusCode(201)
                 .body("title", equalTo( sectionTitle));
-        sectionId =  response.path("id").toString();
+       String sectionId =  response.path("id").toString();
        System.out.println(sectionId);
+       TestContext.set("sectionId", sectionId);
        
     }
 }

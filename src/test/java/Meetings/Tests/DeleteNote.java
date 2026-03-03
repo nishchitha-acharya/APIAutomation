@@ -13,6 +13,7 @@ import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
 import TestComponent.ExtentListeners;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class DeleteNote extends BaseTests {
@@ -23,6 +24,7 @@ public class DeleteNote extends BaseTests {
 	public void delete_note()
    
 	{
+		  String noteId= (String) TestContext.get("noteId");
 	         given()
 	         .spec(requestSpec)
 	         .when()

@@ -3,27 +3,27 @@ import static io.restassured.RestAssured.given;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.TestContext;
 
 public class DeleteRating extends BaseTests {
 
-    // ================= DATE METHOD =================
-
-	@Test(priority=25)
-	public void delete_rating()
-   
-	{
-	         given()
-	         .spec(requestSpec)
-	         .when()
-	         .delete("https://durjaya.engagedly.com/calendar/v1/meetings/ratings/"+ratingId)
-	         .then()
-	         .statusCode(204).extract().response();
 	
-			 
-    }
+    
+	
+	@Test(priority = 25)
+	public void delete_rating() {
 
+	    String ratingId = (String) TestContext.get("ratingId");
+	    System.out.println("Rating ID from context: " + ratingId);
 
-    // ================= TEST CASES =================
+	    given()
+	        .spec(requestSpec)
+	        .when()
+	        .delete("https://durjaya.engagedly.com/calendar/v1/meetings/ratings/" + ratingId)
+	        .then()
+	        .statusCode(204);
+	}
+
 
 
    

@@ -6,6 +6,7 @@ import java.io.IOException;
 import java.util.HashMap;
 import java.util.Properties;
 
+import org.testng.annotations.AfterMethod;
 import org.testng.annotations.BeforeClass;
 import io.restassured.RestAssured;
 import io.restassured.http.ContentType;
@@ -25,11 +26,7 @@ public class BaseTests {
 	public static String CourseID;
 	//-------------------------Meetings Variable----------------------//
 	
-	public static String meetingId;
-	public static String sectionId;
-	public static String  discussionPointID;
-	public static String  noteId;
-	public static String ratingId;
+	
 	public static Properties prop;
 	
 	//public static String baseUrl ;

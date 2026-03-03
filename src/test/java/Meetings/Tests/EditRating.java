@@ -9,14 +9,18 @@ import java.util.Map;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class EditRating extends BaseTests {
 
-
+	
     // ================= PAYLOAD BUILDER =================
 	public Map<String, Object> buildMeetingPayload(Integer responseCount , String comment)
 	{
+		
+	
+
 		 Map<String, Object> body = new HashMap<>();
 		
 		 body.put("response", responseCount);
@@ -29,6 +33,8 @@ public class EditRating extends BaseTests {
     // ================= COMMON API METHOD =================
 
     public Response editRatings(Map<String, Object> body) {
+    	String ratingId = (String) TestContext.get("ratingId");
+    	System.out.println("Rating ID from context: " + ratingId);
         return given()
                 .spec(requestSpec)
                 .body(body)

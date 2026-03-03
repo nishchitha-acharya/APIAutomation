@@ -14,6 +14,7 @@ import java.util.Map;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class EditSection extends BaseTests {
@@ -35,7 +36,11 @@ public class EditSection extends BaseTests {
     // ================= COMMON API METHOD =================
 
     public Response EditSections(Map<String, Object> body) {
-        return  given()
+    	
+    	
+    	 String sectionId = (String) TestContext.get("sectionId");
+    	 String meetingId = (String) TestContext.get("meetingId");
+         return  given()
                 .spec(requestSpec)
                 .body(body)
                 .when()
@@ -58,9 +63,7 @@ public class EditSection extends BaseTests {
          response.then()
                 .statusCode(200)
                 .body("title", equalTo( sectionTitle));
-        sectionId =  response.path("id").toString();
-       System.out.println(sectionId);
-       
+            
     }
 }
 

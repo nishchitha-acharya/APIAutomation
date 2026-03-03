@@ -1,32 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
-<suite name="Failed suite [Suite]" guice-stage="DEVELOPMENT">
-  <parameter name="moduleName" value="MeetingsModule"/>
-  <listeners>
-    <listener class-name="TestComponent.ExtentListeners"/>
-  </listeners>
-  <test thread-count="5" name="Test3:CreateDisucssionPoint(failed)">
+<suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
+  <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="Meetings.Tests.CreateDiscussionPoint">
+      <class name="IDP.Tests.CreateIDP">
         <methods>
-          <include name="mandatoryField_Validation"/>
-          <include name="create_DiscussionPoint_with_MandatoryFields"/>
-          <include name="create_DiscussionPoint_with_SpecialCharacter"/>
+          <include name="createIdp"/>
+          <include name="createIDPWithSkillAndCompetency"/>
+          <include name="withSpecialCharacters"/>
+          <include name="mandatoryValidation"/>
           <include name="TestBase"/>
         </methods>
-      </class> <!-- Meetings.Tests.CreateDiscussionPoint -->
+      </class> <!-- IDP.Tests.CreateIDP -->
     </classes>
-  </test> <!-- Test3:CreateDisucssionPoint(failed) -->
-  <test thread-count="5" name="Test3:EditDisucssionPoint(failed)">
-    <classes>
-      <class name="Meetings.Tests.EditDiscussionPoint">
-        <methods>
-          <include name="create_DiscussionPoint_with_SpecialCharacter"/>
-          <include name="create_Meeting_with_MandatoryFields"/>
-          <include name="mandatoryField_Validation"/>
-          <include name="TestBase"/>
-        </methods>
-      </class> <!-- Meetings.Tests.EditDiscussionPoint -->
-    </classes>
-  </test> <!-- Test3:EditDisucssionPoint(failed) -->
-</suite> <!-- Failed suite [Suite] -->
+  </test> <!-- Default test(failed) -->
+</suite> <!-- Failed suite [Default suite] -->

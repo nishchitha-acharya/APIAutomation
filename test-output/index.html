@@ -7,7 +7,7 @@
 
     <link type="text/css" href="testng-reports1.css" rel="stylesheet" id="ultra" />
     <link type="text/css" href="testng-reports.css" rel="stylesheet" id="retro" disabled="false"/>
-    <script type="text/javascript" src="jquery.min.js"></script>
+    <script type="text/javascript" src="jquery-3.6.0.min.js"></script>
     <script type="text/javascript" src="testng-reports.js"></script>
     <script type="text/javascript" src="https://www.google.com/jsapi"></script>
     <script type='text/javascript'>
@@ -21,12 +21,11 @@
      -->
   </head>
 
-  <body>
-    <div class="top-banner-root">
+  <body>    <div class="top-banner-root">
       <span class="top-banner-title-font">Test results</span>
       <button id="button" class="button">Switch Retro Theme</button> <!-- button -->
       <br/>
-      <span class="top-banner-font-1">1 suite</span>
+      <span class="top-banner-font-1">1 suite, 4 failed tests</span>
     </div> <!-- top-banner-root -->
     <div class="navigator-root">
       <div class="navigator-suite-header">
@@ -39,8 +38,8 @@
       <div class="suite">
         <div class="rounded-window">
           <div class="suite-header light-rounded-window-top">
-            <a href="#" panel-name="suite-Suite" class="navigator-link">
-              <span class="suite-name border-passed">Suite</span>
+            <a href="#" panel-name="suite-Default_suite" class="navigator-link">
+              <span class="suite-name border-failed">Default suite</span>
             </a> <!-- navigator-link -->
           </div> <!-- suite-header light-rounded-window-top -->
           <div class="navigator-suite-content">
@@ -50,37 +49,37 @@
             <div class="suite-section-content">
               <ul>
                 <li>
-                  <a href="#" panel-name="test-xml-Suite" class="navigator-link ">
-                    <span>C:\Users\nischitha.dn\eclipse-workspace\EngagedlyAPIAutomation\Meetings.xml</span>
+                  <a href="#" panel-name="test-xml-Default_suite" class="navigator-link ">
+                    <span>C:\Users\nischitha.dn\AppData\Local\Temp\testng-eclipse-130011724\testng-customsuite.xml</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="testlist-Suite" class="navigator-link ">
-                    <span class="test-stats">13 tests</span>
+                  <a href="#" panel-name="testlist-Default_suite" class="navigator-link ">
+                    <span class="test-stats">1 test</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="group-Suite" class="navigator-link ">
+                  <a href="#" panel-name="group-Default_suite" class="navigator-link ">
                     <span>0 groups</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="times-Suite" class="navigator-link ">
+                  <a href="#" panel-name="times-Default_suite" class="navigator-link ">
                     <span>Times</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="reporter-Suite" class="navigator-link ">
+                  <a href="#" panel-name="reporter-Default_suite" class="navigator-link ">
                     <span>Reporter output</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="ignored-methods-Suite" class="navigator-link ">
+                  <a href="#" panel-name="ignored-methods-Default_suite" class="navigator-link ">
                     <span>Ignored methods</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
-                  <a href="#" panel-name="chronological-Suite" class="navigator-link ">
+                  <a href="#" panel-name="chronological-Default_suite" class="navigator-link ">
                     <span>Chronological view</span>
                   </a> <!-- navigator-link  -->
                 </li>
@@ -93,141 +92,36 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">25 methods,   25 passed</span>
+                    <span class="method-stats">4 methods, 4 failed,   </span>
                   </li>
                   <li>
-                    <span class="method-list-title passed">Passed methods</span>
-                    <span class="show-or-hide-methods passed">
-                      <a href="#" panel-name="suite-Suite" class="hide-methods passed suite-Suite"> (hide)</a> <!-- hide-methods passed suite-Suite -->
-                      <a href="#" panel-name="suite-Suite" class="show-methods passed suite-Suite"> (show)</a> <!-- show-methods passed suite-Suite -->
+                    <span class="method-list-title failed">Failed methods</span>
+                    <span class="show-or-hide-methods failed">
+                      <a href="#" panel-name="suite-Default_suite" class="hide-methods failed suite-Default_suite"> (hide)</a> <!-- hide-methods failed suite-Default_suite -->
+                      <a href="#" panel-name="suite-Default_suite" class="show-methods failed suite-Default_suite"> (show)</a> <!-- show-methods failed suite-Default_suite -->
                     </span>
-                    <div class="method-list-content passed suite-Suite">
+                    <div class="method-list-content failed suite-Default_suite">
                       <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.AddRating" class="method navigator-link" hash-for-method="add_rating">add_rating</a> <!-- method navigator-link -->
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="createIDPWithSkillAndCompetency">createIDPWithSkillAndCompetency</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateDiscussionPoint" class="method navigator-link" hash-for-method="create_DiscussionPoint_with_MandatoryFields">create_DiscussionPoint_with_MandatoryFields</a> <!-- method navigator-link -->
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="createIdp">createIdp</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateDiscussionPoint" class="method navigator-link" hash-for-method="create_DiscussionPoint_with_SpecialCharacter">create_DiscussionPoint_with_SpecialCharacter</a> <!-- method navigator-link -->
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="mandatoryValidation">mandatoryValidation</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateMeeting" class="method navigator-link" hash-for-method="create_Meeting_with_Different_Timezone">create_Meeting_with_Different_Timezone</a> <!-- method navigator-link -->
+                        <img src="failed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Default_suite" title="IDP.Tests.CreateIDP" class="method navigator-link" hash-for-method="withSpecialCharacters">withSpecialCharacters</a> <!-- method navigator-link -->
                       </span>
                       <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateMeeting" class="method navigator-link" hash-for-method="create_Meeting_with_MandatoryFields">create_Meeting_with_MandatoryFields</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateNote" class="method navigator-link" hash-for-method="create_Note_with_MandatoryFields">create_Note_with_MandatoryFields</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditNotes" class="method navigator-link" hash-for-method="create_Note_with_MandatoryFields">create_Note_with_MandatoryFields</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateNote" class="method navigator-link" hash-for-method="create_Note_with_SpecialCharacter">create_Note_with_SpecialCharacter</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditNotes" class="method navigator-link" hash-for-method="create_Note_with_SpecialCharacter">create_Note_with_SpecialCharacter</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateSections" class="method navigator-link" hash-for-method="create_Section_with_MandatoryFields">create_Section_with_MandatoryFields</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteDiscussionPoint" class="method navigator-link" hash-for-method="delete_discussion_point">delete_discussion_point</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteNote" class="method navigator-link" hash-for-method="delete_note">delete_note</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteSection" class="method navigator-link" hash-for-method="delete_note">delete_note</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteRating" class="method navigator-link" hash-for-method="delete_rating">delete_rating</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteDiscussionPoint" class="method navigator-link" hash-for-method="deleting_discussion_point_doesnt_exist">deleting_discussion_point_doesnt_exist</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteNote" class="method navigator-link" hash-for-method="deleting_note_doesnt_exist">deleting_note_doesnt_exist</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditDiscussionPoint" class="method navigator-link" hash-for-method="edit_DiscussionPoint_with_SpecialCharacter">edit_DiscussionPoint_with_SpecialCharacter</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditSection" class="method navigator-link" hash-for-method="edit_Section_with_MandatoryFields">edit_Section_with_MandatoryFields</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditDiscussionPoint" class="method navigator-link" hash-for-method="edit_discussionPoint_with_MandatoryFields">edit_discussionPoint_with_MandatoryFields</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditRating" class="method navigator-link" hash-for-method="edit_rating_rating">edit_rating_rating</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateMeeting" class="method navigator-link" hash-for-method="mandatoryField_Validation">mandatoryField_Validation</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateDiscussionPoint" class="method navigator-link" hash-for-method="mandatoryField_Validation">mandatoryField_Validation</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.CreateNote" class="method navigator-link" hash-for-method="mandatoryField_Validation">mandatoryField_Validation</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditNotes" class="method navigator-link" hash-for-method="mandatoryField_Validation">mandatoryField_Validation</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                      <span>
-                        <img src="passed.png" width="3%"/>
-                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.EditDiscussionPoint" class="method navigator-link" hash-for-method="mandatoryField_Validation">mandatoryField_Validation</a> <!-- method navigator-link -->
-                      </span>
-                      <br/>
-                    </div> <!-- method-list-content passed suite-Suite -->
+                    </div> <!-- method-list-content failed suite-Default_suite -->
                   </li>
                 </ul>
               </div> <!-- suite-section-content -->
@@ -238,757 +132,302 @@
     </div> <!-- navigator-root -->
     <div class="wrapper">
       <div class="main-panel-root">
-        <div panel-name="suite-Suite" class="panel Suite">
-          <div class="suite-Suite-class-passed">
+        <div panel-name="suite-Default_suite" class="panel Default_suite">
+          <div class="suite-Default_suite-class-failed">
             <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.CreateSections</span>
+              <img src="failed.png"/>
+              <span class="class-name">IDP.Tests.CreateIDP</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
               <div class="method">
                 <div class="method-content">
-                  <a name="create_Section_with_MandatoryFields">
-                  </a> <!-- create_Section_with_MandatoryFields -->
-                  <span class="method-name">create_Section_with_MandatoryFields</span>
+                  <a name="createIDPWithSkillAndCompetency">
+                  </a> <!-- createIDPWithSkillAndCompetency -->
+                  <span class="method-name">createIDPWithSkillAndCompetency</span>
+                  <div class="stack-trace">java.lang.NullPointerException: Cannot invoke &quot;com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)&quot; because the return value of &quot;java.lang.ThreadLocal.get()&quot; is null
+	at TestComponent.ExtentListeners.logToReport(ExtentListeners.java:75)
+	at IDP.Tests.CreateIDP.createIDPWithSkillAndCompetency(CreateIDP.java:187)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="createIdp">
+                  </a> <!-- createIdp -->
+                  <span class="method-name">createIdp</span>
+                  <div class="stack-trace">java.lang.NullPointerException: Cannot invoke &quot;com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)&quot; because the return value of &quot;java.lang.ThreadLocal.get()&quot; is null
+	at TestComponent.ExtentListeners.logToReport(ExtentListeners.java:75)
+	at IDP.Tests.CreateIDP.createIdp(CreateIDP.java:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="mandatoryValidation">
+                  </a> <!-- mandatoryValidation -->
+                  <span class="method-name">mandatoryValidation</span>
+                  <div class="stack-trace">java.lang.NullPointerException: Cannot invoke &quot;com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)&quot; because the return value of &quot;java.lang.ThreadLocal.get()&quot; is null
+	at TestComponent.ExtentListeners.logToReport(ExtentListeners.java:75)
+	at IDP.Tests.CreateIDP.mandatoryValidation(CreateIDP.java:82)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+              <div class="method">
+                <div class="method-content">
+                  <a name="withSpecialCharacters">
+                  </a> <!-- withSpecialCharacters -->
+                  <span class="method-name">withSpecialCharacters</span>
+                  <div class="stack-trace">java.lang.NullPointerException: Cannot invoke &quot;com.aventstack.extentreports.ExtentTest.log(com.aventstack.extentreports.Status, String)&quot; because the return value of &quot;java.lang.ThreadLocal.get()&quot; is null
+	at TestComponent.ExtentListeners.logToReport(ExtentListeners.java:75)
+	at IDP.Tests.CreateIDP.withSpecialCharacters(CreateIDP.java:115)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:64)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:564)
+	at org.testng.internal.invokers.MethodInvocationHelper.invokeMethod(MethodInvocationHelper.java:141)
+	at org.testng.internal.invokers.TestInvoker.invokeMethod(TestInvoker.java:687)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethod(TestInvoker.java:230)
+	at org.testng.internal.invokers.MethodRunner.runInSequence(MethodRunner.java:63)
+	at org.testng.internal.invokers.TestInvoker$MethodInvocationAgent.invoke(TestInvoker.java:995)
+	at org.testng.internal.invokers.TestInvoker.invokeTestMethods(TestInvoker.java:203)
+	at org.testng.internal.invokers.TestMethodWorker.invokeTestMethods(TestMethodWorker.java:154)
+	at org.testng.internal.invokers.TestMethodWorker.run(TestMethodWorker.java:134)
+	at java.base/java.util.ArrayList.forEach(ArrayList.java:1511)
+	at org.testng.TestRunner.privateRun(TestRunner.java:741)
+	at org.testng.TestRunner.run(TestRunner.java:616)
+	at org.testng.SuiteRunner.runTest(SuiteRunner.java:421)
+	at org.testng.SuiteRunner.runSequentially(SuiteRunner.java:413)
+	at org.testng.SuiteRunner.privateRun(SuiteRunner.java:373)
+	at org.testng.SuiteRunner.run(SuiteRunner.java:312)
+	at org.testng.SuiteRunnerWorker.runSuite(SuiteRunnerWorker.java:52)
+	at org.testng.SuiteRunnerWorker.run(SuiteRunnerWorker.java:95)
+	at org.testng.TestNG.runSuitesSequentially(TestNG.java:1274)
+	at org.testng.TestNG.runSuitesLocally(TestNG.java:1208)
+	at org.testng.TestNG.runSuites(TestNG.java:1112)
+	at org.testng.TestNG.run(TestNG.java:1079)
+	at org.testng.remote.AbstractRemoteTestNG.run(AbstractRemoteTestNG.java:115)
+	at org.testng.remote.RemoteTestNG.initAndRun(RemoteTestNG.java:293)
+	at org.testng.remote.RemoteTestNG.main(RemoteTestNG.java:91)
+
+</div> <!-- stack-trace -->
                 </div> <!-- method-content -->
               </div> <!-- method -->
             </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.DeleteDiscussionPoint</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="delete_discussion_point">
-                  </a> <!-- delete_discussion_point -->
-                  <span class="method-name">delete_discussion_point</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="deleting_discussion_point_doesnt_exist">
-                  </a> <!-- deleting_discussion_point_doesnt_exist -->
-                  <span class="method-name">deleting_discussion_point_doesnt_exist</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.DeleteSection</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="delete_note">
-                  </a> <!-- delete_note -->
-                  <span class="method-name">delete_note</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.EditNotes</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_Note_with_MandatoryFields">
-                  </a> <!-- create_Note_with_MandatoryFields -->
-                  <span class="method-name">create_Note_with_MandatoryFields</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_Note_with_SpecialCharacter">
-                  </a> <!-- create_Note_with_SpecialCharacter -->
-                  <span class="method-name">create_Note_with_SpecialCharacter</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="mandatoryField_Validation">
-                  </a> <!-- mandatoryField_Validation -->
-                  <span class="method-name">mandatoryField_Validation</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.AddRating</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="add_rating">
-                  </a> <!-- add_rating -->
-                  <span class="method-name">add_rating</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.EditRating</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="edit_rating_rating">
-                  </a> <!-- edit_rating_rating -->
-                  <span class="method-name">edit_rating_rating</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.CreateNote</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_Note_with_MandatoryFields">
-                  </a> <!-- create_Note_with_MandatoryFields -->
-                  <span class="method-name">create_Note_with_MandatoryFields</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_Note_with_SpecialCharacter">
-                  </a> <!-- create_Note_with_SpecialCharacter -->
-                  <span class="method-name">create_Note_with_SpecialCharacter</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="mandatoryField_Validation">
-                  </a> <!-- mandatoryField_Validation -->
-                  <span class="method-name">mandatoryField_Validation</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.EditSection</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="edit_Section_with_MandatoryFields">
-                  </a> <!-- edit_Section_with_MandatoryFields -->
-                  <span class="method-name">edit_Section_with_MandatoryFields</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.CreateMeeting</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_Meeting_with_Different_Timezone">
-                  </a> <!-- create_Meeting_with_Different_Timezone -->
-                  <span class="method-name">create_Meeting_with_Different_Timezone</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_Meeting_with_MandatoryFields">
-                  </a> <!-- create_Meeting_with_MandatoryFields -->
-                  <span class="method-name">create_Meeting_with_MandatoryFields</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="mandatoryField_Validation">
-                  </a> <!-- mandatoryField_Validation -->
-                  <span class="method-name">mandatoryField_Validation</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.CreateDiscussionPoint</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_DiscussionPoint_with_MandatoryFields">
-                  </a> <!-- create_DiscussionPoint_with_MandatoryFields -->
-                  <span class="method-name">create_DiscussionPoint_with_MandatoryFields</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="create_DiscussionPoint_with_SpecialCharacter">
-                  </a> <!-- create_DiscussionPoint_with_SpecialCharacter -->
-                  <span class="method-name">create_DiscussionPoint_with_SpecialCharacter</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="mandatoryField_Validation">
-                  </a> <!-- mandatoryField_Validation -->
-                  <span class="method-name">mandatoryField_Validation</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.DeleteRating</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="delete_rating">
-                  </a> <!-- delete_rating -->
-                  <span class="method-name">delete_rating</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.EditDiscussionPoint</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="edit_DiscussionPoint_with_SpecialCharacter">
-                  </a> <!-- edit_DiscussionPoint_with_SpecialCharacter -->
-                  <span class="method-name">edit_DiscussionPoint_with_SpecialCharacter</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="edit_discussionPoint_with_MandatoryFields">
-                  </a> <!-- edit_discussionPoint_with_MandatoryFields -->
-                  <span class="method-name">edit_discussionPoint_with_MandatoryFields</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="mandatoryField_Validation">
-                  </a> <!-- mandatoryField_Validation -->
-                  <span class="method-name">mandatoryField_Validation</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-          <div class="suite-Suite-class-passed">
-            <div class="main-panel-header rounded-window-top">
-              <img src="passed.png"/>
-              <span class="class-name">Meetings.Tests.DeleteNote</span>
-            </div> <!-- main-panel-header rounded-window-top -->
-            <div class="main-panel-content rounded-window-bottom">
-              <div class="method">
-                <div class="method-content">
-                  <a name="delete_note">
-                  </a> <!-- delete_note -->
-                  <span class="method-name">delete_note</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-              <div class="method">
-                <div class="method-content">
-                  <a name="deleting_note_doesnt_exist">
-                  </a> <!-- deleting_note_doesnt_exist -->
-                  <span class="method-name">deleting_note_doesnt_exist</span>
-                </div> <!-- method-content -->
-              </div> <!-- method -->
-            </div> <!-- main-panel-content rounded-window-bottom -->
-          </div> <!-- suite-Suite-class-passed -->
-        </div> <!-- panel Suite -->
-        <div panel-name="test-xml-Suite" class="panel">
+          </div> <!-- suite-Default_suite-class-failed -->
+        </div> <!-- panel Default_suite -->
+        <div panel-name="test-xml-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">C:\Users\nischitha.dn\eclipse-workspace\EngagedlyAPIAutomation\Meetings.xml</span>
+            <span class="header-content">C:\Users\nischitha.dn\AppData\Local\Temp\testng-eclipse-130011724\testng-customsuite.xml</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <pre>
 &lt;?xml version=&quot;1.0&quot; encoding=&quot;UTF-8&quot;?&gt;
 &lt;!DOCTYPE suite SYSTEM &quot;https://testng.org/testng-1.0.dtd&quot;&gt;
-&lt;suite name=&quot;Suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
-  &lt;parameter name=&quot;moduleName&quot; value=&quot;MeetingsModule&quot;/&gt;
-  &lt;listeners&gt;
-    &lt;listener class-name=&quot;TestComponent.ExtentListeners&quot;/&gt;
-  &lt;/listeners&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test1:CreateMeeting&quot;&gt;
+&lt;suite name=&quot;Default suite&quot; guice-stage=&quot;DEVELOPMENT&quot;&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Default test&quot; verbose=&quot;2&quot;&gt;
     &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.CreateMeeting&quot;/&gt;
+      &lt;class name=&quot;IDP.Tests.CreateIDP&quot;/&gt;
     &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test1:CreateMeeting --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test2:Createsections&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.CreateSections&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test2:Createsections --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test3:CreateDiscussionPoint&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.CreateDiscussionPoint&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test3:CreateDiscussionPoint --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test5:CreateNotes&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.CreateNote&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test5:CreateNotes --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test6:EditNote&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.EditNotes&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test6:EditNote --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test7:DeleteNote&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.DeleteNote&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test7:DeleteNote --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test4:EditDiscussionPoint&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.EditDiscussionPoint&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test4:EditDiscussionPoint --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test8:DeleteDiscusionpoint&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.DeleteDiscussionPoint&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test8:DeleteDiscusionpoint --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test9:EditSection&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.EditSection&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test9:EditSection --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test10:DeleteSection&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.DeleteSection&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test10:DeleteSection --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test11:AddRating&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.AddRating&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test11:AddRating --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test12:EditRating&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.EditRating&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test12:EditRating --&gt;
-  &lt;test thread-count=&quot;5&quot; name=&quot;Test13:DeleteRating&quot;&gt;
-    &lt;classes&gt;
-      &lt;class name=&quot;Meetings.Tests.DeleteRating&quot;/&gt;
-    &lt;/classes&gt;
-  &lt;/test&gt; &lt;!-- Test13:DeleteRating --&gt;
-&lt;/suite&gt; &lt;!-- Suite --&gt;
+  &lt;/test&gt; &lt;!-- Default test --&gt;
+&lt;/suite&gt; &lt;!-- Default suite --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="testlist-Suite" class="panel">
+        <div panel-name="testlist-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Tests for Suite</span>
+            <span class="header-content">Tests for Default suite</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <ul>
               <li>
-                <span class="test-name">Test1:CreateMeeting (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test2:Createsections (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test3:CreateDiscussionPoint (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test5:CreateNotes (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test6:EditNote (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test7:DeleteNote (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test4:EditDiscussionPoint (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test8:DeleteDiscusionpoint (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test9:EditSection (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test10:DeleteSection (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test11:AddRating (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test12:EditRating (1 class)</span>
-              </li>
-              <li>
-                <span class="test-name">Test13:DeleteRating (1 class)</span>
+                <span class="test-name">Default test (1 class)</span>
               </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="group-Suite" class="panel">
+        <div panel-name="group-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Groups for Suite</span>
+            <span class="header-content">Groups for Default suite</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="times-Suite" class="panel">
+        <div panel-name="times-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Times for Suite</span>
+            <span class="header-content">Times for Default suite</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="times-div">
               <script type="text/javascript">
-suiteTableInitFunctions.push('tableData_Suite');
-function tableData_Suite() {
+suiteTableInitFunctions.push('tableData_Default_suite');
+function tableData_Default_suite() {
 var data = new google.visualization.DataTable();
 data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(25);
+data.addRows(4);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'mandatoryField_Validation')
-data.setCell(0, 2, 'Meetings.Tests.CreateMeeting')
-data.setCell(0, 3, 1834);
+data.setCell(0, 1, 'createIDPWithSkillAndCompetency')
+data.setCell(0, 2, 'IDP.Tests.CreateIDP')
+data.setCell(0, 3, 1778);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'create_Meeting_with_Different_Timezone')
-data.setCell(1, 2, 'Meetings.Tests.CreateMeeting')
-data.setCell(1, 3, 1601);
+data.setCell(1, 1, 'createIdp')
+data.setCell(1, 2, 'IDP.Tests.CreateIDP')
+data.setCell(1, 3, 1491);
 data.setCell(2, 0, 2)
-data.setCell(2, 1, 'create_Meeting_with_MandatoryFields')
-data.setCell(2, 2, 'Meetings.Tests.CreateMeeting')
-data.setCell(2, 3, 1564);
+data.setCell(2, 1, 'withSpecialCharacters')
+data.setCell(2, 2, 'IDP.Tests.CreateIDP')
+data.setCell(2, 3, 829);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'add_rating')
-data.setCell(3, 2, 'Meetings.Tests.AddRating')
-data.setCell(3, 3, 1064);
-data.setCell(4, 0, 4)
-data.setCell(4, 1, 'deleting_note_doesnt_exist')
-data.setCell(4, 2, 'Meetings.Tests.DeleteNote')
-data.setCell(4, 3, 1045);
-data.setCell(5, 0, 5)
-data.setCell(5, 1, 'create_Section_with_MandatoryFields')
-data.setCell(5, 2, 'Meetings.Tests.CreateSections')
-data.setCell(5, 3, 970);
-data.setCell(6, 0, 6)
-data.setCell(6, 1, 'create_Note_with_MandatoryFields')
-data.setCell(6, 2, 'Meetings.Tests.CreateNote')
-data.setCell(6, 3, 939);
-data.setCell(7, 0, 7)
-data.setCell(7, 1, 'create_DiscussionPoint_with_SpecialCharacter')
-data.setCell(7, 2, 'Meetings.Tests.CreateDiscussionPoint')
-data.setCell(7, 3, 935);
-data.setCell(8, 0, 8)
-data.setCell(8, 1, 'edit_DiscussionPoint_with_SpecialCharacter')
-data.setCell(8, 2, 'Meetings.Tests.EditDiscussionPoint')
-data.setCell(8, 3, 925);
-data.setCell(9, 0, 9)
-data.setCell(9, 1, 'delete_discussion_point')
-data.setCell(9, 2, 'Meetings.Tests.DeleteDiscussionPoint')
-data.setCell(9, 3, 923);
-data.setCell(10, 0, 10)
-data.setCell(10, 1, 'delete_note')
-data.setCell(10, 2, 'Meetings.Tests.DeleteSection')
-data.setCell(10, 3, 919);
-data.setCell(11, 0, 11)
-data.setCell(11, 1, 'mandatoryField_Validation')
-data.setCell(11, 2, 'Meetings.Tests.EditDiscussionPoint')
-data.setCell(11, 3, 915);
-data.setCell(12, 0, 12)
-data.setCell(12, 1, 'edit_discussionPoint_with_MandatoryFields')
-data.setCell(12, 2, 'Meetings.Tests.EditDiscussionPoint')
-data.setCell(12, 3, 912);
-data.setCell(13, 0, 13)
-data.setCell(13, 1, 'mandatoryField_Validation')
-data.setCell(13, 2, 'Meetings.Tests.CreateNote')
-data.setCell(13, 3, 908);
-data.setCell(14, 0, 14)
-data.setCell(14, 1, 'delete_note')
-data.setCell(14, 2, 'Meetings.Tests.DeleteNote')
-data.setCell(14, 3, 901);
-data.setCell(15, 0, 15)
-data.setCell(15, 1, 'mandatoryField_Validation')
-data.setCell(15, 2, 'Meetings.Tests.CreateDiscussionPoint')
-data.setCell(15, 3, 900);
-data.setCell(16, 0, 16)
-data.setCell(16, 1, 'edit_rating_rating')
-data.setCell(16, 2, 'Meetings.Tests.EditRating')
-data.setCell(16, 3, 894);
-data.setCell(17, 0, 17)
-data.setCell(17, 1, 'create_Note_with_SpecialCharacter')
-data.setCell(17, 2, 'Meetings.Tests.CreateNote')
-data.setCell(17, 3, 887);
-data.setCell(18, 0, 18)
-data.setCell(18, 1, 'create_DiscussionPoint_with_MandatoryFields')
-data.setCell(18, 2, 'Meetings.Tests.CreateDiscussionPoint')
-data.setCell(18, 3, 869);
-data.setCell(19, 0, 19)
-data.setCell(19, 1, 'edit_Section_with_MandatoryFields')
-data.setCell(19, 2, 'Meetings.Tests.EditSection')
-data.setCell(19, 3, 838);
-data.setCell(20, 0, 20)
-data.setCell(20, 1, 'mandatoryField_Validation')
-data.setCell(20, 2, 'Meetings.Tests.EditNotes')
-data.setCell(20, 3, 836);
-data.setCell(21, 0, 21)
-data.setCell(21, 1, 'create_Note_with_SpecialCharacter')
-data.setCell(21, 2, 'Meetings.Tests.EditNotes')
-data.setCell(21, 3, 821);
-data.setCell(22, 0, 22)
-data.setCell(22, 1, 'create_Note_with_MandatoryFields')
-data.setCell(22, 2, 'Meetings.Tests.EditNotes')
-data.setCell(22, 3, 813);
-data.setCell(23, 0, 23)
-data.setCell(23, 1, 'deleting_discussion_point_doesnt_exist')
-data.setCell(23, 2, 'Meetings.Tests.DeleteDiscussionPoint')
-data.setCell(23, 3, 785);
-data.setCell(24, 0, 24)
-data.setCell(24, 1, 'delete_rating')
-data.setCell(24, 2, 'Meetings.Tests.DeleteRating')
-data.setCell(24, 3, 733);
-window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
+data.setCell(3, 1, 'mandatoryValidation')
+data.setCell(3, 2, 'IDP.Tests.CreateIDP')
+data.setCell(3, 3, 810);
+window.suiteTableData['Default_suite']= { tableData: data, tableDiv: 'times-div-Default_suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 24 seconds</span>
-              <div id="times-div-Suite">
-              </div> <!-- times-div-Suite -->
+              <span class="suite-total-time">Total running time: 4 seconds</span>
+              <div id="times-div-Default_suite">
+              </div> <!-- times-div-Default_suite -->
             </div> <!-- times-div -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="reporter-Suite" class="panel">
+        <div panel-name="reporter-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
-            <span class="header-content">Reporter output for Suite</span>
+            <span class="header-content">Reporter output for Default suite</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="ignored-methods-Suite" class="panel">
+        <div panel-name="ignored-methods-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
             <span class="header-content">0 ignored methods</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
-        <div panel-name="chronological-Suite" class="panel">
+        <div panel-name="chronological-Default_suite" class="panel">
           <div class="main-panel-header rounded-window-top">
             <span class="header-content">Methods in chronological order</span>
           </div> <!-- main-panel-header rounded-window-top -->
           <div class="main-panel-content rounded-window-bottom">
             <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.CreateMeeting</div> <!-- chronological-class-name -->
+              <div class="chronological-class-name">IDP.Tests.CreateIDP</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
                 <span class="method-start">0 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
-                <span class="method-name">create_Meeting_with_MandatoryFields</span>
-                <span class="method-start">3588 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createIdp</span>
+                <span class="method-start">3250 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">mandatoryField_Validation</span>
-                <span class="method-start">5158 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">mandatoryValidation</span>
+                <span class="method-start">4749 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">create_Meeting_with_Different_Timezone</span>
-                <span class="method-start">6994 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.CreateSections</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">8909 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">create_Section_with_MandatoryFields</span>
-                <span class="method-start">10388 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.CreateDiscussionPoint</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">11396 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">create_DiscussionPoint_with_MandatoryFields</span>
-                <span class="method-start">12919 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">withSpecialCharacters</span>
+                <span class="method-start">5561 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
-                <span class="method-name">mandatoryField_Validation</span>
-                <span class="method-start">13790 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">create_DiscussionPoint_with_SpecialCharacter</span>
-                <span class="method-start">14692 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.CreateNote</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">15668 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">create_Note_with_MandatoryFields</span>
-                <span class="method-start">17245 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">mandatoryField_Validation</span>
-                <span class="method-start">18186 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">create_Note_with_SpecialCharacter</span>
-                <span class="method-start">19096 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.EditNotes</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">20011 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">create_Note_with_MandatoryFields</span>
-                <span class="method-start">21860 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">mandatoryField_Validation</span>
-                <span class="method-start">22675 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">create_Note_with_SpecialCharacter</span>
-                <span class="method-start">23513 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.DeleteNote</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">24364 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">delete_note</span>
-                <span class="method-start">25845 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">deleting_note_doesnt_exist</span>
-                <span class="method-start">26748 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.EditDiscussionPoint</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">27832 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">edit_discussionPoint_with_MandatoryFields</span>
-                <span class="method-start">29339 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">mandatoryField_Validation</span>
-                <span class="method-start">30256 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">edit_DiscussionPoint_with_SpecialCharacter</span>
-                <span class="method-start">31173 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.DeleteDiscussionPoint</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">32129 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">delete_discussion_point</span>
-                <span class="method-start">33836 ms</span>
-              </div> <!-- test-method -->
-              <div class="test-method">
-                <span class="method-name">deleting_discussion_point_doesnt_exist</span>
-                <span class="method-start">34760 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.EditSection</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">35587 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">edit_Section_with_MandatoryFields</span>
-                <span class="method-start">37220 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.DeleteSection</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">38099 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">delete_note</span>
-                <span class="method-start">39773 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.AddRating</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">40715 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">add_rating</span>
-                <span class="method-start">42334 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.EditRating</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">43448 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">edit_rating_rating</span>
-                <span class="method-start">44918 ms</span>
-              </div> <!-- test-method -->
-            </div> <!-- chronological-class -->
-            <div class="chronological-class">
-              <div class="chronological-class-name">Meetings.Tests.DeleteRating</div> <!-- chronological-class-name -->
-              <div class="configuration-class before">
-                <span class="method-name">TestBase</span>
-                <span class="method-start">45830 ms</span>
-              </div> <!-- configuration-class before -->
-              <div class="test-method">
-                <span class="method-name">delete_rating</span>
-                <span class="method-start">47453 ms</span>
+                <img src="failed.png">
+                </img>
+                <span class="method-name">createIDPWithSkillAndCompetency</span>
+                <span class="method-start">6391 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

@@ -5,28 +5,26 @@
   <listeners>
     <listener class-name="TestComponent.ExtentListeners"/>
   </listeners>
-  <test thread-count="5" name="Test3:CreateDisucssionPoint(failed)">
+  <test thread-count="5" name="Test12:EditRating(failed)">
     <classes>
-      <class name="Meetings.Tests.CreateDiscussionPoint">
+      <class name="Meetings.Tests.EditRating">
         <methods>
-          <include name="mandatoryField_Validation"/>
-          <include name="create_DiscussionPoint_with_MandatoryFields"/>
-          <include name="create_DiscussionPoint_with_SpecialCharacter"/>
+          <include name="tearDown"/>
+          <include name="TestBase"/>
+          <include name="edit_rating_rating"/>
+        </methods>
+      </class> <!-- Meetings.Tests.EditRating -->
+    </classes>
+  </test> <!-- Test12:EditRating(failed) -->
+  <test thread-count="5" name="Test13:DeleteRating(failed)">
+    <classes>
+      <class name="Meetings.Tests.DeleteRating">
+        <methods>
+          <include name="tearDown"/>
+          <include name="delete_rating"/>
           <include name="TestBase"/>
         </methods>
-      </class> <!-- Meetings.Tests.CreateDiscussionPoint -->
+      </class> <!-- Meetings.Tests.DeleteRating -->
     </classes>
-  </test> <!-- Test3:CreateDisucssionPoint(failed) -->
-  <test thread-count="5" name="Test3:EditDisucssionPoint(failed)">
-    <classes>
-      <class name="Meetings.Tests.EditDiscussionPoint">
-        <methods>
-          <include name="create_DiscussionPoint_with_SpecialCharacter"/>
-          <include name="create_Meeting_with_MandatoryFields"/>
-          <include name="mandatoryField_Validation"/>
-          <include name="TestBase"/>
-        </methods>
-      </class> <!-- Meetings.Tests.EditDiscussionPoint -->
-    </classes>
-  </test> <!-- Test3:EditDisucssionPoint(failed) -->
+  </test> <!-- Test13:DeleteRating(failed) -->
 </suite> <!-- Failed suite [Suite] -->

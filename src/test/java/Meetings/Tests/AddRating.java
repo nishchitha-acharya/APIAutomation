@@ -9,6 +9,7 @@ import java.util.Map;
 import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class AddRating extends BaseTests {
@@ -17,6 +18,7 @@ public class AddRating extends BaseTests {
     // ================= PAYLOAD BUILDER =================
 	public Map<String, Object> buildMeetingPayload(Integer responseCount , String comment)
 	{
+		 String meetingId = (String) TestContext.get("meetingId");
 		 Map<String, Object> body = new HashMap<>();
 		 body.put("meeting_id", meetingId);
 		 body.put("response", responseCount);
@@ -53,8 +55,9 @@ public class AddRating extends BaseTests {
 
         response.then()
                 .statusCode(201);
-     ratingId=  response.path("id").toString();
+     String ratingId=  response.path("id").toString();
      System.out.println(ratingId);
+     TestContext.set("ratingId", ratingId);
              
     }
 

@@ -13,6 +13,7 @@ import org.testng.annotations.Test;
 
 import TestComponent.BaseTests;
 import TestComponent.ExtentListeners;
+import TestComponent.TestContext;
 import io.restassured.response.Response;
 
 public class DeleteSection extends BaseTests {
@@ -23,6 +24,8 @@ public class DeleteSection extends BaseTests {
 	public void delete_section()
    
 	{
+		     String sectionId = (String) TestContext.get("sectionId");
+		     String meetingId = (String) TestContext.get("meetingId");
 	         given()
 	         .spec(requestSpec)
 	         .when()

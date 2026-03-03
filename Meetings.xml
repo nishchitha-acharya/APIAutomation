@@ -79,13 +79,19 @@
     </classes>
   </test>
   
+  
+  
      <test thread-count="5" name="Test13:DeleteRating">
     <classes>
       <class name="Meetings.Tests.DeleteRating"/>
     </classes>
   </test>
   
-     
+      <test thread-count="5" name="Test13:EditMeeting">
+    <classes>
+      <class name="Meetings.Tests.EditMeeting"/>
+    </classes>
+  </test>
 
   
  
