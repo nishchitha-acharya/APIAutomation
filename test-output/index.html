@@ -55,7 +55,7 @@
                 </li>
                 <li>
                   <a href="#" panel-name="testlist-Suite" class="navigator-link ">
-                    <span class="test-stats">14 tests</span>
+                    <span class="test-stats">15 tests</span>
                   </a> <!-- navigator-link  -->
                 </li>
                 <li>
@@ -92,7 +92,7 @@
               <div class="suite-section-content">
                 <ul>
                   <li>
-                    <span class="method-stats">28 methods,   28 passed</span>
+                    <span class="method-stats">29 methods,   29 passed</span>
                   </li>
                   <li>
                     <span class="method-list-title passed">Passed methods</span>
@@ -159,6 +159,11 @@
                       <span>
                         <img src="passed.png" width="3%"/>
                         <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteNote" class="method navigator-link" hash-for-method="delete_note">delete_note</a> <!-- method navigator-link -->
+                      </span>
+                      <br/>
+                      <span>
+                        <img src="passed.png" width="3%"/>
+                        <a href="#" panel-name="suite-Suite" title="Meetings.Tests.DeleteMeeting" class="method navigator-link" hash-for-method="delete_note">delete_note</a> <!-- method navigator-link -->
                       </span>
                       <br/>
                       <span>
@@ -439,6 +444,21 @@
           <div class="suite-Suite-class-passed">
             <div class="main-panel-header rounded-window-top">
               <img src="passed.png"/>
+              <span class="class-name">Meetings.Tests.DeleteMeeting</span>
+            </div> <!-- main-panel-header rounded-window-top -->
+            <div class="main-panel-content rounded-window-bottom">
+              <div class="method">
+                <div class="method-content">
+                  <a name="delete_note">
+                  </a> <!-- delete_note -->
+                  <span class="method-name">delete_note</span>
+                </div> <!-- method-content -->
+              </div> <!-- method -->
+            </div> <!-- main-panel-content rounded-window-bottom -->
+          </div> <!-- suite-Suite-class-passed -->
+          <div class="suite-Suite-class-passed">
+            <div class="main-panel-header rounded-window-top">
+              <img src="passed.png"/>
               <span class="class-name">Meetings.Tests.CreateDiscussionPoint</span>
             </div> <!-- main-panel-header rounded-window-top -->
             <div class="main-panel-content rounded-window-bottom">
@@ -645,6 +665,11 @@
       &lt;class name=&quot;Meetings.Tests.EditMeeting&quot;/&gt;
     &lt;/classes&gt;
   &lt;/test&gt; &lt;!-- Test14:EditMeeting --&gt;
+  &lt;test thread-count=&quot;5&quot; name=&quot;Test14:DeleteMeeting&quot;&gt;
+    &lt;classes&gt;
+      &lt;class name=&quot;Meetings.Tests.DeleteMeeting&quot;/&gt;
+    &lt;/classes&gt;
+  &lt;/test&gt; &lt;!-- Test14:DeleteMeeting --&gt;
 &lt;/suite&gt; &lt;!-- Suite --&gt;
             </pre>
           </div> <!-- main-panel-content rounded-window-bottom -->
@@ -697,6 +722,9 @@
               <li>
                 <span class="test-name">Test14:EditMeeting (1 class)</span>
               </li>
+              <li>
+                <span class="test-name">Test14:DeleteMeeting (1 class)</span>
+              </li>
             </ul>
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->
@@ -721,124 +749,128 @@ data.addColumn('number', 'Number');
 data.addColumn('string', 'Method');
 data.addColumn('string', 'Class');
 data.addColumn('number', 'Time (ms)');
-data.addRows(28);
+data.addRows(29);
 data.setCell(0, 0, 0)
-data.setCell(0, 1, 'create_recurrence_meeting')
+data.setCell(0, 1, 'create_Meeting_with_MandatoryFields')
 data.setCell(0, 2, 'Meetings.Tests.CreateMeeting')
-data.setCell(0, 3, 1635);
+data.setCell(0, 3, 2483);
 data.setCell(1, 0, 1)
-data.setCell(1, 1, 'create_Meeting_with_Different_Timezone')
+data.setCell(1, 1, 'create_recurrence_meeting')
 data.setCell(1, 2, 'Meetings.Tests.CreateMeeting')
-data.setCell(1, 3, 1609);
+data.setCell(1, 3, 1850);
 data.setCell(2, 0, 2)
 data.setCell(2, 1, 'create_meeting_mandatoryField_Validation')
 data.setCell(2, 2, 'Meetings.Tests.CreateMeeting')
-data.setCell(2, 3, 1513);
+data.setCell(2, 3, 1748);
 data.setCell(3, 0, 3)
-data.setCell(3, 1, 'create_Meeting_with_MandatoryFields')
+data.setCell(3, 1, 'create_Meeting_with_Different_Timezone')
 data.setCell(3, 2, 'Meetings.Tests.CreateMeeting')
-data.setCell(3, 3, 1337);
+data.setCell(3, 3, 1653);
 data.setCell(4, 0, 4)
-data.setCell(4, 1, 'edit_recurrence_meeting')
-data.setCell(4, 2, 'Meetings.Tests.EditMeeting')
-data.setCell(4, 3, 901);
+data.setCell(4, 1, 'create_Note_with_SpecialCharacter')
+data.setCell(4, 2, 'Meetings.Tests.CreateNote')
+data.setCell(4, 3, 1020);
 data.setCell(5, 0, 5)
-data.setCell(5, 1, 'edit_Section_with_MandatoryFields')
-data.setCell(5, 2, 'Meetings.Tests.EditSection')
-data.setCell(5, 3, 791);
+data.setCell(5, 1, 'edit_recurrence_meeting')
+data.setCell(5, 2, 'Meetings.Tests.EditMeeting')
+data.setCell(5, 3, 991);
 data.setCell(6, 0, 6)
-data.setCell(6, 1, 'create_Note_with_SpecialCharacter')
-data.setCell(6, 2, 'Meetings.Tests.CreateNote')
-data.setCell(6, 3, 780);
+data.setCell(6, 1, 'delete_note')
+data.setCell(6, 2, 'Meetings.Tests.DeleteMeeting')
+data.setCell(6, 3, 977);
 data.setCell(7, 0, 7)
-data.setCell(7, 1, 'create_Section_with_MandatoryFields')
-data.setCell(7, 2, 'Meetings.Tests.CreateSections')
-data.setCell(7, 3, 775);
+data.setCell(7, 1, 'deleting_note_doesnt_exist')
+data.setCell(7, 2, 'Meetings.Tests.DeleteNote')
+data.setCell(7, 3, 920);
 data.setCell(8, 0, 8)
-data.setCell(8, 1, 'create_discussion_point_with_MandatoryFields')
-data.setCell(8, 2, 'Meetings.Tests.CreateDiscussionPoint')
-data.setCell(8, 3, 774);
+data.setCell(8, 1, 'edit_DiscussionPoint_with_SpecialCharacter')
+data.setCell(8, 2, 'Meetings.Tests.EditDiscussionPoint')
+data.setCell(8, 3, 896);
 data.setCell(9, 0, 9)
-data.setCell(9, 1, 'edit_discussionPoint_with_MandatoryFields')
-data.setCell(9, 2, 'Meetings.Tests.EditDiscussionPoint')
-data.setCell(9, 3, 771);
+data.setCell(9, 1, 'edit_rating_rating')
+data.setCell(9, 2, 'Meetings.Tests.EditRating')
+data.setCell(9, 3, 895);
 data.setCell(10, 0, 10)
-data.setCell(10, 1, 'edit_rating_rating')
-data.setCell(10, 2, 'Meetings.Tests.EditRating')
-data.setCell(10, 3, 768);
+data.setCell(10, 1, 'delete_rating')
+data.setCell(10, 2, 'Meetings.Tests.DeleteRating')
+data.setCell(10, 3, 883);
 data.setCell(11, 0, 11)
-data.setCell(11, 1, 'edit_discussionPoint_mandatoryField_Validation')
-data.setCell(11, 2, 'Meetings.Tests.EditDiscussionPoint')
-data.setCell(11, 3, 764);
+data.setCell(11, 1, 'create_Section_with_MandatoryFields')
+data.setCell(11, 2, 'Meetings.Tests.CreateSections')
+data.setCell(11, 3, 875);
 data.setCell(12, 0, 12)
-data.setCell(12, 1, 'note_mandatoryField_Validation')
-data.setCell(12, 2, 'Meetings.Tests.CreateNote')
-data.setCell(12, 3, 763);
+data.setCell(12, 1, 'edit_discussionPoint_mandatoryField_Validation')
+data.setCell(12, 2, 'Meetings.Tests.EditDiscussionPoint')
+data.setCell(12, 3, 865);
 data.setCell(13, 0, 13)
-data.setCell(13, 1, 'edit_Meeting_with_MandatoryFields')
-data.setCell(13, 2, 'Meetings.Tests.EditMeeting')
-data.setCell(13, 3, 761);
+data.setCell(13, 1, 'add_rating')
+data.setCell(13, 2, 'Meetings.Tests.AddRating')
+data.setCell(13, 3, 848);
 data.setCell(14, 0, 14)
-data.setCell(14, 1, 'edit_Note_with_SpecialCharacter')
-data.setCell(14, 2, 'Meetings.Tests.EditNotes')
-data.setCell(14, 3, 752);
+data.setCell(14, 1, 'edit_Meeting_with_MandatoryFields')
+data.setCell(14, 2, 'Meetings.Tests.EditMeeting')
+data.setCell(14, 3, 836);
 data.setCell(15, 0, 15)
-data.setCell(15, 1, 'edit_Note_with_MandatoryFields')
-data.setCell(15, 2, 'Meetings.Tests.EditNotes')
-data.setCell(15, 3, 745);
+data.setCell(15, 1, 'edit_discussionPoint_with_MandatoryFields')
+data.setCell(15, 2, 'Meetings.Tests.EditDiscussionPoint')
+data.setCell(15, 3, 829);
 data.setCell(16, 0, 16)
-data.setCell(16, 1, 'delete_section')
-data.setCell(16, 2, 'Meetings.Tests.DeleteSection')
-data.setCell(16, 3, 740);
+data.setCell(16, 1, 'create_Note_with_MandatoryFields')
+data.setCell(16, 2, 'Meetings.Tests.CreateNote')
+data.setCell(16, 3, 813);
 data.setCell(17, 0, 17)
-data.setCell(17, 1, 'create_Discussion_point_with_SpecialCharacter')
+data.setCell(17, 1, 'create_discussion_point_with_MandatoryFields')
 data.setCell(17, 2, 'Meetings.Tests.CreateDiscussionPoint')
-data.setCell(17, 3, 739);
+data.setCell(17, 3, 810);
 data.setCell(18, 0, 18)
-data.setCell(18, 1, 'delete_rating')
-data.setCell(18, 2, 'Meetings.Tests.DeleteRating')
-data.setCell(18, 3, 738);
+data.setCell(18, 1, 'delete_discussion_point')
+data.setCell(18, 2, 'Meetings.Tests.DeleteDiscussionPoint')
+data.setCell(18, 3, 801);
 data.setCell(19, 0, 19)
-data.setCell(19, 1, 'create_Note_with_MandatoryFields')
-data.setCell(19, 2, 'Meetings.Tests.CreateNote')
-data.setCell(19, 3, 737);
+data.setCell(19, 1, 'create_Discussion_point_with_SpecialCharacter')
+data.setCell(19, 2, 'Meetings.Tests.CreateDiscussionPoint')
+data.setCell(19, 3, 798);
 data.setCell(20, 0, 20)
-data.setCell(20, 1, 'deleting_note_doesnt_exist')
-data.setCell(20, 2, 'Meetings.Tests.DeleteNote')
-data.setCell(20, 3, 736);
+data.setCell(20, 1, 'deleting_discussion_point_doesnt_exist')
+data.setCell(20, 2, 'Meetings.Tests.DeleteDiscussionPoint')
+data.setCell(20, 3, 796);
 data.setCell(21, 0, 21)
-data.setCell(21, 1, 'edit_DiscussionPoint_with_SpecialCharacter')
-data.setCell(21, 2, 'Meetings.Tests.EditDiscussionPoint')
-data.setCell(21, 3, 736);
+data.setCell(21, 1, 'delete_section')
+data.setCell(21, 2, 'Meetings.Tests.DeleteSection')
+data.setCell(21, 3, 789);
 data.setCell(22, 0, 22)
-data.setCell(22, 1, 'add_rating')
-data.setCell(22, 2, 'Meetings.Tests.AddRating')
-data.setCell(22, 3, 735);
+data.setCell(22, 1, 'edit_Note_with_SpecialCharacter')
+data.setCell(22, 2, 'Meetings.Tests.EditNotes')
+data.setCell(22, 3, 783);
 data.setCell(23, 0, 23)
-data.setCell(23, 1, 'delete_note')
-data.setCell(23, 2, 'Meetings.Tests.DeleteNote')
-data.setCell(23, 3, 730);
+data.setCell(23, 1, 'discussion_point_mandatoryField_Validation')
+data.setCell(23, 2, 'Meetings.Tests.CreateDiscussionPoint')
+data.setCell(23, 3, 774);
 data.setCell(24, 0, 24)
-data.setCell(24, 1, 'discussion_point_mandatoryField_Validation')
-data.setCell(24, 2, 'Meetings.Tests.CreateDiscussionPoint')
-data.setCell(24, 3, 724);
+data.setCell(24, 1, 'edit_Note_with_MandatoryFields')
+data.setCell(24, 2, 'Meetings.Tests.EditNotes')
+data.setCell(24, 3, 764);
 data.setCell(25, 0, 25)
-data.setCell(25, 1, 'edit_note_mandatoryField_Validation')
-data.setCell(25, 2, 'Meetings.Tests.EditNotes')
-data.setCell(25, 3, 722);
+data.setCell(25, 1, 'edit_Section_with_MandatoryFields')
+data.setCell(25, 2, 'Meetings.Tests.EditSection')
+data.setCell(25, 3, 760);
 data.setCell(26, 0, 26)
-data.setCell(26, 1, 'delete_discussion_point')
-data.setCell(26, 2, 'Meetings.Tests.DeleteDiscussionPoint')
-data.setCell(26, 3, 721);
+data.setCell(26, 1, 'note_mandatoryField_Validation')
+data.setCell(26, 2, 'Meetings.Tests.CreateNote')
+data.setCell(26, 3, 748);
 data.setCell(27, 0, 27)
-data.setCell(27, 1, 'deleting_discussion_point_doesnt_exist')
-data.setCell(27, 2, 'Meetings.Tests.DeleteDiscussionPoint')
-data.setCell(27, 3, 708);
+data.setCell(27, 1, 'delete_note')
+data.setCell(27, 2, 'Meetings.Tests.DeleteNote')
+data.setCell(27, 3, 741);
+data.setCell(28, 0, 28)
+data.setCell(28, 1, 'edit_note_mandatoryField_Validation')
+data.setCell(28, 2, 'Meetings.Tests.EditNotes')
+data.setCell(28, 3, 732);
 window.suiteTableData['Suite']= { tableData: data, tableDiv: 'times-div-Suite'}
 return data;
 }
               </script>
-              <span class="suite-total-time">Total running time: 24 seconds</span>
+              <span class="suite-total-time">Total running time: 28 seconds</span>
               <div id="times-div-Suite">
               </div> <!-- times-div-Suite -->
             </div> <!-- times-div -->
@@ -871,206 +903,217 @@ return data;
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">create_Meeting_with_MandatoryFields</span>
-                <span class="method-start">2843 ms</span>
+                <span class="method-start">4128 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">create_meeting_mandatoryField_Validation</span>
-                <span class="method-start">4184 ms</span>
+                <span class="method-start">6623 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">create_Meeting_with_Different_Timezone</span>
-                <span class="method-start">5699 ms</span>
+                <span class="method-start">8375 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">create_recurrence_meeting</span>
-                <span class="method-start">7309 ms</span>
+                <span class="method-start">10033 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.CreateSections</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">9181 ms</span>
+                <span class="method-start">12533 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">create_Section_with_MandatoryFields</span>
-                <span class="method-start">10630 ms</span>
+                <span class="method-start">13974 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.CreateDiscussionPoint</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">11427 ms</span>
+                <span class="method-start">14919 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">create_discussion_point_with_MandatoryFields</span>
-                <span class="method-start">12808 ms</span>
+                <span class="method-start">16364 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">discussion_point_mandatoryField_Validation</span>
-                <span class="method-start">13583 ms</span>
+                <span class="method-start">17177 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">create_Discussion_point_with_SpecialCharacter</span>
-                <span class="method-start">14309 ms</span>
+                <span class="method-start">17953 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.CreateNote</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">15081 ms</span>
+                <span class="method-start">18895 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">create_Note_with_MandatoryFields</span>
-                <span class="method-start">16569 ms</span>
+                <span class="method-start">20431 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">note_mandatoryField_Validation</span>
-                <span class="method-start">17308 ms</span>
+                <span class="method-start">21251 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">create_Note_with_SpecialCharacter</span>
-                <span class="method-start">18072 ms</span>
+                <span class="method-start">21999 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.EditNotes</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">18872 ms</span>
+                <span class="method-start">23073 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">edit_Note_with_MandatoryFields</span>
-                <span class="method-start">20251 ms</span>
+                <span class="method-start">24560 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">edit_note_mandatoryField_Validation</span>
-                <span class="method-start">20997 ms</span>
+                <span class="method-start">25328 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">edit_Note_with_SpecialCharacter</span>
-                <span class="method-start">21720 ms</span>
+                <span class="method-start">26064 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.DeleteNote</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">22502 ms</span>
+                <span class="method-start">26937 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">delete_note</span>
-                <span class="method-start">23940 ms</span>
+                <span class="method-start">28485 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">deleting_note_doesnt_exist</span>
-                <span class="method-start">24671 ms</span>
+                <span class="method-start">29228 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.EditDiscussionPoint</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">25426 ms</span>
+                <span class="method-start">30189 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">edit_discussionPoint_with_MandatoryFields</span>
-                <span class="method-start">26820 ms</span>
+                <span class="method-start">31665 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">edit_discussionPoint_mandatoryField_Validation</span>
-                <span class="method-start">27592 ms</span>
+                <span class="method-start">32499 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">edit_DiscussionPoint_with_SpecialCharacter</span>
-                <span class="method-start">28358 ms</span>
+                <span class="method-start">33364 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.DeleteDiscussionPoint</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">29120 ms</span>
+                <span class="method-start">34343 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">delete_discussion_point</span>
-                <span class="method-start">30567 ms</span>
+                <span class="method-start">35840 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">deleting_discussion_point_doesnt_exist</span>
-                <span class="method-start">31290 ms</span>
+                <span class="method-start">36644 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.EditSection</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">32017 ms</span>
+                <span class="method-start">37515 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">edit_Section_with_MandatoryFields</span>
-                <span class="method-start">33405 ms</span>
+                <span class="method-start">38936 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.DeleteSection</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">34222 ms</span>
+                <span class="method-start">39783 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">delete_section</span>
-                <span class="method-start">35637 ms</span>
+                <span class="method-start">41277 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.AddRating</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">36395 ms</span>
+                <span class="method-start">42116 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">add_rating</span>
-                <span class="method-start">37827 ms</span>
+                <span class="method-start">43560 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.EditRating</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">38579 ms</span>
+                <span class="method-start">44485 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">edit_rating_rating</span>
-                <span class="method-start">39970 ms</span>
+                <span class="method-start">46018 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.DeleteRating</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">40765 ms</span>
+                <span class="method-start">46993 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">delete_rating</span>
-                <span class="method-start">42145 ms</span>
+                <span class="method-start">48583 ms</span>
               </div> <!-- test-method -->
             </div> <!-- chronological-class -->
             <div class="chronological-class">
               <div class="chronological-class-name">Meetings.Tests.EditMeeting</div> <!-- chronological-class-name -->
               <div class="configuration-class before">
                 <span class="method-name">TestBase</span>
-                <span class="method-start">42901 ms</span>
+                <span class="method-start">49500 ms</span>
               </div> <!-- configuration-class before -->
               <div class="test-method">
                 <span class="method-name">edit_Meeting_with_MandatoryFields</span>
-                <span class="method-start">44268 ms</span>
+                <span class="method-start">51337 ms</span>
               </div> <!-- test-method -->
               <div class="test-method">
                 <span class="method-name">edit_recurrence_meeting</span>
-                <span class="method-start">45030 ms</span>
+                <span class="method-start">52174 ms</span>
+              </div> <!-- test-method -->
+            </div> <!-- chronological-class -->
+            <div class="chronological-class">
+              <div class="chronological-class-name">Meetings.Tests.DeleteMeeting</div> <!-- chronological-class-name -->
+              <div class="configuration-class before">
+                <span class="method-name">TestBase</span>
+                <span class="method-start">53244 ms</span>
+              </div> <!-- configuration-class before -->
+              <div class="test-method">
+                <span class="method-name">delete_note</span>
+                <span class="method-start">54793 ms</span>
               </div> <!-- test-method -->
           </div> <!-- main-panel-content rounded-window-bottom -->
         </div> <!-- panel -->

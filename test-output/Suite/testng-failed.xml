@@ -5,26 +5,14 @@
   <listeners>
     <listener class-name="TestComponent.ExtentListeners"/>
   </listeners>
-  <test thread-count="5" name="Test12:EditRating(failed)">
+  <test thread-count="5" name="Test14:DeleteMeeting(failed)">
     <classes>
-      <class name="Meetings.Tests.EditRating">
+      <class name="Meetings.Tests.DeleteMeeting">
         <methods>
-          <include name="tearDown"/>
-          <include name="TestBase"/>
-          <include name="edit_rating_rating"/>
-        </methods>
-      </class> <!-- Meetings.Tests.EditRating -->
-    </classes>
-  </test> <!-- Test12:EditRating(failed) -->
-  <test thread-count="5" name="Test13:DeleteRating(failed)">
-    <classes>
-      <class name="Meetings.Tests.DeleteRating">
-        <methods>
-          <include name="tearDown"/>
-          <include name="delete_rating"/>
+          <include name="delete_note"/>
           <include name="TestBase"/>
         </methods>
-      </class> <!-- Meetings.Tests.DeleteRating -->
+      </class> <!-- Meetings.Tests.DeleteMeeting -->
     </classes>
-  </test> <!-- Test13:DeleteRating(failed) -->
+  </test> <!-- Test14:DeleteMeeting(failed) -->
 </suite> <!-- Failed suite [Suite] -->

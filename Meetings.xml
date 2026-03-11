@@ -92,6 +92,12 @@
       <class name="Meetings.Tests.EditMeeting"/>
     </classes>
   </test>
+  
+      <test thread-count="5" name="Test14:DeleteMeeting">
+    <classes>
+      <class name="Meetings.Tests.DeleteMeeting"/>
+    </classes>
+  </test>
 
   
  
